@@ -29,3 +29,7 @@ lake env sh verify-lean.sh
 ```
 
 The finite models count representations of the actual integer sets, including cross-stage sums. With Python 3 and NumPy installed, run `python3 -B audit_model.py | cmp - model-results.json`. The reduced models check the construction mechanics at small dimensions. [Finite model details](MODEL.md) · [Saved exact counts](model-results.json)
+
+## Higher-order sums
+
+For each fixed $h\ge3$ and $0<\varepsilon<1$, a separate working note gives a set $A$ of positive integers for which $hA$ has lower natural density at least $1-\varepsilon$ and every sufficiently large $n$ has $O_{h,\varepsilon}(\log n/\log\log n)$ ordered $h$-term representations. A second construction gives natural density one and $O_h(\log n/\sqrt{\log\log n})$. The note also gives a conditional reduction for eventual coverage. Lean checks the conditional three-term assembly and selected finite lemmas. [Working proof](ORDER-H.md) · [Experiments and Lean scope](ORDER-H-EXPERIMENTS.md) · [Related work](ORDER-H-REFERENCES.md)

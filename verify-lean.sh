@@ -10,12 +10,13 @@ lean --version
 for module in LogBoundCore Counting Parabolas Triangular TableCount Moments \
     ProjectionCount ProjectionMoments FiberGeometry Coordinates GoodCoordinates \
     BlockTables LiveGeometry ChooseBlocks FiniteStage Digits ModularCount \
-    IntegerLift BarrierOne IntegerStage StageSequence SequenceBounds TheoremL Corollary
+    IntegerLift BarrierOne IntegerStage StageSequence SequenceBounds TheoremL Corollary TriangularThree OrderThree
  do
     lean -j 2 -o "$build_dir/$module.olean" "$module.lean"
  done
 
-leanexport TheoremL Corollary -- \
+leanexport TheoremL Corollary TriangularThree OrderThree -- \
     LogBound.r_eq_orderedPairs LogBound.theorem_L_positive \
-    LogBound.ratio_tendsto_zero > "$build_dir/proofs.export"
+    LogBound.ratio_tendsto_zero TriangularThree.extend_cover TriangularThree.extend_bound \
+    OrderThree.two_old_identity OrderThree.from_finite_blocks OrderThree.weighted13_hole > "$build_dir/proofs.export"
 leanchecker --from-export "$build_dir/proofs.export"

@@ -12,6 +12,6 @@ lake exe cache get
 lake env sh verify-lean.sh
 ```
 
-The project pins Lean `v4.37.0-rc1` and Mathlib `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. The script compiles 24 modules, exports the pointwise theorem, the limit corollary and the ordered-count identity, and rechecks their proof terms. The expected kernel output is `Lean default kernel accepts the solution`. The three theorems use `propext`, `Classical.choice`, and `Quot.sound`. [Verification script](verify-lean.sh)
+The project pins Lean `v4.37.0-rc1` and Mathlib `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. The script compiles 26 modules, exports the pointwise theorem, the limit corollary and the ordered-count identity, and rechecks their proof terms. It also checks the higher-order note’s conditional three-term theorem and selected finite results. The expected kernel output is `Lean default kernel accepts the solution`. The three theorems use `propext`, `Classical.choice`, and `Quot.sound`. [Verification script](verify-lean.sh)
 
 The extra exponential-average estimate and the lower bound for peaks are documented in the written proofs. The Erdős–Turán conjecture on unbounded representation counts for every asymptotic basis remains open. [Erdős’s logarithmic conjecture, equation (2)](https://combinatorica.hu/~p_erdos/1989-33.pdf) · [Erdős Problems #28](https://www.erdosproblems.com/28)
