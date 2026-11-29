@@ -42,6 +42,10 @@ The finite models count representations of the actual integer sets, including cr
 
 A working note selects a witness $S$ for Theorem L with the following property. Every subset $A\subseteq S$ with $r_A(n)=o(\log n/\log\log n)$ satisfies $\liminf_{x\to\infty}|A\cap[0,x]|/\sqrt{x}=0$. Any asymptotic basis that improves the bound must therefore use at least $(\sqrt 2-o(1))\sqrt x$ points outside this $S$ along an unbounded sequence of scales. A separate conditional repair lemma gives an $O(1)$ increase in the representation bound when a thin set has uniformly bounded local counts on square-root-length intervals and at most $O(x^{1/2-\delta})$ missing sums up to $x$. The notes give written proofs and reproducible finite checks. Human expert review and Lean formalization of these new statements are pending. [Deletion obstruction](DELETION-BARRIER.md) · [Conditional repair lemma](DELETION-ABSORPTION.md) · [Finite experiments](DELETION-EXPERIMENTS.md) · [Related work](DELETION-REFERENCES.md)
 
+## Convex sequences and missing sums
+
+A separate working note treats integer sequences with eventually nondecreasing gaps. If $a_k=(\pi/8)k^2+o(k^{4/3})$, the sumset misses $\gg X^{2/3}$ integers up to every sufficiently large $X$. An eventually convex asymptotic basis must have equal consecutive gaps at a lower density of at least $0.0964$ among its indices. These are written proofs with finite checks and related work. [Convex sequences and missing sums](CONVEX-GAPS.md)
+
 ## Higher-order sums
 
 For each fixed $h\ge3$ and $0<\varepsilon<1$, a separate working note gives a set $A$ of positive integers for which $hA$ has lower natural density at least $1-\varepsilon$ and every sufficiently large $n$ has $O_{h,\varepsilon}(\log n/\log\log n)$ ordered $h$-term representations. A second construction gives natural density one and $O_h(\log n/\sqrt{\log\log n})$. The note also gives a conditional reduction for eventual coverage. Lean checks the conditional three-term assembly and selected finite lemmas. [Working proof](ORDER-H.md) · [Experiments and Lean scope](ORDER-H-EXPERIMENTS.md) · [Related work](ORDER-H-REFERENCES.md)
