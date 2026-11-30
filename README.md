@@ -54,6 +54,10 @@ Lean proofs show that the ordered representation count is at least eight infinit
 
 A separate working note treats integer sequences with eventually nondecreasing gaps. If $a_k=(\pi/8)k^2+o(k^{4/3})$, the sumset misses $\gg X^{2/3}$ integers up to every sufficiently large $X$. An eventually convex asymptotic basis must have equal consecutive gaps at a lower density of at least $0.0964$ among its indices. These are written proofs with finite checks and related work. [Convex sequences and missing sums](CONVEX-GAPS.md)
 
+## Lower bounds for higher-order bases
+
+For every asymptotic basis of order $h\ge3$, Lean verifies an explicit threshold attained at arbitrarily large targets by the ordered representation count. This threshold is 24 for order three and 96 for order four. [Statement, proof, prior work and Lean sources](HIGHER-ORDER-LOWER-BOUNDS.md)
+
 ## Higher-order sums
 
 For each fixed $h\ge3$ and $0<\varepsilon<1$, a separate working note gives a set $A$ of positive integers for which $hA$ has lower natural density at least $1-\varepsilon$ and every sufficiently large $n$ has $O_{h,\varepsilon}(\log n/\log\log n)$ ordered $h$-term representations. A second construction gives natural density one and $O_h(\log n/\sqrt{\log\log n})$. The note also gives a conditional reduction for eventual coverage. Lean checks the conditional three-term assembly and selected finite lemmas. [Working proof](ORDER-H.md) · [Experiments and Lean scope](ORDER-H-EXPERIMENTS.md) · [Related work](ORDER-H-REFERENCES.md)
