@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ET8.arbitrarily_large_eight",
+    "ET8.positive_lower_density_eight",
+    "ET8.lower_log_density_eight",
+    "ET8.lower_log_density_eight_cap_eight"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

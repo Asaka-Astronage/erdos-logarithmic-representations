@@ -1,0 +1,611 @@
+Clean local project build and kernel replay. 2026-11-30T06:53:59.886982+00:00
+Initial .lake/build absent. Only external pinned dependency caches reused.
+$ lean --version
+Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+exit=0
+$ lake --version
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+exit=0
+mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8 (matches manifest, tracked files clean)
+plausible 0d8633efc105d6b15b59a8103614ae0291ee8827 (matches manifest, tracked files clean)
+LeanSearchClient 146200e1ecbf7397e361475b5c0905adc5fe0670 (matches manifest, tracked files clean)
+importGraph cf947504529b8e2ee114e852133d13e4ac923e9b (matches manifest, tracked files clean)
+proofwidgets 197b8bdfd8bbfea6dff6ac04170a710b231c3aaa (matches manifest, tracked files clean)
+aesop 637fdbb8689a3387a82568b07355231f892144d7 (matches manifest, tracked files clean)
+Qq ad0c9f87cfe7b41b93446472004724a1646a22f4 (matches manifest, tracked files clean)
+batteries 87486d547af639cb39c01f0d2f8025aa47d7dde1 (matches manifest, tracked files clean)
+Cli c830de39b67d5d447d854a4e390fff9bb0a9c897 (matches manifest, tracked files clean)
+Mathlib transitive manifest and toolchain match.
+$ lake build
+⚠ [18293/18469] Built Challenge (789ms)
+warning: Challenge.lean:29:8: declaration uses `sorry`
+warning: Challenge.lean:34:8: declaration uses `sorry`
+warning: Challenge.lean:41:8: declaration uses `sorry`
+warning: Challenge.lean:48:8: declaration uses `sorry`
+⚠ [18296/18469] Built Mean (2.1s)
+warning: Mean.lean:58:33: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18298/18469] Built JetLinear (2.1s)
+warning: JetLinear.lean:50:17: This simp argument is unused:
+  Vector.getElem_set
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bump, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetLinear.lean:52:17: This simp argument is unused:
+  Vector.getElem_set
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bump, h, hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18300/18469] Built Abel (2.3s)
+⚠ [18302/18469] Built JetSparse (2.2s)
+warning: JetSparse.lean:20:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: JetSparse.lean:20:59: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18304/18469] Built LogCalculus (2.3s)
+✔ [18305/18469] Built PowerLimit (2.3s)
+✔ [18306/18469] Built JetData (3.2s)
+✔ [18308/18469] Built Residues (2.2s)
+✔ [18312/18469] Built Levels (2.3s)
+✔ [18314/18469] Built Variance (2.9s)
+✔ [18316/18469] Built Hardy (2.0s)
+✔ [18318/18469] Built LogShift (2.0s)
+✔ [18320/18469] Built JetForms (2.0s)
+✔ [18321/18469] Built ScaleGap (2.1s)
+✔ [18322/18469] Built Moments (2.4s)
+⚠ [18326/18469] Built DiskWave (1.0s)
+warning: DiskWave.lean:38:23: Variable name `hz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DiskWave.lean:64:45: This simp argument is unused:
+  Complex.div_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [argument, Complex.norm_exp, norm_phase, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: DiskWave.lean:85:0: 'ETWave.wave_holo' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18327/18469] Built Evaluation (2.1s)
+warning: Evaluation.lean:55:89: This simp argument is unused:
+  Real.norm_eq_abs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dcoef, mem_range.mp hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18328/18469] Built ScalarMean (1.9s)
+✔ [18329/18469] Built BinomialProfile (2.1s)
+✔ [18330/18469] Built CertLeaf9 (2.8s)
+✔ [18331/18469] Built CertLeaf8 (5.5s)
+✔ [18332/18469] Built CertLeaf10 (1.9s)
+✔ [18333/18469] Built CertRemainder (7.2s)
+✔ [18334/18469] Built CertLeaf7 (11s)
+✔ [18335/18469] Built CertLeaf3 (10s)
+✔ [18336/18469] Built CertLeaf6 (21s)
+✔ [18337/18469] Built CertLeaf1 (2.8s)
+✔ [18338/18469] Built CertLeaf0 (1.8s)
+✔ [18339/18469] Built CertLeaf2 (5.3s)
+✔ [18341/18469] Built Upper (1.9s)
+✔ [18356/18469] Built CertLeaf4 (20s)
+ℹ [18357/18469] Built JetAddress (3.9s)
+info: JetAddress.lean:52:0: 'ETJets.decode_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18358/18469] Built Projection (1.0s)
+warning: Projection.lean:29:53: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Projection.lean:29:64: Variable name `hr'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18359/18469] Built CertSum0_9 (2.0s)
+✔ [18360/18469] Built CertSum0_8 (2.3s)
+✔ [18361/18469] Built CertSum0_10 (1.9s)
+⚠ [18362/18469] Built CertSum0_16 (2.8s)
+warning: CertSum0_16.lean:127:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18363/18469] Built CertSum0_14 (2.5s)
+warning: CertSum0_14.lean:91:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18364/18469] Built CertSum0_15 (2.0s)
+warning: CertSum0_15.lean:136:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18365/18469] Built CertSum0_13 (2.1s)
+warning: CertSum0_13.lean:56:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18366/18469] Built CertSum0_12 (1.0s)
+warning: CertSum0_12.lean:33:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18367/18469] Built CertSum0_11 (2.5s)
+✔ [18368/18469] Built CertSum0_7 (2.7s)
+✔ [18369/18469] Built CertLeaf5 (33s)
+✔ [18370/18469] Built CertSum0_3 (2.7s)
+✔ [18372/18469] Built CertSum0_1 (2.0s)
+✔ [18388/18469] Built CertSum0_6 (3.2s)
+✔ [18389/18469] Built CertSum0_0 (1.9s)
+✔ [18391/18469] Built CertSum0_2 (2.2s)
+✔ [18394/18469] Built CertSum0_4 (3.3s)
+✔ [18396/18469] Built CertSum0_5 (3.7s)
+⚠ [18398/18469] Built CertSum1_2 (5.7s)
+warning: CertSum1_2.lean:376:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18400/18469] Built CertSum1_1 (4.0s)
+warning: CertSum1_1.lean:262:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18402/18469] Built CertSum1_0 (5.5s)
+warning: CertSum1_0.lean:380:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18404/18469] Built CertSum2_0 (8.2s)
+warning: CertSum2_0.lean:377:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [18406/18469] Built JetCheck (1.8s)
+info: JetCheck.lean:20:0: 'ETJets.noFiniteModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18408/18469] Built JetKernel (1.8s)
+warning: JetKernel.lean:65:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: JetKernel.lean:74:10: This simp argument is unused:
+  min_eq_left hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_right hl, hd, hl, show min u v ≤ (i + j) / 2 by omega, he, hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetKernel.lean:74:25: This simp argument is unused:
+  max_eq_right hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_left hl, hd, hl, show min u v ≤ (i + j) / 2 by omega, he, hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetKernel.lean:76:10: This simp argument is unused:
+  min_eq_right hl'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_left hl', hd, hl', show min i j ≤ (i + j) / 2 by omega, he, hv,
+    s.symm (min i j, max i j) (min u v, max u v)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetKernel.lean:76:27: This simp argument is unused:
+  max_eq_left hl'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_right hl', hd, hl', show min i j ≤ (i + j) / 2 by omega, he, hv,
+    s.symm (min i j, max i j) (min u v, max u v)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetKernel.lean:79:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: JetKernel.lean:88:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: JetKernel.lean:151:0: 'ETJets.noKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18410/18469] Built GramAlgebra (1.9s)
+✔ [18412/18469] Built CircleState (2.0s)
+⚠ [18414/18469] Built FiniteLaw (2.1s)
+warning: FiniteLaw.lean:118:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FiniteLaw.lean:137:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FiniteLaw.lean:121:62: This simp argument is unused:
+  ← List.map_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [State.eval_weighted, cmix, Int.cast_list_sum]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteLaw.lean:132:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteLaw.lean:132:60: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18416/18469] Built CircleSwap (2.2s)
+⚠ [18418/18469] Built Radial (2.4s)
+warning: Radial.lean:22:12: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  Real.exp_natC̲a̲s̲t̲_mul
+warning: Radial.lean:46:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Radial.lean:46:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18420/18469] Built DiscFamily (2.5s)
+✔ [18422/18469] Built AverageShift (2.2s)
+⚠ [18424/18469] Built Filtered (2.0s)
+warning: Filtered.lean:17:50: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [norm_phase, Real.norm_eq_abs, abs_of_pos (rad_pos _), rad_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Filtered.lean:33:12: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [norm_phase, Real.norm_eq_abs, abs_of_pos (rad_pos _), rad_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18426/18469] Built SparseWindows (2.1s)
+ℹ [18428/18469] Built EnergySeries (2.2s)
+info: EnergySeries.lean:63:4: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [18430/18469] Built Profiles (2.1s)
+✔ [18432/18469] Built LinearLoss (2.2s)
+⚠ [18434/18469] Built DiscShift (1.9s)
+warning: DiscShift.lean:35:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DiscShift.lean:36:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DiscShift.lean:35:73: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DiscShift.lean:36:35: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18436/18469] Built CapMean (1.0s)
+✔ [18438/18469] Built OrderedPairs (10s)
+✔ [18440/18469] Built AngularShift (2.3s)
+ℹ [18441/18469] Built ChooseMask (2.4s)
+info: ChooseMask.lean:61:0: 'ETCap.choose_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18444/18469] Built DensityLevel (2.4s)
+warning: DensityLevel.lean:23:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DensityLevel.lean:23:76: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18446/18469] Built JetProfile (1.9s)
+warning: JetProfile.lean:31:2: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: JetProfile.lean:34:33: Variable name `h₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: JetProfile.lean:34:45: Variable name `h'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18448/18469] Built DiskProfile (2.1s)
+✔ [18450/18469] Built TraceEnergy (2.2s)
+⚠ [18452/18469] Built TraceSum (1.7s)
+warning: TraceSum.lean:33:8: Unused tactic linter: `simp only [Function.comp_apply, List.map_map]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18454/18469] Built NoDiscLaw (1.9s)
+warning: NoDiscLaw.lean:26:38: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, mixed, ETHardy.convolution]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoDiscLaw.lean:78:0: 'ETNoLaw.no_disc_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18456/18469] Built ET8 (1.7s)
+warning: ET8.lean:52:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: ET8.lean:78:0: @[expose] def ET749.r : Set ℕ → ℕ → ℕ :=
+fun A n => {p ∈ Finset.HasAntidiagonal.antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A}.card
+info: ET8.lean:79:0: ET8.arbitrarily_large_eight_core (A : Set ℕ) (hA : ∃ N, ∀ n ≥ N, ∃ a ∈ A, ∃ b ∈ A, a + b = n) (N : ℕ) :
+  ∃ n ≥ N, 8 ≤ r A n
+info: ET8.lean:80:0: 'ET8.infinitely_often_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ET8.lean:81:0: 'ET8.infinitely_often_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ET8.lean:82:0: 'ET8.arbitrarily_large_eight_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18458/18469] Built Density (1.6s)
+info: Density.lean:41:0: ET8.positive_lower_density_eight_core (A : Set ℕ) (hA : ∃ N, ∀ n ≥ N, ∃ a ∈ A, ∃ b ∈ A, a + b = n)
+  (hbounded : ∃ K, ∀ (n : ℕ), r A n ≤ K) :
+  ∃ δ, 0 < δ ∧ ∃ x₀, ∀ x ≥ x₀, δ * ↑x ≤ ↑{n ∈ Finset.range (x + 1) | 8 ≤ r A n}.card
+info: Density.lean:42:0: 'ET8.positive_lower_density_eight_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18460/18469] Built LogMass (1.8s)
+✔ [18462/18469] Built Harmonic (1.8s)
+ℹ [18464/18469] Built LogDensity (1.8s)
+info: LogDensity.lean:111:0: ET8.lower_log_density_eight_core (A : Set ℕ) (hA : ∃ N, ∀ n ≥ N, ∃ a ∈ A, ∃ b ∈ A, a + b = n) {K : ℝ} (hK₀ : 8 ≤ K)
+  (hK : ∀ (n : ℕ), ↑(r A n) ≤ K) :
+  2 * (134 / 125 - (8 - 4 * √3)) / ((K - 2) * (K - 6)) ≤ liminf (logRatio (exceptional A)) atTop
+info: LogDensity.lean:112:0: 'ET8.lower_log_density_eight_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogDensity.lean:113:0: 'ET8.lower_log_density_eight_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18467/18469] Built Solution (1.6s)
+info: Solution.lean:64:0: 'ET8.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:65:0: 'ET8.r_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:66:0: 'ET8.logRatioEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:67:0: 'ET8.arbitrarily_large_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:68:0: 'ET8.positive_lower_density_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:69:0: 'ET8.lower_log_density_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:70:0: 'ET8.lower_log_density_eight_cap_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18469 jobs).
+exit=0
+$ lake env lean Solution.lean
+'ET8.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ET8.r_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ET8.logRatioEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ET8.arbitrarily_large_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ET8.positive_lower_density_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ET8.lower_log_density_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ET8.lower_log_density_eight_cap_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+PASS: all 87 modules compiled from source; four compared declarations have exactly the three standard axioms.
+$ lake env sh -ec for m do echo "Checking $m"; leanchecker -v "$m"; done sh Abel Hardy Mean LogCalculus LogShift DiskWave Levels Variance Residues Moments Upper JetLinear JetData JetForms JetAddress JetSparse CertLeaf0 CertSum0_0 CertLeaf1 CertSum0_1 CertLeaf2 CertSum0_2 CertLeaf3 CertSum0_3 CertLeaf4 CertSum0_4 CertLeaf5 CertSum0_5 CertSum1_0 CertLeaf10 CertSum0_10 CertRemainder CertSum0_11 CertLeaf6 CertSum0_6 CertLeaf7 CertSum0_7 CertLeaf8 CertSum0_8 CertLeaf9 CertSum0_9 CertSum1_1 CertSum0_12 CertSum0_13 CertSum0_14 CertSum0_15 CertSum0_16 CertSum1_2 CertSum2_0 JetCheck JetKernel GramAlgebra CircleState Radial Evaluation Projection Filtered LinearLoss ScalarMean ScaleGap CapMean ChooseMask Profiles DiscFamily DiscShift AngularShift CircleSwap AverageShift DiskProfile FiniteLaw OrderedPairs EnergySeries TraceEnergy TraceSum PowerLimit BinomialProfile JetProfile NoDiscLaw ET8 SparseWindows DensityLevel Density LogMass Harmonic LogDensity Challenge Solution
+Checking Abel
+replaying Abel
+Checking Hardy
+replaying Hardy
+Checking Mean
+replaying Mean
+Checking LogCalculus
+replaying LogCalculus
+Checking LogShift
+replaying LogShift
+Checking DiskWave
+replaying DiskWave
+Checking Levels
+replaying Levels
+Checking Variance
+replaying Variance
+Checking Residues
+replaying Residues
+Checking Moments
+replaying Moments
+Checking Upper
+replaying Upper
+Checking JetLinear
+replaying JetLinear
+Checking JetData
+replaying JetData
+Checking JetForms
+replaying JetForms
+Checking JetAddress
+replaying JetAddress
+Checking JetSparse
+replaying JetSparse
+Checking CertLeaf0
+replaying CertLeaf0
+Checking CertSum0_0
+replaying CertSum0_0
+Checking CertLeaf1
+replaying CertLeaf1
+Checking CertSum0_1
+replaying CertSum0_1
+Checking CertLeaf2
+replaying CertLeaf2
+Checking CertSum0_2
+replaying CertSum0_2
+Checking CertLeaf3
+replaying CertLeaf3
+Checking CertSum0_3
+replaying CertSum0_3
+Checking CertLeaf4
+replaying CertLeaf4
+Checking CertSum0_4
+replaying CertSum0_4
+Checking CertLeaf5
+replaying CertLeaf5
+Checking CertSum0_5
+replaying CertSum0_5
+Checking CertSum1_0
+replaying CertSum1_0
+Checking CertLeaf10
+replaying CertLeaf10
+Checking CertSum0_10
+replaying CertSum0_10
+Checking CertRemainder
+replaying CertRemainder
+Checking CertSum0_11
+replaying CertSum0_11
+Checking CertLeaf6
+replaying CertLeaf6
+Checking CertSum0_6
+replaying CertSum0_6
+Checking CertLeaf7
+replaying CertLeaf7
+Checking CertSum0_7
+replaying CertSum0_7
+Checking CertLeaf8
+replaying CertLeaf8
+Checking CertSum0_8
+replaying CertSum0_8
+Checking CertLeaf9
+replaying CertLeaf9
+Checking CertSum0_9
+replaying CertSum0_9
+Checking CertSum1_1
+replaying CertSum1_1
+Checking CertSum0_12
+replaying CertSum0_12
+Checking CertSum0_13
+replaying CertSum0_13
+Checking CertSum0_14
+replaying CertSum0_14
+Checking CertSum0_15
+replaying CertSum0_15
+Checking CertSum0_16
+replaying CertSum0_16
+Checking CertSum1_2
+replaying CertSum1_2
+Checking CertSum2_0
+replaying CertSum2_0
+Checking JetCheck
+replaying JetCheck
+Checking JetKernel
+replaying JetKernel
+Checking GramAlgebra
+replaying GramAlgebra
+Checking CircleState
+replaying CircleState
+Checking Radial
+replaying Radial
+Checking Evaluation
+replaying Evaluation
+Checking Projection
+replaying Projection
+Checking Filtered
+replaying Filtered
+Checking LinearLoss
+replaying LinearLoss
+Checking ScalarMean
+replaying ScalarMean
+Checking ScaleGap
+replaying ScaleGap
+Checking CapMean
+replaying CapMean
+Checking ChooseMask
+replaying ChooseMask
+Checking Profiles
+replaying Profiles
+Checking DiscFamily
+replaying DiscFamily
+Checking DiscShift
+replaying DiscShift
+Checking AngularShift
+replaying AngularShift
+Checking CircleSwap
+replaying CircleSwap
+Checking AverageShift
+replaying AverageShift
+Checking DiskProfile
+replaying DiskProfile
+Checking FiniteLaw
+replaying FiniteLaw
+Checking OrderedPairs
+replaying OrderedPairs
+Checking EnergySeries
+replaying EnergySeries
+Checking TraceEnergy
+replaying TraceEnergy
+Checking TraceSum
+replaying TraceSum
+Checking PowerLimit
+replaying PowerLimit
+Checking BinomialProfile
+replaying BinomialProfile
+Checking JetProfile
+replaying JetProfile
+Checking NoDiscLaw
+replaying NoDiscLaw
+Checking ET8
+replaying ET8
+Checking SparseWindows
+replaying SparseWindows
+Checking DensityLevel
+replaying DensityLevel
+Checking Density
+replaying Density
+Checking LogMass
+replaying LogMass
+Checking Harmonic
+replaying Harmonic
+Checking LogDensity
+replaying LogDensity
+Checking Challenge
+replaying Challenge
+Checking Solution
+replaying Solution
+exit=0
+PASS: all 87 module replays, including both interfaces. 2026-11-30T07:11:44.716592+00:00
+
+Additional repository, source, workflow and metadata checks
+Public base commit abddb74731131c3f68ee5b29249767920c9235e6. All 62 old Lean sources, root LICENSE and workflow matched the Git blobs in its complete GitHub tree.
+Official repository-wide Lean source scan: {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 149} issues=0
+lean --deps-json: isModule=true, no header errors for all 149 sources.
+Longest source: (733, 'CertRemainder.lean')
+Challenge physical lines and bytes: 54 2110
+SHA-256 of sorted sha256sum-format input list (85 Lean sources): 4d6c58b8f1b3647216b880b272652af0faadb443ab85d00fdea123568a870cac
+Reverse module port and internal renaming: all 85 files match the density sources byte-for-byte.
+SHA-256 of sorted sha256sum-format output list (87 Lean sources): 6b717fd090df415c7c7259ab680d1dfabfa81d78ec176ad328dc98e14651b9fb
+87-source scan: no native_decide, added axiom, sorryAx, admit, unsafe, extern or implemented_by. Four intentional sorry tokens, all in Challenge.
+Official metadata load/provenance: pass. source-based / substantive-development. Taxonomies, maintainer, Apache-2.0 and four alignment entries agree.
+Verified public repository-root Apache-2.0 text SHA-256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+Official workflow input parser: pass for palomar (base SHA used in local parser test only).
+Official workflow input parser: pass for palomar-limsup8 (base SHA used in local parser test only).

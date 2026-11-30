@@ -1,0 +1,156 @@
+version: "v0.4"
+project:
+  name: "Eight ordered representations in asymptotic bases of order two, with density bounds"
+  description: >-
+    Let A be a set of nonnegative integers such that every sufficiently large
+    integer is a sum of two members of A. Write r(n) for the number of ordered
+    representations, counting a diagonal pair once. Then r(n) is at least eight
+    for arbitrarily large n. If r is uniformly bounded, the set E of such n
+    has positive lower natural density. Thus a counterexample to the
+    Erdős–Turán unboundedness conjecture would have this density property.
+    For a uniform bound K at least 8, the lower logarithmic density of E is
+    at least 2(134/125 − (8 − 4√3))/((K − 2)(K − 6)), and exceeds 1/30000
+    when K = 8. The proof combines second and fourth moments of a generating
+    function with an exact certificate of degree 32. The method reaches eight
+    and leaves the unboundedness conjecture open. In a literature review on
+    30 November 2026, the unconditional asymptotic bound we could verify was
+    six infinitely often (Konstantoulas, 2013). Borwein–Choi–Chu (2006,
+    Theorem 1.1) assume representations at every nonnegative integer and
+    obtain a supremum of at least eight. Li–Chen (2017), Ding–Zhao
+    (arXiv:2307.12311) and Ding–Sun–Zhao (2026) attribute the asymptotic
+    infinitely-often bound of eight to that paper. We could not locate a
+    proof of that implication in the works surveyed. The present argument
+    likely supplies a proof of an assertion already treated as known.
+  authors: ["Asaka (GitHub: Asaka-Astronage)"]
+  responsible_maintainers: ["Asaka (GitHub: Asaka-Astronage)"]
+  license: "Apache-2.0"
+classification:
+  arxiv: [math.NT]
+  msc2020: ["11B13", "11B34"]
+sources:
+  - title: "Eight ordered representations in every asymptotic basis of order two"
+    type: paper
+    relationship: formalizes
+    id: "https://github.com/Asaka-Astronage/erdos-logarithmic-representations/blob/abddb74731131c3f68ee5b29249767920c9235e6/LIMSUP-EIGHT.tex"
+    note: >-
+      The project's prior manuscript and public 79-module development give the
+      unconditional bound. This package includes its moving-window extension
+      for both density statements. The published manuscript at this revision
+      covers the unconditional statement.
+  - title: "On a problem of Sidon in additive number theory, and on some related problems"
+    authors: ["Paul Erdős", "Pál Turán"]
+    type: paper
+    relationship: background
+    id: "https://www.renyi.hu/~p_erdos/1941-01.pdf"
+    note: "1941 paper on additive representations and the origin of the unboundedness problem."
+  - title: "Erdős Problem #28"
+    type: web discussion
+    relationship: background
+    id: "https://www.erdosproblems.com/28"
+    note: "The conjecture asks for unbounded representation counts on an asymptotic additive basis."
+  - title: "An old conjecture of Erdős–Turán on additive bases"
+    authors: ["Peter Borwein", "Stephen Choi", "Frank Chu"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1090/S0025-5718-05-01777-1"
+    location: "2006, Theorem 1.1 (author manuscript)"
+    note: "Every coefficient is positive and the conclusion is a supremum bound. The author manuscript is available at https://www.sfu.ca/~schoia/paper/erdos.pdf."
+  - title: "Lower bounds for a conjecture of Erdős and Turán"
+    authors: ["Ioannis Konstantoulas"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.4064/aa159-4-1"
+    location: "2013, Theorem 1"
+    note: "Ordered r exceeds five infinitely often when the upper density of missing sums is below 1/10. Generating functions give an analytic precedent."
+  - title: "On additive representation functions"
+    authors: ["Y.-L. Li", "Y.-G. Chen"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1017/S0004972717000302"
+    note: "The 2017 introduction attributes the bound eight to Borwein–Choi–Chu in the asymptotic-basis setting."
+  - title: "A new upper bound on Ruzsa's number on the Erdős–Turán conjecture"
+    authors: ["Yuchen Ding", "Lilu Zhao"]
+    type: paper
+    relationship: independently-proves
+    id: "https://arxiv.org/abs/2307.12311v6"
+    note: >-
+      The object of this relationship is specifically the infinitely-often
+      assertion for asymptotic bases stated in the 2023 introduction and
+      attributed there to Borwein–Choi–Chu. The compared Lean theorem proves
+      that assertion independently. The paper's main result concerns finite
+      cyclic groups.
+  - title: "An improved upper bound on the Ruzsa number"
+    authors: ["Yuchen Ding", "Yu-Chen Sun", "Lilu Zhao"]
+    type: paper
+    relationship: background
+    id: "https://arxiv.org/abs/2607.06167v1"
+    note: "The 2026 introduction repeats the attribution of the asymptotic assertion."
+  - title: "An improvement of Konstantoulas' density constant"
+    authors: ["Huixi Li", "Zihan Zhang"]
+    type: paper
+    relationship: background
+    id: "https://arxiv.org/abs/2605.30922v1"
+    note: "Gives eight infinitely often under an additional lower Abel-density condition on the level r = 4."
+  - title: "Bloch functions, asymptotic variance, and geometric zero packing"
+    authors: ["Haakan Hedenmalm"]
+    type: paper
+    relationship: background
+    id: "https://arxiv.org/abs/1602.03358"
+    note: "Related extremal questions about weighted sizes of analytic functions on the disk. The degree-32 moment inequalities and certificate here are proved in the development itself."
+  - title: "Theory of Hᵖ Spaces"
+    authors: ["Peter L. Duren"]
+    type: book
+    relationship: background
+    id: "ISBN 978-0-12-225150-4"
+    note: "General background on integral means and Taylor coefficients for the disk arguments. The specific moment bounds are derived in this project."
+  - title: "Zeros of Gaussian Analytic Functions and Determinantal Point Processes"
+    authors: ["J. Ben Hough", "Manjunath Krishnapur", "Yuval Peres", "Bálint Virág"]
+    type: book
+    relationship: background
+    id: "https://doi.org/10.1090/ulect/051"
+    note: "Background on random analytic functions with independent complex Gaussian coefficients, as used in the manuscript's limit-of-method example."
+related_formalizations:
+  - id: "https://github.com/Asaka-Astronage/erdos-logarithmic-representations/blob/abddb74731131c3f68ee5b29249767920c9235e6/LIMSUP-EIGHT.md"
+    relationship: builds-on
+    note: "The public account links the original Lean archive and independent certificate checkers. This project contains all 85 proof modules, including the density extension."
+status:
+  scope: >-
+    Eventual coverage over the nonnegative integers. The infinitely-often
+    theorem has no upper-bound assumption. The two density conclusions use a
+    uniform bound for every n. The explicit constant is for logarithmic
+    density. For natural density the statement gives an existential positive
+    constant. The moment relaxation admits a Gaussian model at the next cap.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [Codex]
+      tool_setup: "Developed the analytic argument, certificate and Lean proofs, including the density extension. Ported the modules and prepared the registry comparison."
+    - method: agent
+      models: ["Claude (Opus)"]
+      tool_setup: "Independently rederived the analytic reduction and wrote an exact rational certificate checker for the infinitely-often result."
+    - method: agent
+      models: [ChatGPT]
+      tool_setup: "Independently checked the analytic reduction and certificate using integer Bareiss elimination, and reviewed the moving-window density argument and constants."
+  notes: "Asaka maintains the repository. AI systems produced the proof and its formalization."
+review:
+  status: agent-reviewed
+  reviewers: ["Claude (Opus)", ChatGPT]
+  notes: "Human expert peer review is pending. The independent agent checks are described in the prior manuscript and project account."
+fidelity:
+  divergences: >-
+    The explicit count for natural density includes zero and the endpoint x.
+    Logarithmic density uses the positive integers through x and natural log x.
+    Values at x = 0 or 1 under Lean's total division do not affect the liminf.
+    The density implications constrain any hypothetical bounded counterexample.
+    Existence of such a basis and priority of the infinitely-often statement
+    remain open in this account.
+alignment:
+  namespace: ET8
+  statements:
+    - {source: "Asymptotic limsup bound", lean: ET8.arbitrarily_large_eight, module: Solution, status: proved, note: "For every lower cutoff there is an ordered count of at least eight."}
+    - {source: "D1, natural density", lean: ET8.positive_lower_density_eight, module: Solution, status: proved, note: "A positive linear lower bound for the count at every sufficiently large cutoff."}
+    - {source: "D1, lower logarithmic density", lean: ET8.lower_log_density_eight, module: Solution, status: proved, note: "The explicit radical bound for all real uniform bounds K at least eight."}
+    - {source: "D1, specialization at K = 8", lean: ET8.lower_log_density_eight_cap_eight, module: Solution, status: proved, note: "The lower logarithmic density strictly exceeds 1/30000."}

@@ -1,0 +1,105 @@
+name = "limsup8_palomar"
+version = "0.1.0"
+defaultTargets = ["Proofs", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "Proofs"
+roots = [
+  "Abel",
+  "Hardy",
+  "Mean",
+  "LogCalculus",
+  "LogShift",
+  "DiskWave",
+  "Levels",
+  "Variance",
+  "Residues",
+  "Moments",
+  "Upper",
+  "JetLinear",
+  "JetData",
+  "JetForms",
+  "JetAddress",
+  "JetSparse",
+  "CertLeaf0",
+  "CertSum0_0",
+  "CertLeaf1",
+  "CertSum0_1",
+  "CertLeaf2",
+  "CertSum0_2",
+  "CertLeaf3",
+  "CertSum0_3",
+  "CertLeaf4",
+  "CertSum0_4",
+  "CertLeaf5",
+  "CertSum0_5",
+  "CertSum1_0",
+  "CertLeaf10",
+  "CertSum0_10",
+  "CertRemainder",
+  "CertSum0_11",
+  "CertLeaf6",
+  "CertSum0_6",
+  "CertLeaf7",
+  "CertSum0_7",
+  "CertLeaf8",
+  "CertSum0_8",
+  "CertLeaf9",
+  "CertSum0_9",
+  "CertSum1_1",
+  "CertSum0_12",
+  "CertSum0_13",
+  "CertSum0_14",
+  "CertSum0_15",
+  "CertSum0_16",
+  "CertSum1_2",
+  "CertSum2_0",
+  "JetCheck",
+  "JetKernel",
+  "GramAlgebra",
+  "CircleState",
+  "Radial",
+  "Evaluation",
+  "Projection",
+  "Filtered",
+  "LinearLoss",
+  "ScalarMean",
+  "ScaleGap",
+  "CapMean",
+  "ChooseMask",
+  "Profiles",
+  "DiscFamily",
+  "DiscShift",
+  "AngularShift",
+  "CircleSwap",
+  "AverageShift",
+  "DiskProfile",
+  "FiniteLaw",
+  "OrderedPairs",
+  "EnergySeries",
+  "TraceEnergy",
+  "TraceSum",
+  "PowerLimit",
+  "BinomialProfile",
+  "JetProfile",
+  "NoDiscLaw",
+  "ET8",
+  "SparseWindows",
+  "DensityLevel",
+  "Density",
+  "LogMass",
+  "Harmonic",
+  "LogDensity",
+]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

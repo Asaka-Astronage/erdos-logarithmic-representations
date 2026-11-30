@@ -1,0 +1,387 @@
+Local Comparator on Darwin arm64, Lean v4.37.0-rc1.
+The temporary config adds the bundled NanoDa and con-ron exactly as in the starter.
+Linux bwrap isolation is available in the separate public full preflight.
+$ lake comparator --config ../scratch/comparator-local.json --inadvisably-no-sandbox
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [3991/3993] Replayed Challenge
+warning: Challenge.lean:29:8: declaration uses `sorry`
+warning: Challenge.lean:34:8: declaration uses `sorry`
+warning: Challenge.lean:41:8: declaration uses `sorry`
+warning: Challenge.lean:48:8: declaration uses `sorry`
+Build completed successfully (3993 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, ET8.arbitrarily_large_eight, ET8.positive_lower_density_eight, ET8.lower_log_density_eight, ET8.lower_log_density_eight_cap_eight, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [18296/18464] Replayed Mean
+warning: Mean.lean:58:33: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18302/18464] Replayed DiskWave
+warning: DiskWave.lean:38:23: Variable name `hz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DiskWave.lean:64:45: This simp argument is unused:
+  Complex.div_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [argument, Complex.norm_exp, norm_phase, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: DiskWave.lean:85:0: 'ETWave.wave_holo' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18314/18464] Replayed JetLinear
+warning: JetLinear.lean:50:17: This simp argument is unused:
+  Vector.getElem_set
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bump, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetLinear.lean:52:17: This simp argument is unused:
+  Vector.getElem_set
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bump, h, hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [18320/18464] Replayed JetAddress
+info: JetAddress.lean:52:0: 'ETJets.decode_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18322/18464] Replayed JetSparse
+warning: JetSparse.lean:20:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: JetSparse.lean:20:59: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18348/18464] Replayed CertSum1_0
+warning: CertSum1_0.lean:380:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18374/18464] Replayed CertSum1_1
+warning: CertSum1_1.lean:262:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18376/18464] Replayed CertSum0_12
+warning: CertSum0_12.lean:33:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18378/18464] Replayed CertSum0_13
+warning: CertSum0_13.lean:56:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18380/18464] Replayed CertSum0_14
+warning: CertSum0_14.lean:91:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18382/18464] Replayed CertSum0_15
+warning: CertSum0_15.lean:136:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18384/18464] Replayed CertSum0_16
+warning: CertSum0_16.lean:127:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18386/18464] Replayed CertSum1_2
+warning: CertSum1_2.lean:376:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18388/18464] Replayed CertSum2_0
+warning: CertSum2_0.lean:377:27: This simp argument is unused:
+  valRow_scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valRow_append, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [18390/18464] Replayed JetCheck
+info: JetCheck.lean:20:0: 'ETJets.noFiniteModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18392/18464] Replayed JetKernel
+warning: JetKernel.lean:65:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: JetKernel.lean:74:10: This simp argument is unused:
+  min_eq_left hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_right hl, hd, hl, show min u v ≤ (i + j) / 2 by omega, he, hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetKernel.lean:74:25: This simp argument is unused:
+  max_eq_right hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_left hl, hd, hl, show min u v ≤ (i + j) / 2 by omega, he, hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetKernel.lean:76:10: This simp argument is unused:
+  min_eq_right hl'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_left hl', hd, hl', show min i j ≤ (i + j) / 2 by omega, he, hv,
+    s.symm (min i j, max i j) (min u v, max u v)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetKernel.lean:76:27: This simp argument is unused:
+  max_eq_left hl'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_right hl', hd, hl', show min i j ≤ (i + j) / 2 by omega, he, hv,
+    s.symm (min i j, max i j) (min u v, max u v)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: JetKernel.lean:79:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: JetKernel.lean:88:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: JetKernel.lean:151:0: 'ETJets.noKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18398/18464] Replayed Radial
+warning: Radial.lean:22:12: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  Real.exp_natC̲a̲s̲t̲_mul
+warning: Radial.lean:46:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Radial.lean:46:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18400/18464] Replayed Evaluation
+warning: Evaluation.lean:55:89: This simp argument is unused:
+  Real.norm_eq_abs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dcoef, mem_range.mp hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18402/18464] Replayed Projection
+warning: Projection.lean:29:53: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Projection.lean:29:64: Variable name `hr'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18404/18464] Replayed Filtered
+warning: Filtered.lean:17:50: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [norm_phase, Real.norm_eq_abs, abs_of_pos (rad_pos _), rad_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Filtered.lean:33:12: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [norm_phase, Real.norm_eq_abs, abs_of_pos (rad_pos _), rad_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [18414/18464] Replayed ChooseMask
+info: ChooseMask.lean:61:0: 'ETCap.choose_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18420/18464] Replayed DiscShift
+warning: DiscShift.lean:35:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DiscShift.lean:36:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DiscShift.lean:35:73: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DiscShift.lean:36:35: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18430/18464] Replayed FiniteLaw
+warning: FiniteLaw.lean:118:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FiniteLaw.lean:137:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FiniteLaw.lean:121:62: This simp argument is unused:
+  ← List.map_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [State.eval_weighted, cmix, Int.cast_list_sum]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteLaw.lean:132:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteLaw.lean:132:60: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [18434/18464] Replayed EnergySeries
+info: EnergySeries.lean:63:4: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [18438/18464] Replayed TraceSum
+warning: TraceSum.lean:33:8: Unused tactic linter: `simp only [Function.comp_apply, List.map_map]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18444/18464] Replayed JetProfile
+warning: JetProfile.lean:31:2: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: JetProfile.lean:34:33: Variable name `h₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: JetProfile.lean:34:45: Variable name `h'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18446/18464] Replayed NoDiscLaw
+warning: NoDiscLaw.lean:26:38: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, mixed, ETHardy.convolution]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoDiscLaw.lean:78:0: 'ETNoLaw.no_disc_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18448/18464] Replayed ET8
+warning: ET8.lean:52:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: ET8.lean:78:0: @[expose] def ET749.r : Set ℕ → ℕ → ℕ :=
+fun A n => {p ∈ Finset.HasAntidiagonal.antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A}.card
+info: ET8.lean:79:0: ET8.arbitrarily_large_eight_core (A : Set ℕ) (hA : ∃ N, ∀ n ≥ N, ∃ a ∈ A, ∃ b ∈ A, a + b = n) (N : ℕ) :
+  ∃ n ≥ N, 8 ≤ r A n
+info: ET8.lean:80:0: 'ET8.infinitely_often_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ET8.lean:81:0: 'ET8.infinitely_often_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ET8.lean:82:0: 'ET8.arbitrarily_large_eight_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18452/18464] Replayed DensityLevel
+warning: DensityLevel.lean:23:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DensityLevel.lean:23:76: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [18454/18464] Replayed Density
+info: Density.lean:41:0: ET8.positive_lower_density_eight_core (A : Set ℕ) (hA : ∃ N, ∀ n ≥ N, ∃ a ∈ A, ∃ b ∈ A, a + b = n)
+  (hbounded : ∃ K, ∀ (n : ℕ), r A n ≤ K) :
+  ∃ δ, 0 < δ ∧ ∃ x₀, ∀ x ≥ x₀, δ * ↑x ≤ ↑{n ∈ Finset.range (x + 1) | 8 ≤ r A n}.card
+info: Density.lean:42:0: 'ET8.positive_lower_density_eight_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18460/18464] Replayed LogDensity
+info: LogDensity.lean:111:0: ET8.lower_log_density_eight_core (A : Set ℕ) (hA : ∃ N, ∀ n ≥ N, ∃ a ∈ A, ∃ b ∈ A, a + b = n) {K : ℝ} (hK₀ : 8 ≤ K)
+  (hK : ∀ (n : ℕ), ↑(r A n) ≤ K) :
+  2 * (134 / 125 - (8 - 4 * √3)) / ((K - 2) * (K - 6)) ≤ liminf (logRatio (exceptional A)) atTop
+info: LogDensity.lean:112:0: 'ET8.lower_log_density_eight_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogDensity.lean:113:0: 'ET8.lower_log_density_eight_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18462/18464] Replayed Solution
+info: Solution.lean:64:0: 'ET8.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:65:0: 'ET8.r_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:66:0: 'ET8.logRatioEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:67:0: 'ET8.arbitrarily_large_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:68:0: 'ET8.positive_lower_density_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:69:0: 'ET8.lower_log_density_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:70:0: 'ET8.lower_log_density_eight_cap_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18464 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, ET8.arbitrarily_large_eight, ET8.positive_lower_density_eight, ET8.lower_log_density_eight, ET8.lower_log_density_eight_cap_eight, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 52139 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+exit=0
+$ leanexport Solution -- <same exports as positive run> > solution.ndjson
+exit=0
+
+Negative control on independent Challenge copy: r: p.2 ∈ A)).card -> p.2 ∈ A)).card + 1
+$ <home>/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean -o Challenge.olean Challenge.lean
+Challenge.lean:29:8: warning: declaration uses `sorry`
+Challenge.lean:34:8: warning: declaration uses `sorry`
+Challenge.lean:41:8: warning: declaration uses `sorry`
+Challenge.lean:48:8: warning: declaration uses `sorry`
+exit=0
+$ leanexport Challenge -- <same exports as positive run> > challenge.ndjson
+exit=0
+$ lake comparator --config comparator.json --inadvisably-no-sandbox --challenge-from-export <workspace>/scratch/negative/r/challenge.ndjson --solution-from-export <workspace>/scratch/negative/solution.ndjson
+WARNING: Sandbox disabled, this run is not trustworthy.
+error: Const does not match between challenge and target 'ET8.r'
+exit=1
+
+Negative control on independent Challenge copy: logRatioEight: Real.log x -> (Real.log x + 1)
+$ <home>/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean -o Challenge.olean Challenge.lean
+Challenge.lean:29:8: warning: declaration uses `sorry`
+Challenge.lean:34:8: warning: declaration uses `sorry`
+Challenge.lean:41:8: warning: declaration uses `sorry`
+Challenge.lean:48:8: warning: declaration uses `sorry`
+exit=0
+$ leanexport Challenge -- <same exports as positive run> > challenge.ndjson
+exit=0
+$ lake comparator --config comparator.json --inadvisably-no-sandbox --challenge-from-export <workspace>/scratch/negative/logRatioEight/challenge.ndjson --solution-from-export <workspace>/scratch/negative/solution.ndjson
+WARNING: Sandbox disabled, this run is not trustworthy.
+error: Const does not match between challenge and target 'ET8.logRatioEight'
+exit=1
+PASS: reference accepted and both deliberately altered definitions rejected by name.
