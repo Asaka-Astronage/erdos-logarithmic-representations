@@ -10,19 +10,22 @@ Swapping two distinct summands gives two representations. A diagonal pair counts
 
 ## Prior work
 
-Konstantoulas (2013, Theorem 1) gives six infinitely often, including for asymptotic bases. Borwein, Choi and Chu (2006, Theorem 1.1) give a supremum of at least eight under positivity of every square coefficient. Later introductions, including Li–Chen and Ding–Zhao, attribute the asymptotic infinitely-often statement to that paper. The stated hypotheses and conclusion in the cited theorem leave an additional implication to establish. Li–Zhang give eight infinitely often under a further Abel-density condition. This manuscript supplies a direct proof from eventual coverage. Priority is uncertain, and human expert review is pending. [Konstantoulas](https://doi.org/10.4064/aa159-4-1) · [Borwein–Choi–Chu](https://doi.org/10.1090/S0025-5718-05-01777-1) · [Li–Chen](https://doi.org/10.1017/S0004972717000302) · [Ding–Zhao](https://arxiv.org/abs/2307.12311v6) · [Li–Zhang](https://arxiv.org/abs/2605.30922v1)
+Konstantoulas (2013, Theorem 1) gives six infinitely often, including for asymptotic bases. Borwein, Choi and Chu (2006, Theorem 1.1) give a supremum of at least eight under positivity of every square coefficient. The introductions of Li–Chen (2017) and Ding–Zhao (2023) attribute the asymptotic infinitely-often statement to that paper. The stated hypotheses and conclusion in the cited theorem leave an additional implication to establish. Li–Zhang give eight infinitely often under a further Abel-density condition. This manuscript supplies a direct proof from eventual coverage. The sources examined leave open whether this is a new theorem or the first proof we could locate of a statement already treated as known. An earlier proof may exist. Human expert review is pending. [Konstantoulas](https://doi.org/10.4064/aa159-4-1) · [Borwein–Choi–Chu](https://doi.org/10.1090/S0025-5718-05-01777-1) · [Li–Chen](https://doi.org/10.1017/S0004972717000302) · [Ding–Zhao](https://arxiv.org/abs/2307.12311v6) · [Li–Zhang](https://arxiv.org/abs/2605.30922v1)
 
 ## Proof and reproduction
 
-The Lean entry point is `ET8.arbitrarily_large_eight` in `lean/ET8.lean`. The proof constructs second and fourth moment kernels, bounds a normalized moment assuming an eventual cap of seven, and excludes that bound with a rational certificate. All 79 Lean modules were rebuilt and replayed with `leanchecker` in a separate build. The main theorem uses `propext`, `Classical.choice`, and `Quot.sound`. The finite obstruction is checked inside the Lean kernel. Two Python checkers independently check the rational matrix certificate used in the manuscript.
+At the paper-review stage on 30 November 2026, Lean formalization was still incomplete. Three implementations checked the finite rational dual certificate. ChatGPT and Claude Opus also independently reviewed the analytic reduction on paper and concluded that it was valid. ChatGPT checked all 578 leading principal minors of the 66 shifted matrices with integer Bareiss elimination. Claude Opus independently reconstructed the dual expression and obtained the same strict contradiction using exact rational arithmetic.
 
-With Elan and Python 3 installed, run the following in a writable directory.
+By 12:53 JST that day, the independent rebuild and kernel replay covered the entire theorem, including the analytic step. The Lean entry point is `ET8.arbitrarily_large_eight` in `lean/ET8.lean`. The proof constructs second and fourth moment kernels, bounds a normalized moment assuming an eventual cap of seven, and excludes that bound with a rational certificate. All 79 Lean modules were rebuilt and replayed with `leanchecker` in a separate build. The main theorem uses `propext`, `Classical.choice`, and `Quot.sound`. The finite obstruction is checked inside the Lean kernel. The archive contains the rational and integer checkers. The third checker can be downloaded separately and run against the same certificate. [Claude Opus’s rational checker](check_limsup8_opus.py)
+
+With Elan and Python 3 installed, save the ZIP and the third checker in the same writable directory and run the following.
 
 ~~~sh
 unzip et-limsup-eight.zip
 cd et-limsup-eight
 python3 -B analysis/check_analytic.py analysis/analytic32.json
 python3 -B analysis/check_integer.py analysis/analytic32.json
+python3 -B ../check_limsup8_opus.py analysis/analytic32.json
 python3 -B analysis/model_check.py
 lake exe cache get
 sh check.sh --fresh
