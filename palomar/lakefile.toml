@@ -1,0 +1,50 @@
+name = "theorem_l_palomar"
+version = "0.1.0"
+defaultTargets = ["Proofs", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "Proofs"
+roots = [
+  "BarrierOne",
+  "BlockTables",
+  "ChooseBlocks",
+  "Coordinates",
+  "Corollary",
+  "Counting",
+  "Digits",
+  "Erdos10",
+  "FiberGeometry",
+  "FiniteStage",
+  "GoodCoordinates",
+  "IntegerLift",
+  "IntegerStage",
+  "LiveGeometry",
+  "LogBoundCore",
+  "ModularCount",
+  "Moments",
+  "OrderThree",
+  "Parabolas",
+  "ProjectionCount",
+  "ProjectionMoments",
+  "SequenceBounds",
+  "Stage3",
+  "StageSequence",
+  "StrongNeg",
+  "TableCount",
+  "TheoremL",
+  "Thin",
+  "Triangular",
+  "TriangularThree",
+]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

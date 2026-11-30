@@ -1,0 +1,165 @@
+Local project build and public-interface axiom audit, 2026-11-30 JST
+Darwin arm64. Dependencies use workspace-private copies of the pinned package caches.
+Initial project output .lake/build: absent. No project .olean files reused.
+$ lean --version
+Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+exit=0
+$ lake --version
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+exit=0
+mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8 (matches manifest; tracked files clean)
+plausible 0d8633efc105d6b15b59a8103614ae0291ee8827 (matches manifest; tracked files clean)
+LeanSearchClient 146200e1ecbf7397e361475b5c0905adc5fe0670 (matches manifest; tracked files clean)
+importGraph cf947504529b8e2ee114e852133d13e4ac923e9b (matches manifest; tracked files clean)
+proofwidgets 197b8bdfd8bbfea6dff6ac04170a710b231c3aaa (matches manifest; tracked files clean)
+aesop 637fdbb8689a3387a82568b07355231f892144d7 (matches manifest; tracked files clean)
+Qq ad0c9f87cfe7b41b93446472004724a1646a22f4 (matches manifest; tracked files clean)
+batteries 87486d547af639cb39c01f0d2f8025aa47d7dde1 (matches manifest; tracked files clean)
+Cli c830de39b67d5d447d854a4e390fff9bb0a9c897 (matches manifest; tracked files clean)
+Mathlib toolchain and canonical manifest dependency closure match.
+$ lake build
+⚠ [18293/18359] Built Challenge (879ms)
+warning: Challenge.lean:29:8: declaration uses `sorry`
+warning: Challenge.lean:36:8: declaration uses `sorry`
+warning: Challenge.lean:42:8: declaration uses `sorry`
+warning: Challenge.lean:50:8: declaration uses `sorry`
+warning: Challenge.lean:56:8: declaration uses `sorry`
+ℹ [18296/18359] Built LogBoundCore (2.3s)
+info: LogBoundCore.lean:178:0: 'LogBoundCore.digit_overflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:179:0: 'LogBoundCore.triangular_line_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:180:0: 'LogBoundCore.line_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:181:0: 'LogBoundCore.product_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:182:0: 'LogBoundCore.product_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:183:0: 'LogBoundCore.fiber_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18298/18359] Built Counting (1.0s)
+info: Counting.lean:48:0: 'LogBound.card_le_of_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Counting.lean:49:0: 'LogBound.exists_outside_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18300/18359] Built TriangularThree (2.5s)
+info: TriangularThree.lean:94:0: 'TriangularThree.extend_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriangularThree.lean:95:0: 'TriangularThree.extend_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18301/18359] Built IntegerLift (2.9s)
+info: IntegerLift.lean:121:0: 'LogBound.lift_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerLift.lean:122:0: 'LogBound.lift_reps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerLift.lean:123:0: 'LogBound.common_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18304/18359] Built Parabolas (3.3s)
+info: Parabolas.lean:172:0: 'LogBound.three_parabolas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Parabolas.lean:173:0: 'LogBound.row_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18306/18359] Built TableCount (2.2s)
+info: TableCount.lean:74:0: 'LogBound.table_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableCount.lean:75:0: 'LogBound.choose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18308/18359] Built Triangular (2.3s)
+info: Triangular.lean:93:0: 'LogBound.triangular_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triangular.lean:94:0: 'LogBound.all_tables_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18310/18359] Built Stage3 (10s)
+info: Stage3.lean:110:0: 'Stage3.two_newton' depends on axioms: [propext]
+info: Stage3.lean:111:0: 'Stage3.repeated_cubic' depends on axioms: [propext]
+info: Stage3.lean:112:0: 'Stage3.two_atom_branch' depends on axioms: [propext, Quot.sound]
+info: Stage3.lean:113:0: 'Stage3.branch_label_factor' depends on axioms: [propext, Quot.sound]
+info: Stage3.lean:114:0: 'Stage3.inverse_pencil' depends on axioms: [propext]
+info: Stage3.lean:115:0: 'Stage3.zero_weight_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3.lean:116:0: 'Stage3.shifted11_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18312/18359] Built Moments (2.0s)
+ℹ [18314/18359] Built ProjectionCount (2.1s)
+info: ProjectionCount.lean:77:0: 'LogBound.projection_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProjectionCount.lean:78:0: 'LogBound.projection_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18316/18359] Built ProjectionMoments (1.9s)
+info: ProjectionMoments.lean:105:0: 'LogBound.mean_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProjectionMoments.lean:106:0: 'LogBound.mean_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18318/18359] Built FiberGeometry (1.9s)
+info: FiberGeometry.lean:101:0: 'LogBound.onLine_of_no_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberGeometry.lean:102:0: 'LogBound.triple_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberGeometry.lean:103:0: 'LogBound.fiber_card_of_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18320/18359] Built Coordinates (2.2s)
+info: Coordinates.lean:111:0: 'LogBound.good_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18322/18359] Built BlockTables (2.1s)
+info: BlockTables.lean:137:0: 'LogBound.through_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BlockTables.lean:138:0: 'LogBound.accepting_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BlockTables.lean:139:0: 'LogBound.row_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18324/18359] Built GoodCoordinates (2.8s)
+info: GoodCoordinates.lean:96:0: 'LogBound.good_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18326/18359] Built ChooseBlocks (2.3s)
+info: ChooseBlocks.lean:96:0: 'LogBound.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18328/18359] Built LiveGeometry (2.3s)
+info: LiveGeometry.lean:113:0: 'LogBound.paths_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiveGeometry.lean:114:0: 'LogBound.first_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18330/18359] Built FiniteStage (2.2s)
+info: FiniteStage.lean:192:0: 'LogBound.bad_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteStage.lean:193:0: 'LogBound.choose_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteStage.lean:194:0: 'LogBound.choose_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteStage.lean:195:0: 'LogBound.finite_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18332/18359] Built Digits (2.1s)
+info: Digits.lean:77:0: 'LogBound.encode_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Digits.lean:78:0: 'LogBound.labels_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18334/18359] Built ModularCount (2.2s)
+info: ModularCount.lean:76:0: 'LogBound.corrected_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ModularCount.lean:77:0: 'LogBound.finite_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18336/18359] Built BarrierOne (2.5s)
+info: BarrierOne.lean:95:0: 'LogBound.common_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BarrierOne.lean:96:0: 'LogBound.weighted_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18338/18359] Built IntegerStage (2.1s)
+info: IntegerStage.lean:88:0: 'LogBound.integer_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18340/18359] Built StageSequence (1.0s)
+info: StageSequence.lean:77:0: 'LogBound.exists_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18342/18359] Built SequenceBounds (1.8s)
+info: SequenceBounds.lean:126:0: 'LogBound.union_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SequenceBounds.lean:127:0: 'LogBound.active_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SequenceBounds.lean:128:0: 'LogBound.growth_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18344/18359] Built TheoremL (1.9s)
+info: TheoremL.lean:139:0: 'LogBound.r_eq_orderedPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TheoremL.lean:140:0: 'LogBound.union_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TheoremL.lean:141:0: 'LogBound.theorem_L_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TheoremL.lean:142:0: 'LogBound.theorem_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18346/18359] Built Corollary (2.2s)
+info: Corollary.lean:30:0: 'LogBound.ratio_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18348/18359] Built Thin (2.3s)
+info: Thin.lean:113:0: 'LogBound.theorem_L_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18350/18359] Built StrongNeg (1.9s)
+info: StrongNeg.lean:43:0: 'strong_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18352/18359] Built Erdos10 (1.8s)
+info: Erdos10.lean:53:0: 'erdos_1989_10_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18354/18359] Built Solution (1.5s)
+info: Solution.lean:59:0: 'ErdosLog.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:60:0: 'ErdosLog.countUpTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:61:0: 'ErdosLog.theorem_L_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:62:0: 'ErdosLog.ratio_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:63:0: 'ErdosLog.theorem_L_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:64:0: 'ErdosLog.StrongNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:65:0: 'ErdosLog.erdos_1989_10_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18357/18359] Built OrderThree (9.2s)
+info: OrderThree.lean:302:0: 'OrderThree.moment_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderThree.lean:303:0: 'OrderThree.weighted13_hole' depends on axioms: [propext, Quot.sound]
+info: OrderThree.lean:304:0: 'OrderThree.two_old_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderThree.lean:305:0: 'OrderThree.union_of_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderThree.lean:306:0: 'OrderThree.from_finite_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18359 jobs).
+exit=0
+$ lake env lean Solution.lean
+'ErdosLog.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosLog.countUpTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosLog.theorem_L_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosLog.ratio_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosLog.theorem_L_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosLog.StrongNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosLog.erdos_1989_10_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+All 30 development modules and both interface modules built.
+
+Local source and metadata preflight, PalomarSubmission 351a8fde2398f75215fc3e4ada37061d0ef4f151
+Projected source layout: all 30 original Lean paths plus 32 nested Lean paths.
+Palomar inspect_lean_sources: {"schema_version": 1, "module_required": true, "maximum_lines": 10000, "files_checked": 62} ; issues=0
+Maximum physical lines: 308
+Lean --deps-json confirmed isModule=true and no header errors for all 62 files.
+Challenge physical lines and bytes: 62 2578
+Palomar load_formalization_metadata: passed its structural checks (not the licence detector).
+Derived origin and repository role: original substantive-development
+Classification: {'arxiv': ['math.NT'], 'msc2020': ['11B13', '11B34']}
+All five metadata alignment entries match the Comparator targets.
+project.license=TODO; no repository-root licence at the base commit. Licence check BLOCKED.
+Tested official workflow input parser locally with the base SHA as a stand-in; no dispatch.
+Workflow arguments parsed; request ID: preflight001
+
+Legacy entry point (regression check in a scratch copy of the 30 ported root sources)
+$ sh verify-lean.sh
+Used the public base script and only pinned dependency search paths. Empty temporary build directory.
+Lean default kernel accepts the solution
+exit=0

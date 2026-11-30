@@ -1,0 +1,112 @@
+version: "v0.4"
+project:
+  name: "A thin additive basis of order two with sublogarithmic representation counts"
+  description: >-
+    There exists a set S of positive integers such that every sufficiently large
+    integer n is a sum of two elements of S. Counting ordered pairs, including
+    a diagonal pair once, the number of representations is at most
+    C log n / log log n for every sufficiently large n. The same S has at most
+    c sqrt(n) elements up to n. Its representation count divided by log n tends
+    to zero, giving a counterexample to Erdős's 1989 logarithmic conjecture
+    and its thin-basis variant. Whether every asymptotic basis of order two
+    has unbounded representation counts remains open.
+  authors: ["Asaka (GitHub: Asaka-Astronage)"]
+  responsible_maintainers: ["Asaka (GitHub: Asaka-Astronage)"]
+  license: "Apache-2.0" # Chosen by the maintainer on 2026-11-30; full text in the repository-root LICENSE.
+classification:
+  arxiv: [math.NT]
+  msc2020: ["11B13", "11B34"]
+sources:
+  - title: "An additive basis with sublogarithmic representation counts (Theorem L)"
+    type: original-proof
+    relationship: other
+    id: "https://github.com/Asaka-Astronage/erdos-logarithmic-representations/tree/a5aa783584c9dffb511ddaa62504f8c654d467a6"
+    location: "THEOREM-L.tex and the accompanying Lean development"
+    note: >-
+      This project first presented the integer construction. Prefix-dependent
+      vertical shifts control the maximum number of representations involving
+      all earlier stages together. The finite-field blocks have earlier sources.
+  - title: "Some old and new problems on additive and combinatorial number theory"
+    authors: ["Paul Erdős"]
+    type: paper
+    relationship: background
+    id: "https://combinatorica.hu/~p_erdos/1989-33.pdf"
+    location: "Annals of the New York Academy of Sciences 555 (1989), p. 181, (2), and p. 182, (10) and (11)"
+    note: >-
+      Equation (2) conjectures a positive logarithmic limsup. The thin-basis
+      assertions on p. 182 imply an unbounded logarithmic ratio. The formal
+      statements record the negations of (2) and (10). The contradiction to
+      the stronger (11) follows from the same upper bound.
+  - title: "Erdős Problem #28"
+    type: web discussion
+    relationship: background
+    id: "https://www.erdosproblems.com/28"
+    note: "Distinguishes the unboundedness conjecture from the stronger logarithmic conjecture in the commentary."
+  - title: "The analogue of Erdős–Turán conjecture in Z_m"
+    authors: ["Yong-Gao Chen"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1016/j.jnt.2008.03.005"
+    location: "Journal of Number Theory (2008), Lemma 2"
+    note: "Finite-group representation bound for the three-parabola ingredient."
+  - title: "A note on a result of Ruzsa, II"
+    authors: ["Min Tang"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1017/S0004972710000353"
+    location: "Bulletin of the Australian Mathematical Society (2010), Lemma 2.3"
+    note: "The finite-field stage uses this family of three parabolas. Its coverage and multiplicity bounds are proved in Lean."
+  - title: "Fourth moments, weighted Fourier control, and dense representation levels in complete additive bases"
+    authors: ["Yueer Yang"]
+    type: paper
+    relationship: background
+    id: "https://zenodo.org/records/22667324"
+    location: "2026, Lemma 3.1 and sections 3–6"
+    note: "Shares the finite-field coefficients, affine changes and digit transfer. Yang controls a fourth moment and obtains a different pointwise maximum."
+related_formalizations:
+  - id: "https://github.com/Asaka-Astronage/erdos-logarithmic-representations/tree/a5aa783584c9dffb511ddaa62504f8c654d467a6"
+    relationship: builds-on
+    note: "Module port of this project's own published proofs, with an independent statement file using Mathlib's natural-number antidiagonal."
+status:
+  scope: >-
+    The compared results concern order two, eventual coverage, and an eventual
+    pointwise upper bound. The thinness bound holds at every natural n for the
+    same witness. The current construction gives the log n / log log n scale.
+    The written barrier concerns peaks in the particular family of stages.
+    This submission proves neither a universal matching lower bound nor the
+    unboundedness conjecture of Erdős and Turán.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [Codex]
+      tool_setup: "Developed the construction, proof and main Lean formalization. Prepared and tested the module port and Comparator interface."
+    - method: agent
+      models: [Claude]
+      tool_setup: "Independently rederived and rechecked the argument, rebuilt the Lean proof, and contributed the ratio, thinness and conjecture-negation checks."
+    - method: other
+      models: [ChatGPT]
+      tool_setup: "Checked the correspondence of the Lean statements with the mathematical claims and examined the written proof for gaps."
+  notes: "Asaka maintains the public repository. The mathematical construction, proof and formalization used AI."
+review:
+  status: agent-reviewed
+  reviewers: [Claude, ChatGPT]
+  notes: "Independent AI rederivation, statement audit and local mechanical checks. Human expert peer review is pending."
+fidelity:
+  divergences: >-
+    Counts ordered pairs, so a bound on this count also bounds the unordered
+    count. Thinness uses the inclusive count through n where Erdős uses a strict
+    cutoff. Since zero is excluded and the inclusive estimate holds for every n,
+    the witness also satisfies the strict-cutoff estimate. The comparison for
+    (10) states its negation explicitly. Equation (11) is a mathematical
+    consequence discussed in the account. Priority has not been established by peer review.
+alignment:
+  namespace: ErdosLog
+  statements:
+    - {source: "Theorem L", lean: ErdosLog.theorem_L_positive, module: Solution, status: proved, note: "A positive basis with an eventual pointwise logarithmic upper bound."}
+    - {source: "Ratio corollary", lean: ErdosLog.ratio_tendsto_zero, module: Solution, status: proved, note: "There exists a positive basis with r(n)/log n tending to zero."}
+    - {source: "Thin-basis corollary", lean: ErdosLog.theorem_L_thin, module: Solution, status: proved, note: "The same witness also has O(sqrt(n)) counting function."}
+    - {source: "Erdős (1989), (2)", lean: ErdosLog.StrongNeg, module: Solution, status: proved, note: "Negates the existence of a positive logarithmic threshold met infinitely often for every cofinite sumset."}
+    - {source: "Erdős (1989), (10)", lean: ErdosLog.erdos_1989_10_false, module: Solution, status: proved, note: "Negates the unbounded logarithmic ratio claimed for every thin basis."}

@@ -1,0 +1,125 @@
+Local Comparator, Darwin arm64, 2026-11-30 JST
+Lean v4.37.0-rc1, workspace-private pinned dependencies.
+The transient config is comparator.json plus external_kernels for the bundled nanoda_bin and con-ron, as in the starter CI.
+Linux bwrap is unavailable on this host. The local run uses the documented no-sandbox flag. The published workflow uses protected Linux verification.
+$ lake comparator --config ../scratch/comparator-local.json --inadvisably-no-sandbox
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [3991/3993] Replayed Challenge
+warning: Challenge.lean:29:8: declaration uses `sorry`
+warning: Challenge.lean:36:8: declaration uses `sorry`
+warning: Challenge.lean:42:8: declaration uses `sorry`
+warning: Challenge.lean:50:8: declaration uses `sorry`
+warning: Challenge.lean:56:8: declaration uses `sorry`
+Build completed successfully (3993 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, ErdosLog.theorem_L_positive, ErdosLog.ratio_tendsto_zero, ErdosLog.theorem_L_thin, ErdosLog.StrongNeg, ErdosLog.erdos_1989_10_false, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+ℹ [18292/18346] Replayed LogBoundCore
+info: LogBoundCore.lean:178:0: 'LogBoundCore.digit_overflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:179:0: 'LogBoundCore.triangular_line_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:180:0: 'LogBoundCore.line_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:181:0: 'LogBoundCore.product_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:182:0: 'LogBoundCore.product_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBoundCore.lean:183:0: 'LogBoundCore.fiber_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18294/18346] Replayed Counting
+info: Counting.lean:48:0: 'LogBound.card_le_of_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Counting.lean:49:0: 'LogBound.exists_outside_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18296/18346] Replayed TableCount
+info: TableCount.lean:74:0: 'LogBound.table_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableCount.lean:75:0: 'LogBound.choose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18298/18346] Replayed Parabolas
+info: Parabolas.lean:172:0: 'LogBound.three_parabolas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Parabolas.lean:173:0: 'LogBound.row_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18300/18346] Replayed Triangular
+info: Triangular.lean:93:0: 'LogBound.triangular_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Triangular.lean:94:0: 'LogBound.all_tables_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18302/18346] Replayed ProjectionCount
+info: ProjectionCount.lean:77:0: 'LogBound.projection_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProjectionCount.lean:78:0: 'LogBound.projection_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18306/18346] Replayed ProjectionMoments
+info: ProjectionMoments.lean:105:0: 'LogBound.mean_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProjectionMoments.lean:106:0: 'LogBound.mean_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18308/18346] Replayed FiberGeometry
+info: FiberGeometry.lean:101:0: 'LogBound.onLine_of_no_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberGeometry.lean:102:0: 'LogBound.triple_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberGeometry.lean:103:0: 'LogBound.fiber_card_of_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18310/18346] Replayed Coordinates
+info: Coordinates.lean:111:0: 'LogBound.good_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18312/18346] Replayed BlockTables
+info: BlockTables.lean:137:0: 'LogBound.through_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BlockTables.lean:138:0: 'LogBound.accepting_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BlockTables.lean:139:0: 'LogBound.row_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18314/18346] Replayed GoodCoordinates
+info: GoodCoordinates.lean:96:0: 'LogBound.good_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18316/18346] Replayed ChooseBlocks
+info: ChooseBlocks.lean:96:0: 'LogBound.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18318/18346] Replayed LiveGeometry
+info: LiveGeometry.lean:113:0: 'LogBound.paths_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiveGeometry.lean:114:0: 'LogBound.first_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18320/18346] Replayed FiniteStage
+info: FiniteStage.lean:192:0: 'LogBound.bad_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteStage.lean:193:0: 'LogBound.choose_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteStage.lean:194:0: 'LogBound.choose_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteStage.lean:195:0: 'LogBound.finite_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18322/18346] Replayed Digits
+info: Digits.lean:77:0: 'LogBound.encode_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Digits.lean:78:0: 'LogBound.labels_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18324/18346] Replayed ModularCount
+info: ModularCount.lean:76:0: 'LogBound.corrected_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ModularCount.lean:77:0: 'LogBound.finite_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18326/18346] Replayed IntegerLift
+info: IntegerLift.lean:121:0: 'LogBound.lift_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerLift.lean:122:0: 'LogBound.lift_reps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerLift.lean:123:0: 'LogBound.common_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18328/18346] Replayed IntegerStage
+info: IntegerStage.lean:88:0: 'LogBound.integer_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18330/18346] Replayed StageSequence
+info: StageSequence.lean:77:0: 'LogBound.exists_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18332/18346] Replayed SequenceBounds
+info: SequenceBounds.lean:126:0: 'LogBound.union_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SequenceBounds.lean:127:0: 'LogBound.active_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SequenceBounds.lean:128:0: 'LogBound.growth_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18334/18346] Replayed TheoremL
+info: TheoremL.lean:139:0: 'LogBound.r_eq_orderedPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TheoremL.lean:140:0: 'LogBound.union_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TheoremL.lean:141:0: 'LogBound.theorem_L_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TheoremL.lean:142:0: 'LogBound.theorem_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18336/18346] Replayed Thin
+info: Thin.lean:113:0: 'LogBound.theorem_L_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18338/18346] Replayed Erdos10
+info: Erdos10.lean:53:0: 'erdos_1989_10_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18340/18346] Replayed Corollary
+info: Corollary.lean:30:0: 'LogBound.ratio_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18342/18346] Replayed StrongNeg
+info: StrongNeg.lean:43:0: 'strong_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18344/18346] Replayed Solution
+info: Solution.lean:59:0: 'ErdosLog.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:60:0: 'ErdosLog.countUpTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:61:0: 'ErdosLog.theorem_L_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:62:0: 'ErdosLog.ratio_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:63:0: 'ErdosLog.theorem_L_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:64:0: 'ErdosLog.StrongNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:65:0: 'ErdosLog.erdos_1989_10_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18346 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, ErdosLog.theorem_L_positive, ErdosLog.ratio_tendsto_zero, ErdosLog.theorem_L_thin, ErdosLog.StrongNeg, ErdosLog.erdos_1989_10_false, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 44297 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+exit=0
+
+Definition-body negative controls (separate scratch exports, after the passing run).
+For each control, the only change to Challenge.lean was adding 1 to the indicated
+count. Solution and comparator.json stayed identical. The submitted project was
+not modified. Both checks were expected to reject before kernel replay.
+r 1  WARNING: Sandbox disabled, this run is not trustworthy.
+error: Const does not match between challenge and target 'ErdosLog.r'
+
+countUpTo 1  WARNING: Sandbox disabled, this run is not trustworthy.
+error: Const does not match between challenge and target 'ErdosLog.countUpTo'
+

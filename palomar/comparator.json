@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ErdosLog.theorem_L_positive",
+    "ErdosLog.ratio_tendsto_zero",
+    "ErdosLog.theorem_L_thin",
+    "ErdosLog.StrongNeg",
+    "ErdosLog.erdos_1989_10_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
