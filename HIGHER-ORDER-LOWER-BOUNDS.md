@@ -10,6 +10,8 @@ $$
 
 In particular $L_3=24$ and $L_4=96$. The multiplier is 4 for $3\le h\le6$ and 3 for $7\le h\le10$. These thresholds are lower bounds on infinitely-often counts. Their optimality is open. The proof uses a bound on the moment at order $h-1$ with the same angular weight as the moments at orders $1$ and $h$.
 
+A subsequent written proof gives at least $4h!$ ordered representations for arbitrarily large targets for every $h\ge3$. Its four underlying $h$-element subsets can avoid any prescribed finite set of summands. [Stronger written proof](HIGHER-ORDER-FOUR-REPRESENTATIONS.md)
+
 ## Prior work
 
 Theorem 1.2 of Cao-Labora, Rué and Spiegel implies infinitely many counts of at least $2h!$. An eventual cap below $2h!$ and eventual coverage would give exactly one strictly increasing representation at all targets outside a set of density zero. Indeed, under a uniform bound, $A(x)=O(x^{1/h})$ and the number of targets through $x$ admitting a repeated summand is $O_h(A(x)^{h-1})$. The strictly increasing count stays bounded on exceptional targets, so its mean squared deviation from one would tend to zero, which contradicts their theorem. The surveyed sources contain closely related moment methods. The priority of the new thresholds is uncertain, and human expert review is pending. [Cao-Labora–Rué–Spiegel](https://arxiv.org/abs/1911.12313) · [Erdős–Nathanson, general-order context](https://combinatorica.hu/~p_erdos/1987-25.pdf)
