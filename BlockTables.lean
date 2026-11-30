@@ -1,4 +1,8 @@
-import Coordinates
+module
+
+public import Coordinates
+
+@[expose] public section
 
 namespace LogBound
 open Finset

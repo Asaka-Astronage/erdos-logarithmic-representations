@@ -1,5 +1,9 @@
-import TableCount
-import Triangular
+module
+
+public import TableCount
+public import Triangular
+
+@[expose] public section
 
 namespace LogBound
 

@@ -1,4 +1,8 @@
-import Parabolas
+module
+
+public import Parabolas
+
+@[expose] public section
 
 namespace LogBound
 

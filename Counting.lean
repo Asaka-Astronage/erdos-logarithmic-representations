@@ -1,4 +1,8 @@
-import LogBoundCore
+module
+
+public import LogBoundCore
+
+@[expose] public section
 
 namespace LogBound
 

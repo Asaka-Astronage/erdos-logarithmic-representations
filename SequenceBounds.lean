@@ -1,4 +1,8 @@
-import StageSequence
+module
+
+public import StageSequence
+
+@[expose] public section
 
 namespace LogBound
 open Finset Filter Real

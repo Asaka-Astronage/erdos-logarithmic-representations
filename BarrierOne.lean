@@ -1,5 +1,9 @@
-import Digits
-import IntegerLift
+module
+
+public import Digits
+public import IntegerLift
+
+@[expose] public section
 
 namespace LogBound
 open Finset

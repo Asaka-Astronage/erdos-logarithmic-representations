@@ -61,3 +61,5 @@ For each fixed $h\ge3$ and $0<\varepsilon<1$, a separate working note gives a se
 ### Obstructions to three-term coverage over finite fields
 
 A fixed number of scalar-weighted and translated cubic moment curves cannot provide both full three-term coverage in $\mathbb F_p^3$ and a representation bound uniform in $p$. This includes sums mixing different curves, and allows the weights and translations to vary with $p$. A separate argument gives a growing peak for the inverse curve from a cubic field extension. The general arguments are in the written proof. Lean checks the algebraic identities, a zero-sum lower bound and a concrete coverage failure. [Proof and scope](ORDER-THREE-CURVES.md) · [Computational reproduction](ORDER-THREE-CURVES-CHECK.md) · [Related work](ORDER-THREE-CURVES-REFERENCES.md)
+
+Licensed under the [Apache License 2.0](LICENSE).

@@ -1,4 +1,8 @@
-import TheoremL
+module
+
+public import TheoremL
+
+@[expose] public section
 
 namespace LogBound
 open Filter Real Topology

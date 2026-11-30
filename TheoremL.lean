@@ -1,4 +1,8 @@
-import SequenceBounds
+module
+
+public import SequenceBounds
+
+@[expose] public section
 
 namespace LogBound
 open Finset Filter Real

@@ -1,5 +1,9 @@
-import ProjectionCount
-import Moments
+module
+
+public import ProjectionCount
+public import Moments
+
+@[expose] public section
 
 namespace LogBound
 open Finset

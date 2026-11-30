@@ -1,4 +1,8 @@
-import Counting
+module
+
+public import Counting
+
+@[expose] public section
 
 open Finset
 namespace TriangularThree

@@ -1,5 +1,9 @@
-import ModularCount
-import IntegerLift
+module
+
+public import ModularCount
+public import IntegerLift
+
+@[expose] public section
 
 namespace LogBound
 open Finset Real Filter

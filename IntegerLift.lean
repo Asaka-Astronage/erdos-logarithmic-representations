@@ -1,4 +1,8 @@
-import Counting
+module
+
+public import Counting
+
+@[expose] public section
 
 namespace LogBound
 open Finset

@@ -1,4 +1,8 @@
-import FiniteStage
+module
+
+public import FiniteStage
+
+@[expose] public section
 
 namespace LogBound
 open Finset

@@ -1,4 +1,8 @@
-import TheoremL
+module
+
+public import TheoremL
+
+@[expose] public section
 
 open Finset
 open scoped Pointwise BigOperators
@@ -281,7 +285,7 @@ theorem moment_hole {K : Type*} [Field K] (h2 : (2 : K) ≠ 0) (h3 : (3 : K) ≠
     linear_combination hq
 
 /-- F₁₃ の重み 1,2,3 の曲線の全パラメータの標準代表。 -/
-private def weighted13 : List (ℕ × ℕ × ℕ) := do
+def weighted13 : List (ℕ × ℕ × ℕ) := do
   let w ← [1,2,3]
   let t ← List.range 13
   pure ((w*t)%13, (w*t^2)%13, (w*t^3)%13)

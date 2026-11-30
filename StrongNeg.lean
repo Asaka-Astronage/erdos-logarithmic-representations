@@ -1,4 +1,8 @@
-import Corollary
+module
+
+public import Corollary
+
+@[expose] public section
 /-! Claude formulated the negation of the logarithmic conjecture with an independent
 ordered-pair count. The conjecture would require a positive multiple of `log n`
 to be reached infinitely often for every set whose sumset is cofinite. -/

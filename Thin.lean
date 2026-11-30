@@ -1,4 +1,8 @@
-import TheoremL
+module
+
+public import TheoremL
+
+@[expose] public section
 /-! 主任（Claude, 2026-11-29 22:4x JST）: 定理 L の集合は「薄い基底」（|S ∩ [0,n]| ≤ c√n）でもある。
 Erdős, Ann. NY Acad. Sci. 555 (1989) p.182 の (10)「薄い基底なら limsup f(n)/log n = ∞」の否定。 -/
 namespace LogBound

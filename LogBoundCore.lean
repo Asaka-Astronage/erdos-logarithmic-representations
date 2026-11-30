@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! Finite product measures for the independent subtrees of the last three planes.
 The row variables are normalized to [0,1]. No independence within a row is needed. -/
@@ -120,7 +124,7 @@ theorem line_branches {K : Type*} [Field K] (Z slopes : Finset K) (x y dx dy shi
 
 /-- Discard later coordinates of an affine line after the first changing plane.
 The functions shift may depend on all earlier planes of the actual point. -/
-private def linePrefix {K : Type*} [Field K] {d : ℕ} (x y dx dy : Fin d → K)
+def linePrefix {K : Type*} [Field K] {d : ℕ} (x y dx dy : Fin d → K)
     (i : Fin d) (t : K) (j : Fin i.val) : K × K :=
   let k : Fin d := ⟨j.val, lt_trans j.isLt i.isLt⟩
   (x k + dx k*t, y k + dy k*t)

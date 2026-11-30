@@ -1,4 +1,8 @@
-import FiberGeometry
+module
+
+public import FiberGeometry
+
+@[expose] public section
 
 namespace LogBound
 open Finset

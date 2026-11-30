@@ -1,4 +1,8 @@
-import Thin
+module
+
+public import Thin
+
+@[expose] public section
 /-! 主任（Claude, 2026-11-29 22:5x JST）が LogBound の定義を使わずに書いた文面。
 Erdős, Ann. NY Acad. Sci. 555 (1989), p.182, (10): 「A が薄い 2 次の基底（すべての n で A(n) < c√n）なら
 limsup f(n)/log n = ∞」。ここでは A+A が有限個を除く全自然数を含むことを基底とし、

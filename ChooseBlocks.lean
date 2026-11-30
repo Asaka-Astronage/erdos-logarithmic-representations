@@ -1,5 +1,9 @@
-import BlockTables
-import GoodCoordinates
+module
+
+public import BlockTables
+public import GoodCoordinates
+
+@[expose] public section
 
 namespace LogBound
 open Finset Real

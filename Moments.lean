@@ -1,4 +1,8 @@
-import TableCount
+module
+
+public import TableCount
+
+@[expose] public section
 
 namespace LogBound
 open Finset

@@ -1,5 +1,9 @@
-import ChooseBlocks
-import LiveGeometry
+module
+
+public import ChooseBlocks
+public import LiveGeometry
+
+@[expose] public section
 
 namespace LogBound
 open Finset Real Filter

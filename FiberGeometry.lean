@@ -1,4 +1,8 @@
-import ProjectionMoments
+module
+
+public import ProjectionMoments
+
+@[expose] public section
 
 namespace LogBound
 open Finset

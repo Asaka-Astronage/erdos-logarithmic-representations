@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! 三項モーメント曲線の障害に使う代数恒等式と、零和重みでの表現数下界。 -/
 
@@ -78,9 +82,9 @@ theorem zero_weight_triples (A : Finset (Vec F)) (a b c : F) (h j k : Vec F)
   simpa [Finset.card_image_of_injective _ hi] using Finset.card_le_card hsub
 end Counts
 
-private instance : Fact (Nat.Prime 11) := ⟨by decide⟩
+scoped instance : Fact (Nat.Prime 11) := ⟨by decide⟩
 
-private def shifted11 : List (Vec (ZMod 11)) := do
+def shifted11 : List (Vec (ZMod 11)) := do
   let (w, h) ← ([(1, (0,0,0)), (2, (1,0,0)), (3, (0,0,1))] :
     List (ZMod 11 × Vec (ZMod 11)))
   let t ← List.range 11

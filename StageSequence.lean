@@ -1,4 +1,8 @@
-import IntegerStage
+module
+
+public import IntegerStage
+
+@[expose] public section
 
 namespace LogBound
 open Finset Filter
