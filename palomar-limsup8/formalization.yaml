@@ -19,8 +19,11 @@ project:
     obtain a supremum of at least eight. Li–Chen (2017), Ding–Zhao
     (arXiv:2307.12311) and Ding–Sun–Zhao (2026) attribute the asymptotic
     infinitely-often bound of eight to that paper. We could not locate a
-    proof of that implication in the works surveyed. The present argument
-    likely supplies a proof of an assertion already treated as known.
+    proof of that implication in the works surveyed. Hesse (GitHub preprint,
+    29 November 2026, Theorem 1.1(1)) proved the unconditional bound of eight
+    one day earlier with Lean sources. This development is an independent
+    proof and formalization, and the density statements follow briefly from
+    that manuscript's estimates (3.3)-(3.4) and certificate (4.4).
   authors: ["Asaka (GitHub: Asaka-Astronage)"]
   responsible_maintainers: ["Asaka (GitHub: Asaka-Astronage)"]
   license: "Apache-2.0"
@@ -37,6 +40,13 @@ sources:
       unconditional bound. This package includes its moving-window extension
       for both density statements. The published manuscript at this revision
       covers the unconditional statement.
+  - title: "On representation counts of asymptotic additive bases of order two"
+    authors: ["Jana Hesse"]
+    type: paper
+    relationship: independently-proves
+    id: "https://github.com/azxer-gif/erdos-turan-lower-bound-8/tree/8851938685892275deca53cf90b0b3d2d14fea61"
+    location: "v0.1.0, Theorem 1.1(1)"
+    note: "Proves arbitrarily_large_eight one day before this development, with Lean sources. Has priority."
   - title: "On a problem of Sidon in additive number theory, and on some related problems"
     authors: ["Paul Erdős", "Pál Turán"]
     type: paper

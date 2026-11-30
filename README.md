@@ -44,11 +44,11 @@ A working note selects a witness $S$ for Theorem L with the following property. 
 
 ## Eight ordered representations infinitely often
 
-For every asymptotic additive basis of order two, arbitrarily large integers have at least eight ordered representations. Lean verifies the whole argument, including the finite rational obstruction. Several later papers attribute this statement to Borwein, Choi and Chu, whose Theorem 1.1 assumes full coverage and gives a supremum bound. The manuscript gives a direct proof under eventual coverage. Priority is uncertain and expert review is pending. The Erdős–Turán conjecture asks for unbounded counts and remains open. [Theorem, manuscript and Lean reproduction](LIMSUP-EIGHT.md)
+For every asymptotic additive basis of order two, arbitrarily large integers have at least eight ordered representations. Lean verifies the whole argument, including the finite rational obstruction. Several later papers attribute this statement to Borwein, Choi and Chu, whose Theorem 1.1 assumes full coverage and gives a supremum bound. Jana Hesse proved the same theorem one day earlier, with Lean sources (Theorem 1.1(1), [GitHub](https://github.com/azxer-gif/erdos-turan-lower-bound-8/tree/8851938685892275deca53cf90b0b3d2d14fea61), 29 November 2026). The proof and formalization here are independent of that manuscript and do not claim priority. Expert review is pending. The Erdős–Turán conjecture asks for unbounded counts and remains open. [Theorem, manuscript and Lean reproduction](LIMSUP-EIGHT.md)
 
 ## Residue classes and a lower bound of eight
 
-Lean proofs show that the ordered representation count is at least eight infinitely often under residue-class sparsity hypotheses. The upper density of uncovered targets can be less than $5/54$ modulo 3 or less than $1/64$ modulo 4. A separate modulo 4 theorem permits a positive counting ratio when the uncovered targets have density zero. [Statements, proofs, and reproduction](RESIDUE-LOWER-BOUNDS.md)
+Lean proofs show that the ordered representation count is at least eight infinitely often under residue-class sparsity hypotheses. The upper density of uncovered targets can be less than $5/54$ modulo 3 or less than $1/64$ modulo 4. A separate modulo 4 theorem permits a positive counting ratio when the uncovered targets have density zero. Hesse's Theorem 1.1 gives eight infinitely often for every asymptotic basis, and in part (2) under an Abel-density condition on missing sums, so these conditional results are largely subsumed. [Statements, proofs, and reproduction](RESIDUE-LOWER-BOUNDS.md)
 
 ## Convex sequences and missing sums
 
