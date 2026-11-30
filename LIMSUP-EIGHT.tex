@@ -1,0 +1,504 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.08in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\NNzero}{\mathbb N_0}
+\newcommand{\UnitDisk}{\mathbb D}
+\newcommand{\ind}{\mathbf 1}
+\DeclareMathOperator{\tr}{tr}
+\title{Eight ordered representations infinitely often in an asymptotic basis of order two}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Every asymptotic basis of order two in the nonnegative integers represents
+arbitrarily large integers in at least eight ordered ways. This is a partial
+result on the Erd\H{o}s--Tur\'an conjecture. Under an eventual upper bound
+of seven, logarithmic averaging gives two moment kernels for an analytic
+function and its square. The arithmetic bounds their normalized fourth
+moment by a number below $134/125$. A rational certificate in Taylor
+coefficients through degree $32$ excludes this range. We give the
+certificate conventions and describe a Lean verification of the theorem.
+\end{abstract}
+
+\section*{Introduction}
+For $A\subseteq\NNzero=\{0,1,2,\ldots\}$ write
+$r_A(n)=\#\{(a,b)\in A^2:a+b=n\}$. Interchanging two distinct summands
+gives two representations, and an equal-summand pair counts once.
+An asymptotic basis of order two satisfies $r_A(n)>0$ for all sufficiently
+large $n$. The Erd\H{o}s--Tur\'an conjecture predicts that $r_A$ is
+unbounded for each such basis.
+
+\begin{theorem}\label{thm}
+If $A\subseteq\NNzero$ is an asymptotic basis of order two, then for every
+$N_0$ there exists $n\ge N_0$ with $r_A(n)\ge8$.
+\end{theorem}
+
+Two distinctions matter in comparing numerical bounds. Borwein, Choi and
+Chu \cite[Theorem~1.1]{bcc} assume positivity of every coefficient $b_i$
+of the square of a series with nonnegative integer coefficients, starting at $i=0$, and prove
+$\sup_i b_i\ge8$. For an indicator series $b_i=r_A(i)$. A supremum can
+be attained in the initial segment, and a finite modification to cover
+initial holes can alter counts at arbitrarily large indices. For example,
+adjoining one new element $b$ adds two ordered pairs at each $a+b$,
+$a\in A$. The boundedness argument for finite modifications in
+\cite[\S2]{bcc} thus gives no preservation of the particular cap seven.
+
+Li and Chen \cite[p.~380]{lc} define a basis by eventual coverage and
+describe the improvement from six infinitely often to eight in their
+discussion of \cite{bcc}. Ding and Zhao \cite[\S1]{dz} explicitly
+attribute the infinitely-often formulation for asymptotic bases to
+the same paper. These are historical remarks in papers whose own
+theorems concern finite groups. The quantifiers in the cited Theorem~1.1
+leave a further implication to establish. We have not identified a proof
+of that implication in the sources cited here. The purpose of this note
+is to give a direct proof of the asymptotic statement, without a claim of
+priority.
+
+Konstantoulas \cite[Theorem~1]{kon} proves $r_A(n)>5$ infinitely often
+whenever the set of unrepresented integers has upper natural density
+less than $1/10$. This gives six unconditionally for an asymptotic
+basis. Li and Zhang \cite[Theorem~3]{lz} prove $\limsup r_A(n)>7$ under
+a further hypothesis. With $D$ the upper natural density of the holes,
+their condition is
+\[
+ \liminf_{t\uparrow1}(1-t)\sum_{r_A(n)=4}t^n>1/16+3D.
+\]
+For an asymptotic basis $D=0$ and the strict lower bound $1/16$ on the
+level-four density remains. Theorem~\ref{thm} imposes only eventual
+coverage.
+
+The proof compares two estimates for the same pair of kernels. The upper
+estimate comes from the possible values of $r_A$ on the tail. For the
+lower estimate the essential constraint is that the second kernel
+comes from the \emph{square of the very same function} as the first.
+This yields two families of Gram matrices sharing their entries. Only
+their first $33$ degrees and gaps enter the computation.
+
+\section{Two kernels from logarithmic averaging}\label{kernels}
+Suppose the theorem fails. Write $r_n=r_A(n)$ and $u_n=\ind_A(n)$,
+extending both sequences by zero to negative indices. There is a tail
+on which $1\le r_n\le7$, and there is a finite global bound $K_0$.
+If $A(x)=\#(A\cap[0,x])$, then
+\[
+ A(x)^2\le\sum_{n\le2x,\ n\ge0}r_n\le K_0(2x+1).
+\]
+In particular $\sum_{a\in A,\ a>0}1/a<\infty$ by dyadic summation.
+Pairing off unequal summands shows that $r_n$ is odd exactly at
+$n\in\{2a:a\in A\}$. This set has finite harmonic weight away from zero.
+
+Fix an integer $H\ge1$, to be chosen in \S\ref{cap}. On the circle use
+normalized Haar measure $d\theta/(2\pi)$ and the weight
+\[
+ W_H(\theta)=1-\left|H^{-1}\sum_{j=0}^{H-1}e^{ij\theta}\right|^2,
+ \qquad \kappa_h=(H-|h|)_+/H^2 .
+\]
+Thus $0\le W_H\le1$, $\sum_h\kappa_h=1$, and the Fourier coefficients
+of $W_H$ are $\ind_{h=0}-\kappa_h$. Independently choose a real scale
+$1\le N\le T$ with probability measure $dN/(N\log T)$, $T>1$.
+Write $\E_N$ for this scale average. For the joint average $\E_T$
+use the weighted circle and add its missing mass at the zero function.
+On the remaining samples put, for $z\in\UnitDisk=\{|z|<1\}$,
+\[
+ f(\zeta)=\sum_{a\in A}\zeta^a,\qquad
+ s(z)=\frac{1+z}{2(1-z)},\qquad
+ G(z)=\frac{N^{-1/4}}{\sqrt{1-z}}\,
+           f\big(\exp(-s(z)/N+i\theta)\big).
+\]
+Here $\Re s(z)>0$ and the analytic square root has value $1$ at zero.
+
+For $\alpha>0$ abbreviate
+$L_{\alpha,T}(v)=(\log T)^{-1}\sum_{1\le n\le T}v_n/n^\alpha$ and put
+$D_H(x)_n=x_n^2-\sum_h\kappa_h x_n x_{n+h}$. Along a common subsequence
+$T\to\infty$ define
+\[
+ \begin{aligned}
+ c&=\sqrt\pi\lim L_{1/2,T}(u), & m&=\lim L_{1,T}(r),\\
+ c_H&=\sqrt\pi\lim L_{1/2,T}(D_H(u)),&
+ q_H&=\lim L_{1,T}(D_H(r)).
+ \end{aligned}
+\]
+These averages are bounded by the counting estimates above and dyadic
+summation. We may also arrange convergence of the one further bounded
+scalar average $v$ in \S\ref{cap}.
+
+\begin{lemma}\label{twok}
+Locally uniformly for $z,w\in\UnitDisk$ on this subsequence,
+\begin{equation}\label{ker}
+ \E_T G(z)\overline{G(w)}\longrightarrow\frac{c_H}{\sqrt{1-z\bar w}},
+ \qquad
+ \E_T G(z)^2\overline{G(w)^2}\longrightarrow\frac{q_H}{1-z\bar w}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $\alpha\in\{1/2,1\}$ suppose
+$\sum_{1\le n\le x}|v_n|=O((1+x)^\alpha)$. For $\Re b>0$,
+\begin{equation}\label{mellin}
+ \E_N\!\left[N^{-\alpha}\sum_{n\ge1}v_ne^{-bn/N}\right]
+ =\Gamma(\alpha)b^{-\alpha}L_{\alpha,T}(v)+O(1/\log T).
+\end{equation}
+To see this, substitute $x=n/N$ termwise. Before division by $\log T$
+the resulting integral is
+\[
+ \int_0^\infty x^{\alpha-1}e^{-bx}
+       \sum_{x\le n\le Tx,\ n\ge1} v_n n^{-\alpha}\,dx.
+\]
+Each dyadic interval $[y,2y]$, $y\ge1$, has absolute weight $O(1)$.
+The interval $[x,Tx]\cap[1,\infty)$ therefore has absolute weight
+$O(1+\log T)$ for all $x>0$. At fixed $T$ this bound times
+$x^{\alpha-1}e^{-(\Re b)x}$ is integrable and justifies Fubini.
+
+Replacing $[x,Tx]$ by $[1,T]$ changes the weighted sum by
+$O(1+|\log x|)$. Indeed the symmetric difference lies between the two
+left endpoints and between the two right endpoints, each pair separated
+by a factor $\max(x,1/x)$. Only integers at least one count. Each such
+interval meets $O(1+|\log x|)$ dyadic intervals. The error after
+integration is $O(1)$ uniformly for $\Re b\ge\eta>0$, since
+$(1+|\log x|)x^{\alpha-1}e^{-\eta x}$ is integrable. The remaining
+integral is $\Gamma(\alpha)b^{-\alpha}$, with the branch positive on
+the positive real axis. This proves \eqref{mellin}.
+
+For the first kernel expand $f$, and for the second expand $f^2$, whose
+coefficients are $r_n$. The circle integral pairs $n$ with $n+h$ with
+weight $\ind_{h=0}-\kappa_h$. In its exponential we may replace $n+h$
+by $n$. On a fixed closed subdisk $\lvert e^{-h\overline{s(w)}/N}-1\rvert
+=O_H(1/N)$, with the disk understood in the constant. For $x_n=u_n$ or
+$r_n$, the absolute partial sums of $x_nx_{n+h}$ are respectively
+$O((1+y)^{1/2})$ or $O(1+y)$ up to $n=y$. Consequently
+$N^{-\alpha}\sum_{n\ge0}|x_nx_{n+h}|e^{-\eta n/N}=O_\eta(1)$
+by partial summation. Averaging the shift error gives $o(1)$, as does
+the $n=0$ term of size $O(N^{-\alpha})$.
+
+Now take $b=s(z)+\overline{s(w)}$ in \eqref{mellin}. Its real part is
+bounded below on each closed subdisk in both variables. The prefactors
+combine with $b^{-\alpha}$ by
+$(1-z)(1-\bar w)b=1-z\bar w$. The branches agree at $z=w=0$ and
+hence throughout. This gives both limits with the stated uniformity.
+\end{proof}
+
+\section{An upper bound from the tail}\label{cap}
+Set $M_N=N^{-1}f(e^{-1/N})^2=N^{-1}\sum_{n\ge0}r_ne^{-n/N}$.
+The global bound gives $M_N=O(1)$, and summing on the covered tail
+gives $\liminf_{N\to\infty}M_N\ge1$. By \eqref{mellin} at $b=1$,
+\[
+ \E_N M_N\to m,\qquad \E_N\sqrt{M_N}\to c,\qquad
+ \E_N M_N^2\to v
+\]
+where the last convergence is by extraction. In particular $c\ge1$.
+We first estimate the quadratic energy that the circle weight removes.
+
+Put $t_n=H^{-1}\sum_{j=0}^{H-1}r_{n+j}$. For bounded sequences, shifting
+the index by a fixed integer costs $O_H(1/\log T)$ in $L_{1,T}$.
+This follows by summing the differences of reciprocal weights, which
+are $O_H(n^{-2})$ away from the endpoints. Expanding $t_n^2$ and grouping
+the $H-|h|$ pairs of difference $h$ thus gives
+\[
+ L_{1,T}\Big(\sum_h\kappa_h r_n r_{n+h}\Big)
+ =L_{1,T}(t_n^2)+o(1)
+ =\E_N\sum_{n\ge0} w_n t_n^2+o(1),\qquad w_n=N^{-1}e^{-n/N}.
+\]
+Here sequence arguments inside $L_{1,T}$ are indexed by $n$.
+The weights have mass $s_N=1/[N(1-e^{-1/N})]\to1$.
+For each fixed $j$, reindexing the geometric series gives
+$\sum_n w_n r_{n+j}=M_N+O_H(1/N)$, so the same holds for $t_n$.
+Cauchy--Schwarz gives $\sum_n w_n t_n^2\ge(\sum_n w_n t_n)^2/s_N$.
+Its scale average has lower limit at least $v$, since every bounded
+initial interval of scales has vanishing probability.
+
+Away from finitely many holes and the odd levels, $r_n\in\{2,4,6\}$
+on the tail, hence $(r_n-2)(r_n-6)\le0$. The exceptional terms have
+bounded total harmonic error. Using $L_{1,T}(1)\to1$ yields
+\begin{equation}\label{q}
+ q_H\le 8m-12-v .
+\end{equation}
+Write $V(x)=8x-12-x^2$ and $B=8-4\sqrt3$. For $x>0$,
+$V(x)/x=8-x-12/x\le B$. A variance estimate lets us use $c^2$ in
+place of $m$. For independent copies $X,Y$ of $\sqrt{M_N}$ under the
+scale law, $2\operatorname{Var}(X^2)=\E[(X-Y)^2(X+Y)^2]$.
+Given $0<\epsilon<1$, both copies are at least $\sqrt{1-\epsilon}$
+outside a set of probability $o(1)$. They are uniformly bounded.
+Passing to the limit and then letting $\epsilon\downarrow0$ gives
+$v-m^2\ge4(m-c^2)$. Since $m\ge c^2$ and $B<4$, \eqref{q} gives
+\begin{equation}\label{ratio}
+ q_H\le V(m)-(v-m^2)\le Bm-4(m-c^2)\le Bc^2 .
+\end{equation}
+This step allows the density of $A$ to vary with the scale.
+
+To estimate the linear energy removed, put $S_n=A\cap[n-H,n+H]$.
+For all sufficiently large $n$,
+\begin{equation}\label{local}
+ |S_n|^2=\sum_{s=2n-2H}^{2n+2H}r_{S_n}(s)
+ \ \le\sum_{s=2n-2H}^{2n+2H}r_A(s)\le7(4H+1).
+\end{equation}
+The middle sum can include pairs with a summand outside $S_n$.
+Since $\kappa_h\le1/H$, we have
+$0\le c-c_H\le\eta_H c$, where $\eta_H=\sqrt{7(4H+1)}/H$.
+The finite initial segment contributes zero in the limit.
+Choose $H$ so large that $\eta_H<1$ and
+$B/(1-\eta_H)^2<C_*=134/125$.
+This choice is possible since $B<C_*$ and depends on no extracted limit.
+For this fixed $H$, \eqref{ker} at zero and \eqref{ratio} give
+\begin{equation}\label{target}
+ c_H>0,\qquad 0\le C:=q_H/c_H^2<C_* .
+\end{equation}
+
+\section{Finite moment conditions}\label{mom}
+Replace $G$ by $G/\sqrt{c_H}$, so the constants in \eqref{ker} are $1,C$.
+Write
+\[
+ c_i=4^{-i}\binom{2i}{i},\qquad a_i=[z^i]G,\qquad
+ b_k=[z^k]G^2=\sum_{i+j=k}a_i a_j .
+\]
+The two-variable Cauchy coefficient formula in \eqref{ker} gives
+$\E_T a_i\bar a_j\to\ind_{i=j}c_i$ and $\E_T |b_k|^2\to C$.
+At fixed $T$ the functions are uniformly bounded on compact subdisks
+over all samples, so the coefficient integrals commute with expectation.
+In particular $b_0=a_0^2$, and
+$C=\lim\E_T|a_0|^4\ge\lim(\E_T|a_0|^2)^2=1$.
+
+Fix $d=32$ and $\rho=31/32$. Parseval on $|z|=\sqrt\rho$, followed by
+Cauchy--Schwarz for the circle average, gives
+\begin{equation}\label{four}
+ \E_T\left(\sum_{i=0}^d|a_i|^2\rho^i\right)^2
+ \le \int_0^{2\pi}\E_T|G(\sqrt\rho\,e^{it})|^4\frac{dt}{2\pi}
+ \ \longrightarrow\ \frac{C}{1-\rho}.
+\end{equation}
+The limit follows from local uniformity in \eqref{ker}. Each fourth
+moment of fixed indices up to $d$ is bounded by \eqref{four} and
+H\"older's inequality. Take one further subsequence so that all the
+real parts used below converge.
+
+Let $I_k=\{(i,k-i):0\le i\le\lfloor k/2\rfloor\}$, and use
+$h_{ij}=2-\ind_{i=j}$ for a pair in either order. For $0\le k\le d$
+and $p=(i,j),q=(u,v)\in I_k$, put
+\begin{equation}\label{prod}
+ P_k[p,q]=\lim\Re\E_T[a_i a_j\overline{a_u a_v}],
+ \qquad P_k\succeq0,\qquad
+ \sum_{p,q\in I_k}h_p h_qP_k[p,q]=C .
+\end{equation}
+The quadratic form is the limit of expected squared moduli of real
+linear combinations of the products. The equality is the expansion
+of $\E_T|b_k|^2$.
+
+For the second family let $J_g=\{(j+g,j):j\ge0,\ 2j+g\le d\}$,
+$0\le g\le d$. Write $[i,v]$ for the pair $(i,v)$ in increasing
+order. For $(i,j),(u,v)\in J_g$ define
+\begin{equation}\label{mix}
+ H_g[(i,j),(u,v)]=P_{i+v}[[i,v],[j,u]]-\ind_{g=0}c_i c_u,
+ \qquad H_g\succeq0 .
+\end{equation}
+Indeed $i+v=j+u\le d$ since it is the average of $i+j$ and $u+v$.
+The first term is the limiting real Gram entry for
+$a_i\bar a_j$ and $a_u\bar a_v$, by commuting the four factors.
+At $g=0$ center the variables $|a_i|^2$ by their expectations
+before taking the limit. This subtracts exactly $c_i c_u$.
+
+Let $D_I$ denote the diagonal matrix with entries $h_{ij}\rho^{i+j}$
+on any of these index sets $I$. Expanding the left side of
+\eqref{four}, retaining the nonnegative terms with $i+j\le d$, gives
+\begin{equation}\label{trace}
+ \sum_{k=0}^d\tr(D_{I_k}P_k)\le\frac C{1-\rho},
+ \qquad
+ \sum_{g=0}^d\tr(D_{J_g}H_g)\le\frac C{1-\rho}.
+\end{equation}
+Reversing the order of each pair identifies the uncentered second
+sum with the first. Centering subtracts
+$\sum_{2i\le d}\rho^{2i}c_i^2$.
+In particular the second bound follows from the first and \eqref{mix}.
+
+Feasibility at $0<C\le C_*$ implies feasibility at $C_*$. Multiply
+every $P_k$ by $t=C_*/C$ and recompute \eqref{mix}. This multiplies
+each $H_g$ by $t$ and adds $(t-1)(c_i c_u)_{i,u}$ in the zero-gap block.
+Positivity is preserved, the first trace bound scales, and the second
+follows as above. It remains to exclude a single rational value.
+
+\section{A rational certificate}\label{cert}
+\begin{proposition}\label{finite}
+At $C=C_*=134/125$ the real symmetric matrices in
+\eqref{prod}--\eqref{trace} do not exist.
+\end{proposition}
+\begin{proof}
+The finite data in \texttt{analytic32.json} specify a symmetric rational
+matrix $Y$ for each block $X$ in the order
+$P_0,\ldots,P_{32},H_0,\ldots,H_{32}$. Within $I_k$ increase $i$ in
+$(i,k-i)$, and within $J_g$ increase $j$ in $(j+g,j)$. For each block
+read the upper triangle by rows, diagonal included, with column indices
+in increasing order. Divide each signed integer by the common
+\texttt{den} $=10^{11}$ and reflect across the diagonal. These are matrix
+entries before any multiplicity for an off-diagonal position.
+
+Put $\delta=1/100$ and $S=\sum_X\tr(YX)$, using the matrix $Y$ and
+index set $I$ belonging to $X$ in each summand. The first certificate
+check is $Y+\delta D_I\succ0$ for all $66$ blocks. One exact test takes
+the first diagonal entry $p$, checks $p>0$, and replaces the trailing
+matrix $B'$ by $B'-uu^{\mathsf T}/p$, where $u$ is the rest of the first
+column. Iterate to the empty matrix. All $578$ pivots are positive.
+Since the trace of a product of positive semidefinite matrices is
+nonnegative, \eqref{trace} implies
+\begin{equation}\label{nonneg}
+ S+2\delta C_*/(1-\rho)\ge0 .
+\end{equation}
+
+The second check bounds the same expression from above. In $S$
+substitute \eqref{mix}, using the full trace
+$\tr(YX)=\sum_{p,q}Y_{pq}X_{qp}$. Collect the constant $b$ and
+coefficients $d_{k,pq}$ of $P_k[p,q]$, now storing just one term for
+$p\le q$ in the indicated order. In particular the centered block
+contributes $-\sum_{i,u}Y_{(i,i),(u,u)}c_i c_u$ to $b$.
+For each $k$ take $p_0=(0,k)$ and set
+\[
+ \lambda_k=d_{k,p_0p_0}/h_{p_0}^2,\qquad
+ e_{k,pq}=d_{k,pq}-\lambda_k(2-\ind_{p=q})h_ph_q .
+\]
+Subtract $\lambda_k$ times the left side minus the right side of the
+equality in \eqref{prod}. The pivot coefficient vanishes and the
+constant becomes $b+C_*\sum_k\lambda_k$.
+By \eqref{trace} every diagonal entry of $P_k$ is at most
+$M_*=C_*/[(1-\rho)\rho^d]$. Positivity of the $2$-by-$2$ principal
+submatrices gives $|P_k[p,q]|\le M_*$ as well. Thus the upper bound for
+the left side of \eqref{nonneg} is the rational number
+\begin{equation}\label{signed}
+ U(C_*)=b+C_*\sum_k\lambda_k+
+ M_*\sum_{k,p\le q}|e_{k,pq}|+\frac{2\delta C_*}{1-\rho}.
+\end{equation}
+For clarity the finite comparisons from the data are
+\[
+ \begin{aligned}
+ b+C_*\sum_k\lambda_k&<-1, &
+ M_*\sum_{k,p\le q}|e_{k,pq}|&<764/10^9,\\
+ 2\delta C_*/(1-\rho)&=0.68608, &
+ U(C_*)&<-3139/10000 .
+ \end{aligned}
+\]
+There are $1785$ upper-triangular $P$ entries in the residual sum.
+Section~\ref{repro} gives two ways to check the arithmetic. The negative
+upper bound contradicts \eqref{nonneg}.
+\end{proof}
+
+The normalized kernels forced by a tail cap of seven give
+\eqref{target} and the feasible matrices of \S\ref{mom}.
+Proposition~\ref{finite} and the scaling argument exclude them.
+This proves Theorem~\ref{thm}.
+
+\section{The threshold and the Gaussian model}
+The comparison uses $8-4\sqrt3=1.071796\ldots$ on the arithmetic
+side and $134/125=1.072$ on the certificate side. One can also keep
+$C$ variable in \eqref{signed}. Its right side is $b+sC$, where
+\[
+ s=\sum_k\lambda_k+
+ \frac{\sum_{k,p\le q}|e_{k,pq}|}{(1-\rho)\rho^d}
+ +\frac{2\delta}{1-\rho}.
+\]
+The same data give $s>0$ and $1.07277<-b/s<1.07279$. This is the
+zero of the upper bound from this certificate. Determining the least
+feasible $C$ for the finite system would require a matching construction.
+
+To see what happens at the next integer caps, suppose the eventual
+upper bound is $K$ and let $L=2\lfloor K/2\rfloor\ge2$. The even
+positive levels obey $r^2\le(L+2)r-2L$. In the scalar relaxation
+with a constant scale mean $m$ one has $v=m^2$ and $c^2=m$. The
+resulting bound on the residual divided by $c^2$ is
+$L+2-m-2L/m$, whose maximum is $L+2-2\sqrt{2L}$. For $K=8$ and
+$K=9$ one has $L=8$, giving $2$ at $m=4$. Level weights $2/3$ at
+two and $1/3$ at eight have exactly this mean and variance eight.
+
+The analytic conditions admit $C=2$ even when all degrees are retained.
+Take independent centered circular complex Gaussians $a_i$ with
+$\E|a_i|^2=c_i$. Their fourth moments are
+\[
+ \E[a_i a_j\overline{a_u a_v}]
+ =c_i c_j(\ind_{i=u}\ind_{j=v}+\ind_{i=v}\ind_{j=u}).
+\]
+This follows by independence and circular symmetry, with
+$\E|a_i|^4=2c_i^2$ when all indices coincide. The series
+$G(z)=\sum_i a_i z^i$ is almost surely analytic on $\UnitDisk$, since
+$\E\sum_i|a_i|R^i\le\sum_i\sqrt{c_i}R^i<\infty$ along a sequence
+$R\uparrow1$. Its covariance is $(1-z\bar w)^{-1/2}$, and the fourth
+moment formula gives the squared-function kernel $2/(1-z\bar w)$.
+In particular $\E|b_k|^2=2\sum_{i+j=k}c_i c_j=2$, by squaring the
+binomial series. Actual random variables give both Gram inequalities,
+and \eqref{four} gives the trace bounds. Thus seven is the largest
+integer tail cap excluded by this relaxation. The Gaussian example
+establishes feasibility of the moment conditions only.
+
+\section{Reproducing the computation and the formal proof}\label{repro}
+In the accompanying proof directory
+\path{et-limsup-eight}, the certificate checks use
+only the Python standard library. From that directory run, with
+assertions enabled,
+\begin{verbatim}
+python3 -B analysis/check_analytic.py analysis/analytic32.json
+python3 -B analysis/check_integer.py analysis/analytic32.json
+python3 -B analysis/model_check.py
+\end{verbatim}
+The SHA-256 digest of \path{analysis/analytic32.json} is, with the
+two lines concatenated,
+\begin{verbatim}
+35f2ea50661490f5196f58142ef9c936
+c89fdc92f44ecf79a84a82c7bcbb05d1
+\end{verbatim}
+The first program uses rational Schur complements and checks
+\eqref{signed} exactly. The second clears denominators, tests the
+leading principal minors by fraction-free Bareiss elimination, and
+reassembles the coefficients separately. Its coarser entry bound
+$M_*<100$ gives an upper bound below $-313/1000$. The third program
+checks the Gaussian control at degree $32$. Verification of the stored
+certificate needs no numerical optimizer.
+
+The Lean theorem \verb|ET8.arbitrarily_large_eight| in
+\path{lean/ET8.lean} takes an arbitrary set of natural numbers (starting
+at zero) and the explicit eventual representation hypothesis. It returns
+$\forall N\,\exists n\ge N,\ 8\le r_A(n)$, using the filtered ordered
+antidiagonal of $n$ to define the count. Its analytic proof uses real
+Laplace scales. In the logarithm of the scale, averages on $[k+1,2(k+1)]$
+change by $o(1)$ under a bounded translation. The angle shift from
+$\Im s(z)$ tends to zero and the factor $2\Re s(z)$ translates the log
+scale. This gives the radial second and fourth moment profiles.
+A common nonprincipal ultrafilter selects their limits. Parseval and
+coefficient uniqueness recover the needed moments from the radial
+profiles, with tails controlled at a larger radius.
+
+The relevant modules in order of the argument are \texttt{ChooseMask}
+(tail estimate), \texttt{DiskProfile} (radial limits),
+\texttt{PowerLimit} (coefficient limits), and \texttt{FiniteLaw} and
+\texttt{NoDiscLaw} (moment obstruction). The formal finite calculation
+uses $578$ stored integer vectors in a sum-of-squares certificate and
+checks the residual linear form by integer arithmetic in the kernel.
+The JSON matrices provide a separate representation for the paper proof.
+
+The recorded clean build used Lean 4.37.0-rc1 and mathlib revision
+\texttt{31ce06eaadf4a200c0e1407c5f10953cf606b8f8}. To reproduce it,
+run \verb|lake exe cache get| followed by \verb|sh check.sh --fresh| in a
+writable copy of the extracted proof directory, with Elan installed. The script builds the $79$
+modules in \path{lean/modules.txt} in dependency order and runs
+\texttt{leanchecker} on them. The recorded axiom list for the displayed
+theorem is \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}.
+
+\begin{thebibliography}{9}
+\bibitem{bcc} P. Borwein, S. Choi and F. Chu,
+An old conjecture of Erd\H{o}s--Tur\'an on additive bases,
+\emph{Math. Comp.} \textbf{75} (2006), 475--484.
+\href{https://www.sfu.ca/~schoia/paper/erdos.pdf}{Author manuscript},
+Theorem~1.1 and \S2.
+\bibitem{dz} Y. Ding and L. Zhao,
+A new upper bound on Ruzsa's number on the Erd\H{o}s--Tur\'an conjecture,
+\href{https://arxiv.org/abs/2307.12311v6}{arXiv:2307.12311v6} (2023).
+\bibitem{kon} I. Konstantoulas,
+Lower bounds for a conjecture of Erd\H{o}s and Tur\'an,
+\emph{Acta Arith.} \textbf{159} (2013), 301--314.
+\href{https://doi.org/10.4064/aa159-4-1}{doi:10.4064/aa159-4-1}.
+\bibitem{lc} Y.-L. Li and Y.-G. Chen,
+On additive representation functions,
+\emph{Bull. Aust. Math. Soc.} \textbf{96} (2017), 380--388.
+\href{https://doi.org/10.1017/S0004972717000302}{doi:10.1017/S0004972717000302}.
+\bibitem{lz} H. Li and Z. Zhang,
+An improvement of Konstantoulas' density constant,
+\href{https://arxiv.org/abs/2605.30922v1}{arXiv:2605.30922v1} (2026),
+Theorem~3.
+\end{thebibliography}
+\end{document}

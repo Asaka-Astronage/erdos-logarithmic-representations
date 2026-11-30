@@ -42,6 +42,14 @@ The finite models count representations of the actual integer sets, including cr
 
 A working note selects a witness $S$ for Theorem L with the following property. Every subset $A\subseteq S$ with $r_A(n)=o(\log n/\log\log n)$ satisfies $\liminf_{x\to\infty}|A\cap[0,x]|/\sqrt{x}=0$. Any asymptotic basis that improves the bound must therefore use at least $(\sqrt 2-o(1))\sqrt x$ points outside this $S$ along an unbounded sequence of scales. A separate conditional repair lemma gives an $O(1)$ increase in the representation bound when a thin set has uniformly bounded local counts on square-root-length intervals and at most $O(x^{1/2-\delta})$ missing sums up to $x$. The notes give written proofs and reproducible finite checks. Human expert review and Lean formalization of these new statements are pending. [Deletion obstruction](DELETION-BARRIER.md) · [Conditional repair lemma](DELETION-ABSORPTION.md) · [Finite experiments](DELETION-EXPERIMENTS.md) · [Related work](DELETION-REFERENCES.md)
 
+## Eight ordered representations infinitely often
+
+For every asymptotic additive basis of order two, arbitrarily large integers have at least eight ordered representations. Lean verifies the whole argument, including the finite rational obstruction. Several later papers attribute this statement to Borwein, Choi and Chu, whose Theorem 1.1 assumes full coverage and gives a supremum bound. The manuscript gives a direct proof under eventual coverage. Priority is uncertain and expert review is pending. The Erdős–Turán conjecture asks for unbounded counts and remains open. [Theorem, manuscript and Lean reproduction](LIMSUP-EIGHT.md)
+
+## Residue classes and a lower bound of eight
+
+Lean proofs show that the ordered representation count is at least eight infinitely often under residue-class sparsity hypotheses. The upper density of uncovered targets can be less than $5/54$ modulo 3 or less than $1/64$ modulo 4. A separate modulo 4 theorem permits a positive counting ratio when the uncovered targets have density zero. [Statements, proofs, and reproduction](RESIDUE-LOWER-BOUNDS.md)
+
 ## Convex sequences and missing sums
 
 A separate working note treats integer sequences with eventually nondecreasing gaps. If $a_k=(\pi/8)k^2+o(k^{4/3})$, the sumset misses $\gg X^{2/3}$ integers up to every sufficiently large $X$. An eventually convex asymptotic basis must have equal consecutive gaps at a lower density of at least $0.0964$ among its indices. These are written proofs with finite checks and related work. [Convex sequences and missing sums](CONVEX-GAPS.md)
