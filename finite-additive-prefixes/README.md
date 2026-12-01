@@ -1,0 +1,23 @@
+# Finite additive prefixes with bounded representations
+
+For each row below, the supplied finite set $A\subseteq\mathbb N_0$ represents every integer from $0$ through $N$ as a sum of two of its elements. The ordered representation count is at most $R$ at **every** nonnegative integer. A diagonal pair counts once. The first missing sum of each displayed set is $N+1$.
+
+| Cap $R$ | Last covered integer $N$ | $|A|$ | $\max A$ |
+|---:|---:|---:|---:|
+| 8 | 517 | 54 | 508 |
+| 10 | 1,616 | 102 | 1,542 |
+| 12 | 4,355 | 178 | 4,277 |
+
+These are explicit lower bounds for the best possible prefix lengths. Optimality of the three endpoints and priority for these witnesses are unconfirmed. The computation concerns finite sets. It leaves the Erdős–Turán unboundedness conjecture for infinite bases open.
+
+## Reproduce the checks
+
+The point lists came from a local search. A membership-based check independently confirmed every ordered count through the first missing sum. The included verifier counts all ordered pairs and also checks the cap on sums above the displayed endpoint. [Witness data](witnesses.json) · [Exact verifier](verify.py)
+
+~~~sh
+python3 -B verify.py
+~~~
+
+## Related work
+
+Borwein, Choi and Chu use a related search over zero–one polynomials. Table 1 gives maximum degrees 264 and 328 for their classes with coefficient caps 6 and 7. Membership in their search class guarantees coverage through the degree of the polynomial. All three point lists here belong to that class for their respective caps because $N\ge\max A$. Table 2 reports lower bounds on the number of terms for larger caps, which is a separate statistic from the endpoint $N$ tabulated here. [Borwein–Choi–Chu, Lemma 2.6 and Tables 1–2](https://www.sfu.ca/~schoia/paper/erdos.pdf)

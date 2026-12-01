@@ -50,6 +50,10 @@ For every asymptotic additive basis of order two, arbitrarily large integers hav
 
 Lean proofs show that the ordered representation count is at least eight infinitely often under residue-class sparsity hypotheses. The upper density of uncovered targets can be less than $5/54$ modulo 3 or less than $1/64$ modulo 4. A separate modulo 4 theorem permits a positive counting ratio when the uncovered targets have density zero. Hesse's Theorem 1.1 gives eight infinitely often for every asymptotic basis, and in part (2) under an Abel-density condition on missing sums, so these conditional results are largely subsumed. [Statements, proofs, and reproduction](RESIDUE-LOWER-BOUNDS.md)
 
+## Finite additive prefixes
+
+Explicit finite sets cover all integers from zero through 517, 1,616 and 4,355 under global ordered representation caps of 8, 10 and 12 respectively. [Witnesses, exact verification, and related work](finite-additive-prefixes/README.md)
+
 ## Convex sequences and missing sums
 
 A separate working note treats integer sequences with eventually nondecreasing gaps. If $a_k=(\pi/8)k^2+o(k^{4/3})$, the sumset misses $\gg X^{2/3}$ integers up to every sufficiently large $X$. An eventually convex asymptotic basis must have equal consecutive gaps at a lower density of at least $0.0964$ among its indices. These are written proofs with finite checks and related work. [Convex sequences and missing sums](CONVEX-GAPS.md)
