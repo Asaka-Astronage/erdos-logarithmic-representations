@@ -4,7 +4,7 @@ For each row below, the supplied finite set $A\subseteq\mathbb N_0$ represents e
 
 | Cap $R$ | Last covered integer $N$ | $|A|$ | $\max A$ |
 |---:|---:|---:|---:|
-| 8 | 517 | 54 | 508 |
+| 8 | 522 | 54 | 504 |
 | 10 | 1,616 | 102 | 1,542 |
 | 12 | 4,355 | 178 | 4,277 |
 

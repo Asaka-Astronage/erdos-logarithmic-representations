@@ -52,7 +52,7 @@ Lean proofs show that the ordered representation count is at least eight infinit
 
 ## Finite additive prefixes
 
-Explicit finite sets cover all integers from zero through 517, 1,616 and 4,355 under global ordered representation caps of 8, 10 and 12 respectively. [Witnesses, exact verification, and related work](finite-additive-prefixes/README.md)
+Explicit finite sets cover all integers from zero through 522, 1,616 and 4,355 under global ordered representation caps of 8, 10 and 12 respectively. [Witnesses, exact verification, and related work](finite-additive-prefixes/README.md)
 
 ## Convex sequences and missing sums
 
