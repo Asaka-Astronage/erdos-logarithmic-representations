@@ -50,6 +50,10 @@ For every asymptotic additive basis of order two, arbitrarily large integers hav
 
 Lean proofs show that the ordered representation count is at least eight infinitely often under residue-class sparsity hypotheses. The upper density of uncovered targets can be less than $5/54$ modulo 3 or less than $1/64$ modulo 4. A separate modulo 4 theorem permits a positive counting ratio when the uncovered targets have density zero. Hesse's Theorem 1.1 gives eight infinitely often for every asymptotic basis, and in part (2) under an Abel-density condition on missing sums, so these conditional results are largely subsumed. [Statements, proofs, and reproduction](RESIDUE-LOWER-BOUNDS.md)
 
+## Pairwise local relaxation for binary representations
+
+There are compatible singleton and pair moments for every positive target with ordered representation counts between one and four in each target's local distribution. Exact enumeration of the corresponding integer prefixes gives eight at target 55 and zero at target 56. [Working proof, rational data, and replay](pairwise-local-relaxation/README.md)
+
 ## Finite additive prefixes
 
 Explicit finite sets cover all integers from zero through 522, 1,616 and 4,355 under global ordered representation caps of 8, 10 and 12 respectively. [Witnesses, exact verification, and related work](finite-additive-prefixes/README.md)
