@@ -54,6 +54,10 @@ Lean proofs show that the ordered representation count is at least eight infinit
 
 There are compatible singleton and pair moments for every positive target with ordered representation counts between one and four in each target's local distribution. Exact enumeration of the corresponding integer prefixes gives eight at target 55 and zero at target 56. [Working proof, rational data, and replay](pairwise-local-relaxation/README.md)
 
+## Three-point local relaxation with cap three
+
+Sharing all moments of order at most three, with representation cap three and coverage from $M$, the local relaxation first becomes infeasible at target 16, 20, 24 and 25 for $M=4$, $5$, $6$–$9$ and $10$. In each case this is exactly where integer prefixes die out. Exact integer cubic certificates are checked over every Boolean configuration of every row. Starts $M=11$–$14$ remain undetermined. [Results, certificates and checker](three-point-local-relaxation/README.md)
+
 ## Finite additive prefixes
 
 Explicit finite sets cover all integers from zero through 522, 1,616 and 4,355 under global ordered representation caps of 8, 10 and 12 respectively. [Witnesses, exact verification, and related work](finite-additive-prefixes/README.md)
