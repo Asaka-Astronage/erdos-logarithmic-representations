@@ -1,0 +1,8 @@
+row probabilities 12 colourings 1944 surviving-packed sum 864 mean 4/9 feasible quartets 26
+affine 3 12 9 9 108
+affine 5 20 25 25 600
+affine 7 28 49 49 1764
+affine 11 44 121 121 7260
+integer 32 targets 18 active-three 3 quartets 676 greedy-packed 31 hitting-pairs 186
+integer 64 targets 16 active-three 6 quartets 2411 greedy-packed 53 hitting-pairs 318
+integer 128 targets 52 active-three 24 quartets 30220 greedy-packed 434 hitting-pairs 2604

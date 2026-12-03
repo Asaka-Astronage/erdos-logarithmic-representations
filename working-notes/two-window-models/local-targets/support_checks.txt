@@ -1,0 +1,6 @@
+K,N 1 0 size 1 distinct shapes (<,=,>) 0 0 0 max cross five 0 max mixed 0 full U peak 0
+K,N 2 5 size 4 distinct shapes (<,=,>) 0 0 0 max cross five 0 max mixed 1 full U peak 1
+K,N 3 12 size 6 distinct shapes (<,=,>) 6 0 0 max cross five 0 max mixed 2 full U peak 2
+K,N 4 55 size 14 distinct shapes (<,=,>) 1717 39 244 max cross five 0 max mixed 3 full U peak 3
+K,N 5 69 size 15 distinct shapes (<,=,>) 2647 28 317 max cross five 0 max mixed 3 full U peak 3
+reflected control (27, 7)

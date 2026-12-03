@@ -1,0 +1,6 @@
+paper box 5003 index triples 24 simultaneous integer seeds 12 lambda 1
+paper box 10009 index triples 200 simultaneous integer seeds 80 lambda 29
+paper box 20011 index triples 1600 simultaneous integer seeds 608 lambda 13
+cuts 64 {'same-pair-records-B10': 1079, 'donors': 34, 'terminal': 0, 'one': 0, 'many': 34, 'checked': 34, 'nonself': 0, 'shaped-nonself': 0}
+cuts 128 {'same-pair-records-B10': 2342, 'donors': 74, 'terminal': 0, 'one': 0, 'many': 74, 'checked': 76, 'nonself': 2, 'shaped-nonself': 2}
+cuts 256 {'same-pair-records-B10': 2314, 'donors': 94, 'terminal': 0, 'one': 0, 'many': 94, 'checked': 94, 'nonself': 0, 'shaped-nonself': 0}

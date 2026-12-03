@@ -1,0 +1,4 @@
+L 4840 left 11 rows [(12099, 0), (12145, 2), (12548, 2)] full coverage trials 12 / 12 first success (covered, size, mixed total, B2) (4840, 2100, 2, 2303)
+L 14440 left 19 rows [(36099, 0), (36177, 2), (37486, 2)] full coverage trials 12 / 12 first success (covered, size, mixed total, B2) (14440, 4465, 2, 3302)
+L 38440 left 31 rows [(96099, 0), (96225, 2), (99844, 2)] full coverage trials 12 / 12 first success (covered, size, mixed total, B2) (38440, 9349, 1, 5401)
+L 112360 left 53 rows [(280899, 0), (281113, 2), (291977, 2)] full coverage trials 12 / 12 first success (covered, size, mixed total, B2) (112360, 16214, 1, 6680)

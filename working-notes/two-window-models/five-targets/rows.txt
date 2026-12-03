@@ -1,0 +1,9 @@
+all L=4 tested=158 forced=0 cover_only_forced=0 upper_essential=0 upper_essential_Ypeak2=0 upper_essential_stable=0
+all L=5 tested=1116 forced=0 cover_only_forced=0 upper_essential=0 upper_essential_Ypeak2=0 upper_essential_stable=0
+witness L=6 n=17 Y={ 7 8 9 10 12 13 15 16 17 } H={ 0 1 2 4 5 } minimum=3 cover_only_min=3 X={ 0 2 4 } first_feasible=21 high_peak=4
+all L=6 tested=6707 forced=3 cover_only_forced=3 upper_essential=0 upper_essential_Ypeak2=0 upper_essential_stable=0
+all L=7 tested=36046 forced=6 cover_only_forced=6 upper_essential=0 upper_essential_Ypeak2=0 upper_essential_stable=0
+all L=8 tested=177619 forced=66 cover_only_forced=66 upper_essential=0 upper_essential_Ypeak2=0 upper_essential_stable=0
+all L=9 tested=815683 forced=190 cover_only_forced=190 upper_essential=0 upper_essential_Ypeak2=0 upper_essential_stable=0
+all L=10 tested=3523215 forced=738 cover_only_forced=738 upper_essential=0 upper_essential_Ypeak2=0 upper_essential_stable=0
+all L=11 tested=14420835 forced=1722 cover_only_forced=1722 upper_essential=0 upper_essential_Ypeak2=0 upper_essential_stable=0

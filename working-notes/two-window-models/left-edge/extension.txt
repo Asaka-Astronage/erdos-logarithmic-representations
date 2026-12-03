@@ -1,0 +1,5 @@
+mixed-location experiments, total first-window requests, additional draws: 100 795 0
+undilated g,p,L,left,max U,max positive difference 2 13 67600000 26 2 13
+undilated g,p,L,left,max U,max positive difference 3 31 864900000 93 2 31
+undilated g,p,L,left,max U,max positive difference 5 61 9302500000 305 2 61
+undilated g,p,L,left,max U,max positive difference 9 89 64160100000 801 2 89

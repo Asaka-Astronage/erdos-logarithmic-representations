@@ -1,0 +1,5 @@
+off-target mixed collision, group/value cases 90324 max banned 2
+two windows, integer toy: L 717641331889869000000 H 4233872164542000 high 87 global peak 4 I2 intrinsic 66
+k 1 tested 22 found 22 largest low 8 by number of level-4 demands [11, 11]
+k 2 tested 220 found 220 largest low 16 by number of level-4 demands [55, 110, 55]
+k 3 tested 1320 found 1320 largest low 24 by number of level-4 demands [165, 495, 495, 165]

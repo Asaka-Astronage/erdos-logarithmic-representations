@@ -1,0 +1,10 @@
+m,H,N,B,g,p,width 3 8 14 4 2 7 24
+points,left,global max,rows of three tested,shadow rows tested 603 14 4 26 24
+near-end maximum on touched second-window rows, rows touched 4 15643
+core demand masks feasible / total, maximum covered, minimum infeasible size, distances 109 256 5 2 [7, 13]
+L decimal digits, sqrt-density normalization was dilated: 39
+m,H,N,B,g,p,width 4 12 20 6 3 11 34
+points,left,global max,rows of three tested,shadow rows tested 1083 33 4 40 48
+near-end maximum on touched second-window rows, rows touched 4 40172
+core demand masks feasible / total, maximum covered, minimum infeasible size, distances 1937 4096 9 3 [9, 13, 17]
+L decimal digits, sqrt-density normalization was dilated: 42

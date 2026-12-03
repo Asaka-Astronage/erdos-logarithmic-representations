@@ -1,0 +1,12 @@
+distinct formal sums: 80 minimum center separation: 181 / 100000
+coincidences involving low points:
+[('P', 'M'), ('T', 'T')]
+[('A', 'FA'), ('B', 'FB'), ('Ps', 'M')]
+[('A', 'GA'), ('B', 'GB'), ('GT', 'T')]
+model L, high points, left band, triples: 74247097277734025100000 3303 21 635
+all high pair histogram: [(1, 4484617), (2, 484318)] tested double rows: 636
+stable first-scale cut interval length at least 1484941945554680502000
+proper subfamilies with global upper four: 31 / 31
+three low-low choices checked, diagonals included: 635
+checked mixed lifts: 105
+linear family; witnesses in the dense core for one shifted copy: 171

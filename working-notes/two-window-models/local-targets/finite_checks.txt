@@ -1,0 +1,29 @@
+L 5 examined 1024 distribution (0 = extendible) [(0, 991), (1, 32)]
+two or more points in [L,5L/4) [(0, 255)]
+witness [] min size 1 core [9] max covered 4 feasible demand subsets 16
+L 6 examined 4096 distribution (0 = extendible) [(0, 4009), (1, 64)]
+two or more points in [L,5L/4) [(0, 1007)]
+witness [] min size 1 core [11] max covered 5 feasible demand subsets 32
+L 7 examined 16384 distribution (0 = extendible) [(0, 15863), (1, 148), (2, 28), (3, 9), (4, 8), (5, 3), (6, 2)]
+two or more points in [L,5L/4) [(0, 3903), (2, 2), (3, 2)]
+left-filter witness [7, 8, 9, 11, 12, 13, 15, 17, 18, 19, 20] min size 3
+maximal cover certificates (omissions, low)
+[8, 13] [0, 1, 6]
+[12] [2, 4, 5]
+[11] [3, 4, 6]
+[10] [0, 3, 4]
+[9] [2, 5, 6]
+[7] [4, 5, 6]
+witness [9, 11, 14, 15, 16, 17, 18, 19, 20] min size 6 core [7, 8, 9, 10, 11, 12] max covered 6 feasible demand subsets 125
+L 9 examined 200 distribution (0 = extendible) [(0, 100), (1, 47), (2, 29), (3, 14), (4, 8), (5, 1), (6, 1)]
+two or more points in [L,5L/4) [(0, 93), (1, 41), (2, 21), (3, 12), (4, 5)]
+left-filter witness [9, 11, 13, 15, 18, 19, 20, 21, 22, 23, 24, 25, 26] min size 4
+witness [10, 12, 13, 17, 18, 19, 21, 22, 23, 24, 25, 26] min size 6 core [9, 10, 11, 12, 15, 17] max covered 8 feasible demand subsets 502
+L 11 examined 200 distribution (0 = extendible) [(0, 84), (1, 44), (2, 28), (3, 23), (4, 11), (5, 10)]
+two or more points in [L,5L/4) [(0, 74), (1, 37), (2, 16), (3, 12), (4, 3), (5, 3)]
+left-filter witness [11, 13, 16, 18, 19, 23, 25, 26, 27, 28, 29, 30, 31, 32] min size 5
+witness [11, 14, 15, 17, 18, 22, 23, 24, 25, 27, 28, 29, 32] min size 5 core [11, 12, 13, 14, 15] max covered 10 feasible demand subsets 1952
+L 13 examined 200 distribution (0 = extendible) [(0, 54), (1, 58), (2, 26), (3, 34), (4, 17), (5, 10), (6, 1)]
+two or more points in [L,5L/4) [(0, 52), (1, 49), (2, 20), (3, 28), (4, 14), (5, 9), (6, 1)]
+left-filter witness [13, 15, 16, 21, 22, 23, 24, 26, 27, 29, 30, 31, 33, 34] min size 6
+witness [13, 15, 16, 21, 22, 23, 24, 26, 27, 29, 30, 31, 33, 34] min size 6 core [13, 14, 15, 18, 19, 20] max covered 12 feasible demand subsets 7936

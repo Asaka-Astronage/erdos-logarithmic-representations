@@ -1,0 +1,9 @@
+exact cubic checks: 213 mixed types: 180 positive bad probability: 79 both outcomes: 72 largest bad probability: 1
+small moving differences: 5 L: 40804 left: 25 maxdiff: 5 success: 97 / 100
+small moving differences: 11 L: 940900 left: 121 maxdiff: 11 success: 44 / 100
+small moving differences: 23 L: 17926756 left: 529 maxdiff: 23 success: 76 / 100
+small moving differences: 43 L: 218862436 left: 1849 maxdiff: 43 success: 86 / 100
+cut deletion tests: 2016 identical terminal spectra: 1589
+position control: 4096 n: 13918 terminal width: 4 touched/total: 32 / 512
+position control: 16384 n: 55157 terminal width: 4 touched/total: 54 / 2048
+position control: 65536 n: 221374 terminal width: 4 touched/total: 0 / 8192

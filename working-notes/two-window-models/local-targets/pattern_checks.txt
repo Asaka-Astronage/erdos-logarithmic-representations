@@ -1,0 +1,14 @@
+orientation 5 blocks 1 low subsets 64 allowed 62 exact max 5
+orientation 6 blocks 4 low subsets 128 allowed 116 exact max 6
+orientation 8 blocks 24 low subsets 512 allowed 358 exact max 6
+orientation 10 blocks 80 low subsets 2048 allowed 954 exact max 7
+orientation 14 blocks 420 low subsets 32768 allowed 4898 exact max 8
+H=4h, h 1000 T(h) 19 count bound including diagonal 26106 forced holes >= 0
+H=4h, h 1000000 T(h) 37 count bound including diagonal 98790 forced holes >= 3901210
+H=4h, h 1000000000 T(h) 55 count bound including diagonal 218130 forced holes >= 3999781870
+shape second moments: 1024 prefix subsets
+integer toy 38778300 high size 55 global peak 4 I2 peak 1
+toy sample targets 18 k 1 all subsets 18 witnesses 18 largest low witness 2
+toy sample targets 18 k 2 all subsets 153 witnesses 153 largest low witness 4
+toy sample targets 18 k 3 all subsets 816 witnesses 816 largest low witness 6
+toy sample targets 18 k 4 all subsets 3060 witnesses 3060 largest low witness 8

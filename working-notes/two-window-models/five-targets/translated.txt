@@ -1,0 +1,4 @@
+translated model (2, 4, 12, 44) L 9938943653916307415210000000 Y 2399 left 27 triples 452 verified double rows 454 direct all-pair subset 2399 peak 2
+full model, low points 8 specified targets 8 first peak 1 extra >=3: [(0, 4), (1, 4)] total at masters: [6, 6]
+translated model (2, 4, 12, 44, 172) L 11544659636194071591575536200000000 Y 96166 left 27 triples 19200 verified double rows 19202 direct all-pair subset 766 peak 2
+full model, low points 10 specified targets 10 first peak 1 extra >=3: [(0, 5), (1, 5)] total at masters: [7, 7]

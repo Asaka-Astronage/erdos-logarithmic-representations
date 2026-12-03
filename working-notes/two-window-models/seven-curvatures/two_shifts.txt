@@ -1,0 +1,6 @@
+CRT 105 donors 18 passing 49 out of 324 one donor full-period returns 6
+CRT 15015 donors 900 passing 16941 out of 810000 one donor full-period returns 180
+dimension 64 usable-string layer mass 0.02995841249741815 common-shift upper 0.0035001833457499743
+dimension 256 usable-string layer mass 0.026213655067667218 common-shift upper 3.866538440643513e-05
+dimension 1024 usable-string layer mass 0.024437265777624596 common-shift upper 6.420881933046558e-09
+dimension 4096 usable-string layer mass 0.02357092942088301 common-shift upper 2.448550823838898e-16

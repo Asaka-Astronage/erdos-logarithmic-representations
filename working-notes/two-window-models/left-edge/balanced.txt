@@ -1,0 +1,6 @@
+difference identities on subsets, cut incidences 4096 912
+profile control N,size,D,peak,targets with >=2 1024 42 202 3 91
+profile control N,size,D,peak,targets with >=2 4096 84 930 4 425
+profile control N,size,D,peak,targets with >=2 16384 168 3886 5 1815
+profile control N,size,D,peak,targets with >=2 65536 336 16242 5 7829
+marginal control (U,central) [(4, 2), (1, 0), (1, 0)]

@@ -1,0 +1,3 @@
+three-row uniform tables, degree <=2, feasible: 35136 bad individual assignments: 105408
+eight-row tables, minimum attainable maximum load: [(1, 1998), (2, 2)]
+full table: 64 / 64 assignments overloaded, fractional load 3/4, column degree 16

@@ -1,0 +1,11 @@
+moving-cut count, independent subset checks 3072
+limit from the prescribed profile 0.32172249302066497
+quadratic profile control N, (width,count,mean) 1024 [(2, 651, 0.317871), (8, 2696, 0.329102), (10, 3342, 0.326367)]
+quadratic profile control N, (width,count,mean) 4096 [(2, 2616, 0.319336), (8, 10549, 0.32193), (15, 19995, 0.325439)]
+quadratic profile control N, (width,count,mean) 16384 [(2, 10485, 0.319977), (8, 42045, 0.320778), (25, 132293, 0.322981)]
+quadratic profile control N, (width,count,mean) 65536 [(2, 42055, 0.320854), (8, 168295, 0.320997), (40, 844241, 0.322052)]
+prefix endpoint / windows, sites, without safe mix, without actual mix, empty tails 0 0 0 0 0 0
+prefix endpoint / windows, sites, without safe mix, without actual mix, empty tails 5 0 0 0 0 0
+prefix endpoint / windows, sites, without safe mix, without actual mix, empty tails 12 0 0 0 0 0
+prefix endpoint / windows, sites, without safe mix, without actual mix, empty tails 55 21 34 8 12 0
+prefix endpoint / windows, sites, without safe mix, without actual mix, empty tails 69 32 60 8 15 1
