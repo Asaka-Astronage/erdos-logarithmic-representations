@@ -1,0 +1,224 @@
+[
+  {
+    "start": 0,
+    "N": 124,
+    "classes": [
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 0,
+        "count": 1
+      },
+      {
+        "residual": 0,
+        "base_id": 2,
+        "extra": 0,
+        "count": 1
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 0,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "start": 1,
+    "N": 125,
+    "classes": [
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 0,
+        "count": 2
+      },
+      {
+        "residual": 0,
+        "base_id": 2,
+        "extra": 0,
+        "count": 2
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 0,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "start": 2,
+    "N": 126,
+    "classes": [
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 0,
+        "count": 3
+      },
+      {
+        "residual": 0,
+        "base_id": 2,
+        "extra": 0,
+        "count": 3
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 0,
+        "count": 3
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 1,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "start": 3,
+    "N": 127,
+    "classes": [
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 0,
+        "count": 4
+      },
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 1,
+        "count": 1
+      },
+      {
+        "residual": 0,
+        "base_id": 2,
+        "extra": 0,
+        "count": 4
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 0,
+        "count": 4
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 1,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "start": 4,
+    "N": 128,
+    "classes": [
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 0,
+        "count": 5
+      },
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 1,
+        "count": 2
+      },
+      {
+        "residual": 0,
+        "base_id": 2,
+        "extra": 0,
+        "count": 5
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 0,
+        "count": 5
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 1,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "start": 5,
+    "N": 129,
+    "classes": [
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 0,
+        "count": 6
+      },
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 1,
+        "count": 3
+      },
+      {
+        "residual": 0,
+        "base_id": 2,
+        "extra": 0,
+        "count": 6
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 0,
+        "count": 6
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 1,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "start": 6,
+    "N": 130,
+    "classes": [
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 0,
+        "count": 7
+      },
+      {
+        "residual": 0,
+        "base_id": 1,
+        "extra": 1,
+        "count": 5
+      },
+      {
+        "residual": 0,
+        "base_id": 2,
+        "extra": 0,
+        "count": 7
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 0,
+        "count": 7
+      },
+      {
+        "residual": 0,
+        "base_id": 3,
+        "extra": 1,
+        "count": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "last_sat": 40,
+  "first_unsat": 41,
+  "tests": [
+    {
+      "prefix": 40,
+      "status": "SAT",
+      "witness": [
+        [
+          0,
+          1,
+          6,
+          7,
+          12,
+          13,
+          19,
+          20,
+          28,
+          29,
+          50,
+          51,
+          65,
+          68,
+          71,
+          76,
+          81,
+          90,
+          91,
+          131,
+          132,
+          179,
+          180,
+          197,
+          200,
+          218,
+          221
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          33,
+          35,
+          37,
+          107,
+          109,
+          111,
+          141,
+          143,
+          145,
+          237,
+          241,
+          245
+        ]
+      ]
+    },
+    {
+      "prefix": 55,
+      "status": "UNSAT",
+      "witness": null
+    },
+    {
+      "prefix": 47,
+      "status": "UNSAT",
+      "witness": null
+    },
+    {
+      "prefix": 43,
+      "status": "UNSAT",
+      "witness": null
+    },
+    {
+      "prefix": 41,
+      "status": "UNSAT",
+      "witness": null
+    }
+  ],
+  "native": [
+    {
+      "prefix": 40,
+      "status": "SAT",
+      "nodes": 3404113
+    },
+    {
+      "prefix": 41,
+      "status": "UNSAT",
+      "nodes": 2316218
+    }
+  ]
+}

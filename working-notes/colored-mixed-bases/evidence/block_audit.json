@@ -1,0 +1,130 @@
+[
+  {
+    "g": 1,
+    "trials": 24576,
+    "disjoint": 24576,
+    "disjoint_with_cap": 1230,
+    "failures_without_disjointness": 0,
+    "counterexample": null
+  },
+  {
+    "g": 2,
+    "trials": 24576,
+    "disjoint": 2137,
+    "disjoint_with_cap": 310,
+    "failures_without_disjointness": 98,
+    "counterexample": {
+      "step": 1,
+      "starts": [
+        0,
+        1,
+        2
+      ],
+      "A": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cap": 2
+    }
+  },
+  {
+    "g": 3,
+    "trials": 24576,
+    "disjoint": 761,
+    "disjoint_with_cap": 174,
+    "failures_without_disjointness": 112,
+    "counterexample": {
+      "step": 1,
+      "starts": [
+        0,
+        1,
+        2
+      ],
+      "A": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cap": 3
+    }
+  },
+  {
+    "g": 4,
+    "trials": 24576,
+    "disjoint": 567,
+    "disjoint_with_cap": 116,
+    "failures_without_disjointness": 191,
+    "counterexample": {
+      "step": 1,
+      "starts": [
+        0,
+        1,
+        2
+      ],
+      "A": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cap": 3
+    }
+  },
+  {
+    "g": 5,
+    "trials": 24576,
+    "disjoint": 515,
+    "disjoint_with_cap": 89,
+    "failures_without_disjointness": 221,
+    "counterexample": {
+      "step": 1,
+      "starts": [
+        0,
+        1,
+        2
+      ],
+      "A": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cap": 4
+    }
+  },
+  {
+    "g": 6,
+    "trials": 24576,
+    "disjoint": 499,
+    "disjoint_with_cap": 81,
+    "failures_without_disjointness": 267,
+    "counterexample": {
+      "step": 1,
+      "starts": [
+        0,
+        1,
+        2
+      ],
+      "A": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cap": 4
+    }
+  }
+]

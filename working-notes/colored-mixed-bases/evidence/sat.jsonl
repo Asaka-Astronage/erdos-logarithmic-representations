@@ -1,0 +1,114 @@
+{"K": 1, "g": 1, "d": 0, "T": 0, "start": 0, "mode": "global", "relaxed": false, "seconds": 4, "variables": 12, "clauses": 27, "status": "SAT", "A": [0], "B": [0]}
+{"K": 1, "g": 1, "d": 0, "T": 1, "start": 0, "mode": "global", "relaxed": true, "seconds": 4, "variables": 12, "clauses": 28, "status": "UNSAT"}
+{"K": 1, "g": 1, "d": 0, "T": 0, "start": 0, "mode": "local", "relaxed": false, "seconds": 4, "variables": 5, "clauses": 8, "status": "SAT", "A": [0], "B": [0]}
+{"K": 1, "g": 1, "d": 0, "T": 1, "start": 0, "mode": "local", "relaxed": true, "seconds": 4, "variables": 11, "clauses": 25, "status": "UNSAT"}
+{"K": 2, "g": 1, "d": 0, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 4, "variables": 165, "clauses": 397, "status": "SAT", "A": [0, 1, 3], "B": [0, 1, 3]}
+{"K": 2, "g": 1, "d": 0, "T": 5, "start": 0, "mode": "global", "relaxed": true, "seconds": 4, "variables": 165, "clauses": 398, "status": "UNSAT"}
+{"K": 2, "g": 1, "d": 0, "T": 5, "start": 0, "mode": "local", "relaxed": false, "seconds": 4, "variables": 105, "clauses": 247, "status": "SAT", "A": [0, 1, 3, 5, 6], "B": [0, 1, 3, 5, 6]}
+{"K": 2, "g": 1, "d": 0, "T": 6, "start": 0, "mode": "local", "relaxed": true, "seconds": 4, "variables": 139, "clauses": 336, "status": "UNSAT"}
+{"K": 3, "g": 2, "d": 0, "T": 10, "start": 0, "mode": "global", "relaxed": false, "seconds": 4, "variables": 879, "clauses": 2063, "status": "SAT", "A": [0, 1, 2, 5, 8], "B": [0, 1, 2, 5, 8]}
+{"K": 3, "g": 2, "d": 0, "T": 11, "start": 0, "mode": "global", "relaxed": true, "seconds": 4, "variables": 879, "clauses": 2064, "status": "UNSAT"}
+{"K": 3, "g": 2, "d": 0, "T": 12, "start": 0, "mode": "local", "relaxed": false, "seconds": 4, "variables": 582, "clauses": 1363, "status": "SAT", "A": [0, 1, 2, 5, 8, 11, 13], "B": [0, 1, 2, 5, 8, 11, 13]}
+{"K": 3, "g": 2, "d": 0, "T": 13, "start": 0, "mode": "local", "relaxed": true, "seconds": 4, "variables": 675, "clauses": 1592, "status": "UNSAT"}
+{"K": 4, "g": 2, "d": 0, "T": 45, "start": 0, "mode": "global", "relaxed": false, "seconds": 4, "variables": 17005, "clauses": 41394, "status": "SAT", "A": [0, 1, 2, 4, 5, 7, 11, 16, 19, 24, 32, 40], "B": [0, 1, 2, 4, 5, 7, 11, 16, 19, 24, 32, 40]}
+{"K": 4, "g": 2, "d": 0, "T": 46, "start": 0, "mode": "global", "relaxed": true, "seconds": 4, "variables": 17005, "clauses": 41395, "status": "UNSAT"}
+{"K": 4, "g": 2, "d": 0, "T": 55, "start": 0, "mode": "local", "relaxed": false, "seconds": 4, "variables": 12430, "clauses": 30332, "status": "SAT", "A": [0, 1, 2, 4, 5, 7, 11, 16, 19, 24, 32, 40, 45, 53, 56], "B": [0, 1, 2, 4, 5, 7, 11, 16, 19, 24, 32, 40, 45, 53, 56]}
+{"K": 4, "g": 2, "d": 0, "T": 56, "start": 0, "mode": "local", "relaxed": true, "seconds": 4, "variables": 12879, "clauses": 31443, "status": "UNSAT"}
+{"K": 5, "g": 3, "d": 0, "T": 59, "start": 0, "mode": "global", "relaxed": false, "seconds": 4, "variables": 35396, "clauses": 83118, "status": "SAT", "A": [0, 1, 2, 3, 5, 6, 11, 14, 18, 24, 31, 38, 45, 52], "B": [0, 1, 2, 3, 5, 6, 11, 14, 18, 24, 31, 38, 45, 52]}
+{"K": 5, "g": 3, "d": 0, "T": 60, "start": 0, "mode": "global", "relaxed": true, "seconds": 4, "variables": 35396, "clauses": 83119, "status": "UNSAT"}
+{"K": 5, "g": 3, "d": 0, "T": 69, "start": 0, "mode": "local", "relaxed": false, "seconds": 4, "variables": 23881, "clauses": 56173, "status": "SAT", "A": [0, 1, 2, 3, 4, 6, 11, 12, 18, 22, 26, 31, 39, 44, 52, 59, 67, 68, 70], "B": [0, 1, 2, 3, 4, 6, 11, 12, 18, 22, 26, 31, 39, 44, 52, 59, 67, 68, 70]}
+{"K": 5, "g": 3, "d": 0, "T": 70, "start": 0, "mode": "local", "relaxed": true, "seconds": 4, "variables": 24577, "clauses": 57828, "status": "UNSAT"}
+{"K": 1, "g": 1, "d": -1, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 146, "clauses": 361, "status": "SAT", "A": [0, 2], "B": [0, 1, 4]}
+{"K": 1, "g": 1, "d": -1, "T": 5, "start": 0, "mode": "global", "relaxed": true, "seconds": 3, "variables": 146, "clauses": 362, "status": "UNSAT"}
+{"K": 1, "g": 1, "d": 0, "T": 0, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 12, "clauses": 27, "status": "SAT", "A": [0], "B": [0]}
+{"K": 1, "g": 1, "d": 0, "T": 1, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 32, "clauses": 76, "status": "UNSAT"}
+{"K": 1, "g": 1, "d": 1, "T": 3, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 130, "clauses": 370, "status": "SAT", "A": [0, 1], "B": [0, 2]}
+{"K": 1, "g": 1, "d": 1, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 188, "clauses": 547, "status": "UNSAT"}
+{"K": 1, "g": 2, "d": -1, "T": 19, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2152, "clauses": 5636, "status": "SAT", "A": [0, 2, 4, 6, 16, 18], "B": [0, 1, 8, 9]}
+{"K": 1, "g": 2, "d": -1, "T": 20, "start": 0, "mode": "global", "relaxed": true, "seconds": 3, "variables": 2152, "clauses": 5637, "status": "UNSAT"}
+{"K": 1, "g": 2, "d": 0, "T": 0, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 12, "clauses": 27, "status": "SAT", "A": [0], "B": [0]}
+{"K": 1, "g": 2, "d": 0, "T": 1, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 28, "clauses": 68, "status": "UNSAT"}
+{"K": 1, "g": 2, "d": 1, "T": 3, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 118, "clauses": 342, "status": "SAT", "A": [0, 1], "B": [0, 2]}
+{"K": 1, "g": 2, "d": 1, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 184, "clauses": 527, "status": "UNSAT"}
+{"K": 1, "g": 2, "d": 2, "T": 6, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 352, "clauses": 1011, "status": "SAT", "A": [0, 1, 6], "B": [0, 2, 4]}
+{"K": 1, "g": 2, "d": 2, "T": 7, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 454, "clauses": 1310, "status": "UNSAT"}
+{"K": 1, "g": 2, "d": 4, "T": 15, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 1702, "clauses": 5070, "status": "SAT", "A": [0, 1, 8, 9], "B": [0, 2, 4, 6]}
+{"K": 1, "g": 2, "d": 4, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 1912, "clauses": 5711, "status": "UNSAT"}
+{"K": 1, "g": 3, "d": -1, "T": 44, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 12260, "clauses": 31669, "status": "SAT", "A": [0, 1, 2, 9, 10, 11, 36, 37, 38], "B": [0, 3, 6, 18, 21, 24]}
+{"K": 1, "g": 3, "d": -1, "T": 45, "start": 0, "mode": "global", "relaxed": true, "seconds": 3, "variables": 12260, "clauses": 31670, "status": "UNSAT"}
+{"K": 1, "g": 3, "d": 0, "T": 0, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 12, "clauses": 27, "status": "SAT", "A": [0], "B": [0]}
+{"K": 1, "g": 3, "d": 0, "T": 1, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 28, "clauses": 68, "status": "UNSAT"}
+{"K": 1, "g": 3, "d": 1, "T": 3, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 108, "clauses": 324, "status": "SAT", "A": [0, 1], "B": [0, 2]}
+{"K": 1, "g": 3, "d": 1, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 154, "clauses": 473, "status": "UNSAT"}
+{"K": 1, "g": 3, "d": 2, "T": 6, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 324, "clauses": 951, "status": "SAT", "A": [0, 1, 6], "B": [0, 2, 4]}
+{"K": 1, "g": 3, "d": 2, "T": 7, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 436, "clauses": 1262, "status": "UNSAT"}
+{"K": 1, "g": 3, "d": 4, "T": 15, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 1836, "clauses": 5262, "status": "SAT", "A": [0, 2, 4, 6], "B": [0, 1, 8, 9]}
+{"K": 1, "g": 3, "d": 4, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2074, "clauses": 5951, "status": "UNSAT"}
+{"K": 1, "g": 3, "d": 6, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2074, "clauses": 5951, "status": "SAT", "A": [0, 1, 2, 15, 16], "B": [0, 3, 6, 9, 12]}
+{"K": 1, "g": 3, "d": 6, "T": 17, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2326, "clauses": 6682, "status": "UNSAT"}
+{"K": 1, "g": 3, "d": 8, "T": 27, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 5616, "clauses": 16302, "status": "SAT", "A": [0, 1, 4, 5, 24, 25], "B": [0, 2, 8, 10, 16, 18]}
+{"K": 1, "g": 3, "d": 8, "T": 28, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 6022, "clauses": 17495, "status": "UNSAT"}
+{"K": 1, "g": 3, "d": 9, "T": 35, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 9256, "clauses": 27022, "status": "SAT", "A": [0, 3, 6, 9, 12, 15], "B": [0, 1, 2, 18, 19, 20]}
+{"K": 1, "g": 3, "d": 9, "T": 36, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 9774, "clauses": 28551, "status": "UNSAT"}
+{"K": 2, "g": 1, "d": -1, "T": 10, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 705, "clauses": 1783, "status": "SAT", "A": [0, 1, 5, 7], "B": [0, 1, 3, 9]}
+{"K": 2, "g": 1, "d": -1, "T": 11, "start": 0, "mode": "global", "relaxed": true, "seconds": 3, "variables": 705, "clauses": 1784, "status": "UNSAT"}
+{"K": 2, "g": 1, "d": 0, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 165, "clauses": 397, "status": "SAT", "A": [0, 1, 3], "B": [0, 1, 3]}
+{"K": 2, "g": 1, "d": 0, "T": 5, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 230, "clauses": 562, "status": "UNSAT"}
+{"K": 2, "g": 1, "d": 1, "T": 6, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 377, "clauses": 1067, "status": "SAT", "A": [0, 2, 5], "B": [0, 1, 4]}
+{"K": 2, "g": 1, "d": 1, "T": 7, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 480, "clauses": 1372, "status": "UNSAT"}
+{"K": 2, "g": 1, "d": 2, "T": 10, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 861, "clauses": 2515, "status": "SAT", "A": [0, 1, 5, 7], "B": [0, 1, 3, 9]}
+{"K": 2, "g": 1, "d": 2, "T": 11, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 1012, "clauses": 2972, "status": "UNSAT"}
+{"K": 3, "g": 1, "d": -1, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 1849, "clauses": 4621, "status": "SAT", "A": [0, 1, 3, 9, 13], "B": [0, 2, 3, 7, 13]}
+{"K": 3, "g": 1, "d": -1, "T": 17, "start": 0, "mode": "global", "relaxed": true, "seconds": 3, "variables": 1849, "clauses": 4622, "status": "UNSAT"}
+{"K": 3, "g": 1, "d": 0, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 169, "clauses": 397, "status": "SAT", "A": [0, 1, 3], "B": [0, 1, 3]}
+{"K": 3, "g": 1, "d": 0, "T": 5, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 243, "clauses": 576, "status": "UNSAT"}
+{"K": 3, "g": 1, "d": 1, "T": 15, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 1949, "clauses": 5554, "status": "SAT", "A": [0, 1, 3, 7, 12], "B": [0, 2, 3, 8, 12]}
+{"K": 3, "g": 1, "d": 1, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2191, "clauses": 6259, "status": "UNSAT"}
+{"K": 3, "g": 1, "d": 2, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2191, "clauses": 6259, "status": "SAT", "A": [0, 2, 3, 7, 13], "B": [0, 1, 3, 9, 13]}
+{"K": 3, "g": 1, "d": 2, "T": 17, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2447, "clauses": 7006, "status": "UNSAT"}
+{"K": 4, "g": 1, "d": -1, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2054, "clauses": 4981, "status": "SAT", "A": [0, 2, 3, 7, 13], "B": [0, 1, 3, 9, 13]}
+{"K": 4, "g": 1, "d": -1, "T": 17, "start": 0, "mode": "global", "relaxed": true, "seconds": 3, "variables": 2054, "clauses": 4982, "status": "UNSAT"}
+{"K": 4, "g": 1, "d": 0, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 158, "clauses": 373, "status": "SAT", "A": [0, 1, 3], "B": [0, 1, 3]}
+{"K": 4, "g": 1, "d": 0, "T": 5, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 239, "clauses": 562, "status": "UNSAT"}
+{"K": 4, "g": 1, "d": 1, "T": 15, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2125, "clauses": 5860, "status": "SAT", "A": [0, 1, 3, 7, 12], "B": [0, 2, 3, 8, 12]}
+{"K": 4, "g": 1, "d": 1, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2396, "clauses": 6619, "status": "UNSAT"}
+{"K": 4, "g": 1, "d": 2, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2396, "clauses": 6619, "status": "SAT", "A": [0, 2, 3, 7, 13], "B": [0, 1, 3, 9, 13]}
+{"K": 4, "g": 1, "d": 2, "T": 17, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2683, "clauses": 7424, "status": "UNSAT"}
+{"K": 12, "g": 1, "d": -1, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2290, "clauses": 5269, "status": "SAT", "A": [0, 2, 3, 7, 13], "B": [0, 1, 3, 9, 13]}
+{"K": 12, "g": 1, "d": -1, "T": 17, "start": 0, "mode": "global", "relaxed": true, "seconds": 3, "variables": 2290, "clauses": 5270, "status": "UNSAT"}
+{"K": 12, "g": 1, "d": 0, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 112, "clauses": 289, "status": "SAT", "A": [0, 1, 3], "B": [0, 1, 3]}
+{"K": 12, "g": 1, "d": 0, "T": 5, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 153, "clauses": 401, "status": "UNSAT"}
+{"K": 12, "g": 1, "d": 1, "T": 15, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2201, "clauses": 5860, "status": "SAT", "A": [0, 1, 3, 7, 12], "B": [0, 2, 3, 8, 12]}
+{"K": 12, "g": 1, "d": 1, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2632, "clauses": 6907, "status": "UNSAT"}
+{"K": 12, "g": 1, "d": 2, "T": 16, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 2632, "clauses": 6907, "status": "SAT", "A": [0, 2, 3, 7, 13], "B": [0, 1, 3, 9, 13]}
+{"K": 12, "g": 1, "d": 2, "T": 17, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 3095, "clauses": 8032, "status": "UNSAT"}
+{"K": 2, "g": 2, "d": -1, "T": 122, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 91847, "clauses": 241911, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": -1, "T": 123, "start": 0, "mode": "global", "relaxed": true, "seconds": 3, "variables": 91847, "clauses": 241912, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 0, "T": 4, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 161, "clauses": 377, "status": "SAT", "A": [0, 1, 3], "B": [0, 1, 3]}
+{"K": 2, "g": 2, "d": 0, "T": 5, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 236, "clauses": 554, "status": "UNSAT"}
+{"K": 2, "g": 2, "d": 1, "T": 28, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 6203, "clauses": 17927, "status": "SAT", "A": [0, 2, 4, 6, 13, 15, 23], "B": [0, 1, 4, 7, 12, 15, 22]}
+{"K": 2, "g": 2, "d": 1, "T": 29, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 6628, "clauses": 19176, "status": "UNSAT"}
+{"K": 2, "g": 2, "d": 2, "T": 56, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 23395, "clauses": 68775, "status": "SAT", "A": [0, 2, 3, 5, 11, 13, 24, 31, 37, 44], "B": [0, 1, 5, 6, 10, 15, 22, 31, 38, 45]}
+{"K": 2, "g": 2, "d": 2, "T": 57, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 24212, "clauses": 71200, "status": "UNSAT"}
+{"K": 2, "g": 2, "d": 3, "T": 66, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 32195, "clauses": 94915, "status": "SAT", "A": [0, 1, 5, 6, 11, 17, 23, 31, 41, 49, 59], "B": [0, 2, 4, 7, 9, 16, 23, 31, 38, 46, 59]}
+{"K": 2, "g": 2, "d": 3, "T": 67, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 33152, "clauses": 97760, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 4, "T": 74, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 40243, "clauses": 118851, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 4, "T": 75, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 41312, "clauses": 122032, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 5, "T": 83, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 50368, "clauses": 148992, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 5, "T": 84, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 51563, "clauses": 152551, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 7, "T": 89, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 57748, "clauses": 170976, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 7, "T": 90, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 59027, "clauses": 174787, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 8, "T": 97, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 68372, "clauses": 202640, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 8, "T": 98, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 69763, "clauses": 206787, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 9, "T": 99, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 71168, "clauses": 210976, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 9, "T": 100, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 72587, "clauses": 215207, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 11, "T": 104, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 78403, "clauses": 232551, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 11, "T": 105, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 79892, "clauses": 236992, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 15, "T": 108, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 84443, "clauses": 250567, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 15, "T": 109, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 85988, "clauses": 255176, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 16, "T": 112, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 90707, "clauses": 269255, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 16, "T": 113, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 92308, "clauses": 274032, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 22, "T": 114, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 93923, "clauses": 278851, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 22, "T": 115, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 95552, "clauses": 283712, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 36, "T": 117, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 98852, "clauses": 293560, "status": "UNKNOWN"}
+{"K": 2, "g": 2, "d": 36, "T": 118, "start": 0, "mode": "global", "relaxed": false, "seconds": 3, "variables": 100523, "clauses": 298547, "status": "UNKNOWN"}

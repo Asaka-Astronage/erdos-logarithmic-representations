@@ -1,0 +1,11 @@
+{
+  "distinct_stored_pairs": 242,
+  "bijections": 945,
+  "cuts": 39992,
+  "cuts_retaining_a_partner_above_X": 35357,
+  "color_bin_budgets": 3780,
+  "highest_budget_fraction": [
+    1,
+    4
+  ]
+}

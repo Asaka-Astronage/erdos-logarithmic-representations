@@ -15,3 +15,5 @@ Let $N(R)$ be the greatest endpoint for which $0\in A\subseteq[0,N]$ represents 
 Grade C finite records. SAT assignments or finite-set searches supplied the points. A direct count checked every covered integer, and a second pair-counting implementation verified the table at publication. Separate ChatGPT review and Lean formalization are unrecorded. There is no upper-bound certificate for these endpoints. Run `python3 verify.py` with assertions enabled. The SAT encoder takes the cap and endpoint as arguments. The prefix counter provides a smaller enumeration check.
 
 For comparison Grekos, Haddad, Helou and Pihko give the values 0, 5, 12, 55 and 69 at caps 1 through 5; Borwein, Choi and Chu's polynomial convention bounds every coefficient, including those beyond the endpoint. Global priority for these numerical lower bounds is unconfirmed. [Grekos et al.](https://www.impan.pl/shop/en/publication/transaction/download/product/82265) · [Borwein et al.](https://www.sfu.ca/~schoia/paper/erdos.pdf) · [Earlier all-sum witnesses](../README.md)
+
+[Exhaustive computation for cap 6 (exact endpoint 323) and stronger global-cap witnesses at 8 and 9](../exhaustion/README.md)

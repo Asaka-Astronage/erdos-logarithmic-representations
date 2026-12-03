@@ -36,3 +36,18 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [working-notes/level-eight-density](working-notes/level-eight-density/lean/Density.lean) · [資料](working-notes/level-eight-density/lean/) — Hesse の先行結果からも従う密度下界の独立した形式化。形式化した補題の仮定と結論は Lean ファイルに記載。
 
 [Fixed-width certificates](working-notes/local-moments/02/) · [Conditional cubic constraints](working-notes/local-moments/07/MOMENTS.md)
+
+
+## 追加の証明と再現資料
+
+- [finite-additive-prefixes/exhaustion](finite-additive-prefixes/exhaustion/REPORT.md). 区間上限と全和上限の厳密な有限列挙。格C相当の記録。上限6の終端は二つの実装で照合。
+- [線1　証明と未解決箇所](working-notes/thin-sidon/PROOF.md). Li–Zhang との比較を含む条件付き結果。問題 #158 は未決。
+- [二点・三点ブロックの反復と孤立点](working-notes/colored-mixed-bases/PAIR_PATTERN.md). 混合和・自己和に同時に制約を課した有限問題。原問題は未決。個別の Lean 補題あり。
+- [塔の高さを差のエネルギーで抑える](working-notes/compatible-projections/TOWER.md). 自然射影で両立する塔を仮定した非存在。紙と部分的な Lean 形式化。
+- [三つの壁で実際に数えられるもの](working-notes/representation-choices/WALL.md). 定理1・2は ChatGPT 査読成立。初稿の証明提示に穴があり、後退量のべき増大は巡回群でも起きる。
+- [局所平均を引いた窓分散](working-notes/window-variance/THEOREM.md). 中間窓の分散に関する内部 ChatGPT 査読成立。正規化版で開始尺度を選ぶ条件を含む。
+- [Erdős–Turán を番号の格子の上の曲面と等高線で見る](working-notes/level-set-windows/FULL_REPORT.md). 条件付きの下界と環状領域の手証明。紙の草稿。
+- [Erdős–Turán のほぼ基底と被覆漏れ（未査読）](working-notes/missing-sums/FULL_REPORT.md). 例外のある加法基底についての条件付き証明。
+- [強 Rayleigh 過程には対数の障害がある](working-notes/repair-obstructions/RAYLEIGH.md). 特定の段階構成を対象にした障害。一般の下界は未証明。
+
+上の補遺で格・ChatGPT 査読・独立検査・Lean の記載がない項目は、その段階を確認できていない。文献と仮定は各本文に示す。

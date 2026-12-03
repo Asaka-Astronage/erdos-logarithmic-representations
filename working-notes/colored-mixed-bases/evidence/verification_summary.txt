@@ -1,0 +1,11 @@
+archived Lean axiom reports and Sidon DRAT verification: checked
+global two-tree comparisons: 47
+unconditioned SAT records: {'SAT': 46, 'UNSAT': 45, 'UNKNOWN': 23}
+additional 900 s standalone pair at N=124/125: SAT UNKNOWN
+frontier-conditioned SAT boundaries: 78 + 10 cross/self comparisons
+K=3, g=2, d=3 independent relaxed upper: verified
+fixed prefixes 40/41, global N=318 and multiscale N=256 witnesses: verified
+exact equality-class set comparisons: 136
+rank bounds without a self cap: 126
+small SAT membership assignments: 476832
+rank endpoints with redundant self cap: 7

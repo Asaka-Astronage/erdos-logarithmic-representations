@@ -1,0 +1,62 @@
+[
+  {
+    "K": 1,
+    "mode": "global",
+    "last_T": 0,
+    "extrema": 1
+  },
+  {
+    "K": 1,
+    "mode": "local",
+    "last_T": 0,
+    "extrema": 1
+  },
+  {
+    "K": 2,
+    "mode": "global",
+    "last_T": 4,
+    "extrema": 1
+  },
+  {
+    "K": 2,
+    "mode": "local",
+    "last_T": 5,
+    "extrema": 1
+  },
+  {
+    "K": 3,
+    "mode": "global",
+    "last_T": 10,
+    "extrema": 1
+  },
+  {
+    "K": 3,
+    "mode": "local",
+    "last_T": 12,
+    "extrema": 1
+  },
+  {
+    "K": 4,
+    "mode": "global",
+    "last_T": 45,
+    "extrema": 1
+  },
+  {
+    "K": 4,
+    "mode": "local",
+    "last_T": 55,
+    "extrema": 8
+  },
+  {
+    "K": 5,
+    "mode": "global",
+    "last_T": 59,
+    "extrema": 1
+  },
+  {
+    "K": 5,
+    "mode": "local",
+    "last_T": 69,
+    "extrema": 29
+  }
+]
