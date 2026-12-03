@@ -1,0 +1,8 @@
+{'samples': 2500, 'extra_impossible_targets': 128, 'with_extra': 121, 'candidate_pairs_removed': 4799, 'pointwise_full_joint_fails': 696, 'incompatible_pair_exists': 334}
+witness ([11, 12, 13, 14, 15, 16, 17, 19, 20, 23, 24, 26], [9, 10], [31, 35], [27, 28, 29, 30, 32, 33, 34])
+joint witness ([9, 10, 12, 13, 14, 15, 16, 17, 19, 22, 24, 25, 26], (8, (9, 11)))
+two targets (9, 11) base_max 4 pairs (0, 9) (1, 10) over_cap [25, 26]
+two targets (9, 11) base_max 4 pairs (0, 9) (2, 9) over_cap [26]
+two targets (7, 8) base_max 3 pairs (1, 6) (0, 8) over_cap [20]
+two targets (7, 8) base_max 3 pairs (1, 6) (2, 6) over_cap [21]
+two targets (7, 8) base_max 3 pairs (1, 6) (4, 4) over_cap [21, 23]

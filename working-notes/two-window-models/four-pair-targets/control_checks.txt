@@ -1,0 +1,11 @@
+original digits 3 L 50653 high 27 low 13824 mixed_min_max (1, 27) integer_high_four 27
+original direct cross pairs 373248 hot unchanged 27
+original digits 5 L 1030301 high 125 low 125000 mixed_min_max (1, 125) integer_high_four 1000
+original digits 11 L 114084125 high 1331 low 1331000 mixed_min_max (1, 125) integer_high_four 166375
+original digits 19 L 3017196125 high 6859 low 6859000 mixed_min_max (1, 125) integer_high_four 5000211
+original digits 31 L 56844576125 high 29791 low 29791000 mixed_min_max (1, 125) integer_high_four 100544625
+DSZ 7 base 392 B 67 V 4 min_max 2 22
+DSZ 11 base 968 B 107 V 9 min_max 2 26
+DSZ 17 base 2312 B 167 V 9 min_max 2 28
+DSZ 31 base 7688 B 307 V 18 min_max 2 30
+control direct L 2744 Z 576 Y 27 first_holes 0 hot 5 global_max_U 279 other_second_ge5 1200

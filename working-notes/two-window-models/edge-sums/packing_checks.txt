@@ -1,0 +1,15 @@
+all nonempty subgraphs (0, 1, 5, 25, 125) 1023 max excess 20
+all nonempty subgraphs (-625, 0, 5, 25, 125) 1023 max excess 20
+B4 edges 5 10 excess,wedges 20 30
+B4 edges 11 55 excess,wedges 440 495
+B4 edges 19 171 excess,wedges 2736 2907
+B4 edges 31 465 excess,wedges 13020 13485
+disjoint label census, nonformal excess positive, both positive, max 5183 4671 1989 22
+three coordinates 3 27 81 81 27 9
+three coordinates 5 125 750 1500 1000 25
+three coordinates 7 343 3087 9261 9261 49
+three coordinates 11 1331 19965 99825 166375 121
+profile control: L, all, active, partners, excess, maxU 1024 72 42 16 927 4
+profile control: L, all, active, partners, excess, maxU 4096 144 84 32 3878 5
+profile control: L, all, active, partners, excess, maxU 16384 289 168 65 16224 6
+profile control: L, all, active, partners, excess, maxU 65536 578 336 130 66247 7

@@ -1,0 +1,19 @@
+census 4 2100 2100 350 1750 1750 1
+census 5 6552 6552 4516 2036 2036 4
+census 6 15960 10224 10218 6 6 6
+census 7 27840 1374 1374 0 0 0
+tagged 5 complete 21 4 83 8 29 6 0 diff1 10
+tagged 5 delete_six 22 4 88 16 29 6 0 diff1 12
+tagged 5 restore_one 23 5 104 16 29 0 6 diff1 12
+tagged 11 complete 78 4 773 20 670 45 0 diff1 22
+tagged 11 delete_six 85 4 850 100 780 45 0 diff1 30
+tagged 11 restore_one 86 5 890 100 780 0 45 diff1 30
+tagged 19 complete 210 4 3765 36 5832 153 0 diff1 38
+tagged 19 delete_six 225 4 4050 324 6630 153 0 diff1 54
+tagged 19 restore_one 226 5 4122 324 6630 0 153 diff1 54
+tagged 31 complete 528 4 15813 60 40485 435 0 diff1 62
+tagged 31 delete_six 555 4 16650 900 44515 435 0 diff1 90
+tagged 31 restore_one 556 5 16770 900 44515 0 435 diff1 90
+windows 12 1 4 {'valid': 4073, 'degree': 8, 'tested': 2, 'all_marked_targets': 4, 'internal_targets': 4, 'triple_targets': 4} min_common (6, -4) (12, 16, 17, 18, 19, 20, 21, 22, 23)
+windows 15 2 4 {'valid': 31734, 'degree': 5, 'tested': 13, 'all_marked_targets': 32, 'internal_targets': 33, 'triple_targets': 33} min_common (4, -2) (15, 16, 19, 24, 27, 28)
+windows 16 2 4 {'valid': 62305, 'degree': 5, 'tested': 81, 'all_marked_targets': 151, 'internal_targets': 166, 'triple_targets': 166} min_common (4, -2) (16, 17, 21, 24, 28, 29)

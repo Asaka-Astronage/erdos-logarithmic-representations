@@ -1,0 +1,6 @@
+primes (3, 5, 7) seed 20261203 M 22971 L 45942 Y 192 modular_hot 2520 modular_sum_support 7560 integer_hot 8 outside_x 91116 blocked 946 min_max (0, 3)
+example f 145368 x 91047 y 54321 four [(51345, 94023), (53112, 92256), (55335, 90033), (68829, 76539)]
+primes (5, 11, 17) seed 20261203 M 1265761 L 2531522 Y 1296 modular_hot 151470 modular_sum_support 280098 integer_hot 539 outside_x 5057860 blocked 422100 min_max (0, 5)
+example f 6081262 x 3547678 y 2533584 four [(2573606, 3507656), (2777761, 3303501), (2808617, 3272645), (3012772, 3068490)]
+primes (7, 17, 23) seed 20261203 M 9676947 L 19353894 Y 3456 modular_hot 1182384 modular_sum_support 1846800 integer_hot 3784 outside_x 38693964 blocked 7260425 min_max (0, 9)
+example f 44917649 x 25562307 y 19355342 four [(21149709, 23767940), (21489251, 23428398), (21591003, 23326646), (21930545, 22987104)]

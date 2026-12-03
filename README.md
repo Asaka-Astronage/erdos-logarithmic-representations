@@ -94,3 +94,7 @@ Licensed under the [Apache License 2.0](LICENSE).
 The [level-eight density formalization](working-notes/level-eight-density/lean/Density.lean) is an independent Lean proof. Priority for the unconditional infinitely-often threshold eight belongs to Hesse. The positive lower-density consequence for bounded representation functions also follows from Hesse’s method. The additional conditional level-eight and level-24 estimates are in the [density manuscript](working-notes/representation-density/FULL_REPORT.md). [Hesse, original proof](https://github.com/azxer-gif/erdos-turan-lower-bound-8/tree/8851938685892275deca53cf90b0b3d2d14fea61)
 
 [Counterexample to the moving-start two-window inequality, with an independent checker](working-notes/two-window-counterexample/README.md)
+
+[Two-window model theorems for arithmetic progressions, edge sums and prescribed four-pair targets](working-notes/two-window-models/README.md)
+
+[Finite all-sum witnesses through 11,069 at cap 14 and 76,122 at cap 18](finite-additive-prefixes/interval-cap/README.md)

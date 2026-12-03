@@ -1,0 +1,5 @@
+L 8 {'high_with_four': 1, 'full_first_protecting_four': 1, 'complete_pairs': 75, 'global_cap_and_cover': 1, 'global_cap_and_clean': 1} best (0, [0], [8, 9, 10, 11, 12, 13, 14, 15], [23], [1, 1, 1, 1, 1, 1, 1, 1])
+L 9 {'high_with_four': 4, 'full_first_protecting_four': 4, 'complete_pairs': 400, 'global_cap_and_cover': 4, 'global_cap_and_clean': 2} best (0, [0, 8], [9, 10, 11, 12, 13, 14, 15, 16], [25], [1, 1, 1, 1, 1, 1, 1, 1, 1])
+L 10 {'high_with_four': 19, 'full_first_protecting_four': 19, 'complete_pairs': 2719, 'global_cap_and_cover': 19, 'global_cap_and_clean': 2} best (0, [1, 9], [10, 11, 12, 13, 14, 15, 16, 17], [27], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+L 11 {'high_with_four': 68, 'full_first_protecting_four': 68, 'complete_pairs': 13178, 'global_cap_and_cover': 68, 'global_cap_and_clean': 2} best (0, [0, 8], [11, 12, 13, 14, 15, 16, 17, 18], [29], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+L 12 {'high_with_four': 223, 'full_first_protecting_four': 223, 'complete_pairs': 60135, 'global_cap_and_cover': 223, 'global_cap_and_clean': 3} best (0, [0, 8], [12, 13, 14, 15, 16, 17, 18, 19], [31], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
