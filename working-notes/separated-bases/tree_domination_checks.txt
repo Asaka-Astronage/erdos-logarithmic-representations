@@ -1,0 +1,4 @@
+all weighted depth-two trees 128 antichains each 26
+Hilbert time cuts 868 dyadic small-density tests 868
+Fourier height selections 216 largest fraction of entropy bound 0.3407
+complementary digit union (modulus,count,ordered peak) [(4, 3, 3), (16, 7, 5), (64, 15, 9), (256, 31, 17), (1024, 63, 33), (4096, 127, 65)]

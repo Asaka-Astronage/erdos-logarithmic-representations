@@ -1,0 +1,1 @@
+{'tiling masks': 69, 'finite masks': 511, 'periodic complements up to shift': 153, 'piecewise complement interiors': 9515}

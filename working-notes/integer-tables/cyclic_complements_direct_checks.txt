@@ -1,0 +1,2 @@
+{'masks tested': 640651, 'finite integer masks': 511, 'distinct primitive complements of period at most 18': 153}
+First extra cyclotomic period beyond the common minimal period: ([0, 2, 3, 5], 4, 12)

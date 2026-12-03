@@ -1,0 +1,1 @@
+Intervals checked directly: 119853 two-endpoint counts: 6369

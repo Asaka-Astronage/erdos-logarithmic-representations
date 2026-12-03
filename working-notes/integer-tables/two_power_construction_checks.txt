@@ -1,0 +1,8 @@
+2,3 first multiples 1,1: 3439 integer cutoffs, max (E/x) log x = 0.569958
+selected exponents: [(8, 5), (65, 41), (168, 106), (485, 306), (1054, 665)]
+2,3 first multiples 1,2: 3439 integer cutoffs, max (E/x) log x = 0.557292
+selected exponents: [(7, 5), (64, 41), (167, 106), (484, 306), (1053, 665)]
+3,5 first multiples 2,3: 3397 integer cutoffs, max (E/x) log x = 2.835495
+selected exponents: [(4, 3), (67, 46), (193, 132), (486, 332), (1009, 689)]
+6,10 first multiples 5,7: 3899 integer cutoffs, max (E/x) log x = 6.574603
+selected exponents: [(5, 4), (32, 25), (199, 155), (501, 390), (1096, 853)]

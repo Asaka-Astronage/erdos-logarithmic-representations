@@ -1,0 +1,4 @@
+near-half ordinary period lifts 2944
+ratio 2 layers 10 one-omitted valid assignments 10 all-layer assignments 256 blocked 256 off-scale support pairs excluded 0
+ratio 4 layers 10 one-omitted valid assignments 10 all-layer assignments 256 blocked 256 off-scale support pairs excluded 990
+rounded small real scale checks with extra slack at U=256 16510

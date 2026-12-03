@@ -1,0 +1,4 @@
+ordinary represented targets checked 37327 cross-role survivors 22235
+raw intersections at identical locations 684 right points retained by shifted matching 1988
+omitted input incidences 352 lost targets charged to an omitted endpoint 1206
+boundary joins 192 sum of positive gap lengths 590 sum of negative overlap lengths 480

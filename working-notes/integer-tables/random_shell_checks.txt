@@ -1,0 +1,18 @@
+mean upper bound 69.81317007977319
+shell 1 start log2 2 end log2 4 threshold 96 rate 4.078321 upper failures <= 0
+shell 2 start log2 4 end log2 8 threshold 107 rate 8.08051 upper failures <= 0.07428312
+shell 3 start log2 8 end log2 16 threshold 123 rate 15.913371 upper failures <= 0.00801108
+shell 4 start log2 16 end log2 32 threshold 143 rate 28.633792 upper failures <= 0.00157563
+shell 5 start log2 32 end log2 64 threshold 168 rate 48.46575 upper failures <= 0.01650106
+shell 6 start log2 64 end log2 99 threshold 199 rate 78.217152 upper failures <= 6.803e-05
+total upper 0.10043891873294417
+coverage range 1600 65536 mu >= 55.43919 fail <= 0.0
+coverage range 65536 4294967296 mu >= 64.241095 fail <= 0.0
+coverage range 4294967296 18446744073709551616 mu >= 69.465944 fail <= 0.0
+coverage range 18446744073709551616 633825300114114700748351602688 mu >= 69.811814 fail <= 0.30414739
+exact product finite small coverage failure sum 2.0620619438046841e-22
+total calculated coverage failure 0.3041473875739833
+window violation upper 1.0641438469162172e-15
+sample end 127 trials 12 max holes/peak/window 0 43 12
+sample end 511 trials 12 max holes/peak/window 0 64 13
+sample end 2047 trials 12 max holes/peak/window 0 83 18

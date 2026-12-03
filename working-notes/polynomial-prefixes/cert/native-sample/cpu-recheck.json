@@ -1,0 +1,7 @@
+{
+  "cases": 512,
+  "verified": 344,
+  "worker_seconds": 20.69928820900168,
+  "cpu_seconds": 19.525049999999997,
+  "include": "generator + parent conversion + arithmetic checker + LRAT checker + compression"
+}

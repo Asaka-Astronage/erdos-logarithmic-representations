@@ -1,0 +1,3 @@
+primitive congruences with solutions, packets, reconstructed points 748 1582 6328
+primitive norm-root classes, verified integral unit ratios 10029 21216
+thinned monotone limbs, exact square lifts and height checks 1002 4780

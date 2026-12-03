@@ -1,0 +1,5 @@
+R2 certificate sha256 27b0002e5916cb5f1ecd0f3bfebf3379543743bd1b0ae8a397c3e2b0a86b676c size 61471 full ordinary prefix 174305788 ordered peak 38
+physical points by shell [1, 8, 53, 1396, 488642] window 56
+small exact balanced peaks [3, 12, 58, 139, 142] thresholds [96, 107, 123, 143] small balanced holes [4, 5]
+ordered tail bound by residue [244, 208, 272, 136, 168, 242, 170, 84, 240, 128, 284, 166, 164, 278, 242, 242, 202, 198, 254, 152, 170, 242, 280, 206, 244]
+q,phase,added,removed 25 65541 22 18 exact unavoidable cost 4^(-7/8)+5^(-7/8) 0.5418706877494506

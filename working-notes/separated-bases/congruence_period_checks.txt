@@ -1,0 +1,1 @@
+moduli 2..36; solvable primitive coefficient triples, even moduli, recovered classes, largest class count 174907 76741 337582 8

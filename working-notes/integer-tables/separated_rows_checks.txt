@@ -1,0 +1,2 @@
+Prime-power defect displacements checked 2063
+Shifted regular blocks with an unchanged block 8316

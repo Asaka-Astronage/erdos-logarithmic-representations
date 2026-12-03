@@ -1,0 +1,11 @@
+{
+  "valid_proofs": 32,
+  "valid_nodes": 452909,
+  "rejected_mutations": 4,
+  "seconds": {
+    "reference": 0.7171206640014134,
+    "incremental": 0.38136445300187916
+  },
+  "reference_sha256": "81ec174afebd5752d4addc7dd6f97db3b59fe2be279284512b9a4f7dc087f9c6",
+  "incremental_sha256": "8ab7093893edaba003670442b57a401e07b75bd79d33e714567325b37eb6ad21"
+}

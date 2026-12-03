@@ -21,3 +21,7 @@ python3 -B verify.py
 ## Related work
 
 Borwein, Choi and Chu use a related search over zero–one polynomials. Table 1 gives maximum degrees 264 and 328 for their classes with coefficient caps 6 and 7. Membership in their search class guarantees coverage through the degree of the polynomial. All three point lists here belong to that class for their respective caps because $N\ge\max A$. Table 2 reports lower bounds on the number of terms for larger caps, which is a separate statistic from the endpoint $N$ tabulated here. [Borwein–Choi–Chu, Lemma 2.6 and Tables 1–2](https://www.sfu.ca/~schoia/paper/erdos.pdf)
+
+[Additional witnesses with an interval cap, including their exact global maxima](interval-cap/README.md)
+
+Four additional witnesses also obey the indicated cap on every sum. Their (cap, endpoint) pairs are (12, 4385), (14, 10867), (16, 29778) and (18, 75876). The linked table distinguishes all-sum caps from interval caps. [Exact checks and point sets](interval-cap/README.md)

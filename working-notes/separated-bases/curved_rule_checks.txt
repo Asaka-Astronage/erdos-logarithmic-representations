@@ -1,0 +1,4 @@
+parabolic pairs in box 256 15
+parabolic pairs in box 1024 31
+parabolic pairs in box 4096 63
+smooth modular projection tests 987 bilinear integer points 1

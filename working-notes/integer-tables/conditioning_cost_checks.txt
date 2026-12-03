@@ -1,0 +1,1 @@
+Finite laws: 12, exact cardinality-tail comparisons: 59 decreasing-condition comparisons: 59, entropy comparisons: 36

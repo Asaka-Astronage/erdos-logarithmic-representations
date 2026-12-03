@@ -1,0 +1,9 @@
+p,m,all low input pairs,summed number of upper targets 7 2 2401 169
+p,m,all low input pairs,summed number of upper targets 11 3 14641 441
+p,m,all low input pairs,summed number of upper targets 13 5 28561 831
+p,m,all low input pairs,summed number of upper targets 17 8 83521 1782
+p,allowed square scales,legal peaks,reflected peaks 43 [1, 9, 16, 40] [36, 31] [187, 187, 187]
+p,allowed square scales,legal peaks,reflected peaks 59 [1, 9, 25, 49, 5, 29] [37, 36] [259, 259, 259]
+p,allowed square scales,legal peaks,reflected peaks 83 [1, 9, 16, 49, 81, 38, 61, 44] [39, 39] [367, 367, 367]
+exact proper-submenu upper reconstructions 320
+previous actual cyclic protected pair rechecked, p,x,y,all parents 8191 1892 2056 36853

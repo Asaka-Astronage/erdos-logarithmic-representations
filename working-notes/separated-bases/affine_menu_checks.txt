@@ -1,0 +1,1 @@
+distinct (sample,depth) checks 8794 shared-slope pair tests 78690 opposite orientation 42886

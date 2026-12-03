@@ -1,0 +1,4 @@
+sum forcing risks for all ordinary caps 0.0013382290211137258 all windows 2.187515499072866e-37
+Probability of any hole below 2^66, excluding 4,5 0.009528551797466065
+J 7 expected excess weight 2.302986770401406e-18 conditional on early coverage 2.3251420064462936e-18
+J 8 expected excess weight 9.89057154802469e-09 conditional on early coverage 9.985721007883352e-09

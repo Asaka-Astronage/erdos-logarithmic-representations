@@ -1,0 +1,3 @@
+labels 2 period 241 attempts 3 slot counts [59, 45] outputs 1460 preserved ordered pairs 147 minimal gap 9
+labels 4 period 1301 attempts 3 slot counts [136, 136, 149, 144] outputs 7913 preserved ordered pairs 588 minimal gap 8
+labels 6 period 3631 attempts 3 slot counts [266, 247, 281, 259, 254, 274] outputs 22137 preserved ordered pairs 1323 minimal gap 8

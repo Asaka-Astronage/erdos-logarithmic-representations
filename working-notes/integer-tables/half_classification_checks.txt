@@ -1,0 +1,4 @@
+High roots and multiplicities: {'high ordinary divisor masks': 4788, 'allowed proper odd divisors': 4302, 'possible high exceptional widths': 397}
+External signed exponents: {'external subsets and addresses': 14323}
+Symmetric pieces and separated interval lengths: 173076
+Small square sizes, all half addresses, surviving addresses, rectangular positive controls: (23, 9752, 4876, 2)

@@ -1,0 +1,2 @@
+modulus, actual points, all masks, degrees, exact loss by allowed unordered matches 9 6 64 [1, 1] [2, 1, 0]
+modulus, actual points, all masks, degrees, exact loss by allowed unordered matches 25 14 16384 [3, 2, 2] [7, 4, 2, 0]

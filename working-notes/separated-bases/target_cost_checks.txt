@@ -1,0 +1,10 @@
+square blocks and cutoff, exact target fibers 2208 targets covered by small input only 492
+distinct overload edges summed over models 601 positive LPs 63 local marks 193 marks shared by two interfaces 2
+actual menu size 3x3x4, t 2 minimum weighted path cost 7114261242343/2487891123900 2.859554895308576
+actual menu size 3x3x4, t 3 minimum weighted path cost 1806760178023/2487891123900 0.7262215619752427
+sharp cutoff example n,H,ordered self peaks,mixed at n 2304 385 2 3
+sharp cutoff example n,H,ordered self peaks,mixed at n 6400 961 2 5
+sharp cutoff example n,H,ordered self peaks,mixed at n 12544 1793 2 7
+sharp cutoff example n,H,ordered self peaks,mixed at n 30976 4225 2 11
+sharp cutoff example n,H,ordered self peaks,mixed at n 73984 9793 2 17
+sharp cutoff example n,H,ordered self peaks,mixed at n 246016 31745 2 31

@@ -1,0 +1,4 @@
+all signed profiles lengths 4..70 104788 only length = 3 mod 6 has one nontrivial reflected class group
+square scout profiles tested 3700 both asymmetric 4
+joint factor census each diameter <=9; one-scar 92 both asymmetric 8
+explicit exceptional rectangular shapes verified for odd k=3..31

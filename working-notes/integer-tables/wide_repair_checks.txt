@@ -1,0 +1,30 @@
+eight shell thresholds 96 107 123 143 168 199 235 279
+density and low-core concentration failure each certified < .001
+max individual trial at late sums upper 5.547576377e-19 certified < 1e-12
+forcing loss upper 0.007879342768 certified < 0.00814
+late unconditional mean upper 65.50000170 certified < 65.501
+initial holes upper 0.01031923930 certified < .011
+Z(2^130) fourth moment upper 0.000002676745781 certified < .00001
+Z(M) order 256 upper 0.002691824271 certified < .07
+repair cap at 128 upper 1.109254774e-12 certified < 2e-12
+repair cap at 212 upper 0.6422729583 certified < .68
+all repair windows upper 2.501801549e-11 certified < 2e-9
+late repairs at 225 upper 0.00003045913790 certified < .0001
+late repairs at 276 upper 3.996641855e-20 certified < .0001
+weighted sum through 2^256 moment mean upper 2.095757819e-18 budget 2.2e-18
+weighted budget failure upper 0.000004009720120 certified < .09
+weighted sum through 2^512 moment mean upper 9.001211291e-9 budget 9.5e-9
+weighted budget failure upper 0.000001008792511 certified < .09
+joint failure upper 0.6573221763 certified < .658
+WIDE REPAIR CERTIFICATE
+wide insertion upper 0.007382396372 certified < 0.00740
+short fourth moment through 2^134 upper 0.0004774647367 certified < .01
+total gridded weight upper 0.0008126089750 certified < .00084
+kernel-weighted interaction upper 0.01263806382 certified < .0132
+wide repaired cap 128 upper 1.109254774e-12 certified < .45
+wide repaired cap 213 upper 0.02309980774 certified < .45
+wide late 225 upper 0.008102448055 certified < .02
+wide late 276 upper 2.494438459e-19 certified < .02
+wide cost 256 upper 0.000002433974324 certified < .02
+wide cost 512 upper 0.000004227634969 certified < .02
+all wide risks upper 0.04495596845 certified < .045

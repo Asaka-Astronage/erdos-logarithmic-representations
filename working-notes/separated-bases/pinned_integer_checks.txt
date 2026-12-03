@@ -1,0 +1,2 @@
+m, physical points in two tables, protected integer targets, matches at specified sum, deletion/insertion checks 9 854 3486 4 47 45
+m, physical points in two tables, protected integer targets, matches at specified sum, deletion/insertion checks 25 639 2515 14 46 45

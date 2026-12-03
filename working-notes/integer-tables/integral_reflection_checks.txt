@@ -1,0 +1,4 @@
+ordinary masks 8192 maximum miss/one-sided covariance error 1.5 (0, 1, 2, 6, 7, 9)
+distinct covariance classes 4203 unequal optimal interval miss classes 5 largest ratio 2 1
+product pairs 2080 largest reflected misses/(collisions+original misses) (1.0, ((0,), (0, 2), 1, 0, 1))
+shifted-grid diagonal kernel bounds 160 largest ratio 27.760059

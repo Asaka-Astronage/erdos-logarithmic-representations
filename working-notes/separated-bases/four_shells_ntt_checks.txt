@@ -1,0 +1,2 @@
+NTT length/modulus 1048576 998244353; all balanced sums 6..327704; peaks 3 12 58 139 142
+tail boundary and random integers, minimum and maximum actual balanced unordered representations 129 3 60

@@ -1,0 +1,11 @@
+m 4 after small-degree 0 after single-prime proof 0
+m 8 after small-degree 1 after single-prime proof 0
+m 16 after small-degree 1 after single-prime proof 0
+m 32 after small-degree 8 after single-prime proof 6
+m 64 after small-degree 12 after single-prime proof 4
+m 128 after small-degree 1 after single-prime proof 0
+m 256 after small-degree 68 after single-prime proof 43
+m 512 after small-degree 1 after single-prime proof 0
+m 1024 after small-degree 1 after single-prime proof 0
+m 2048 after small-degree 826 after single-prime proof 720
+All first two odd-width intervals checked through m=256.

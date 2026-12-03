@@ -1,0 +1,3 @@
+q 2 L 7 permutations 6 threshold,ordinary range,packing range [(2, 7, 13, 2, 2), (3, 0, 2, 0, 1), (4, 0, 0, 0, 0)] bounded differences 54 charged ordinary targets 62
+q 3 L 13 permutations 24 threshold,ordinary range,packing range [(2, 21, 33, 3, 4), (3, 1, 6, 1, 2), (4, 0, 1, 0, 1)] bounded differences 432 charged ordinary targets 753
+q 4 L 21 permutations 20 threshold,ordinary range,packing range [(2, 85, 101, 6, 8), (3, 14, 23, 2, 4), (4, 0, 4, 0, 2)] bounded differences 312 charged ordinary targets 2252

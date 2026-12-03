@@ -1,0 +1,2 @@
+genuine_13_4.json both whole intervals, shared constants, flows, deletions checked 84 51
+genuine_25_8.json both whole intervals, shared constants, flows, deletions checked 67 39

@@ -1,0 +1,2 @@
+prime cases 810 all folded partners two full fibres; all good rows have identical shifts
+complete-row constraints with a surviving exceptional row checked 28

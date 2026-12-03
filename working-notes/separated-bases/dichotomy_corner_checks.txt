@@ -1,0 +1,4 @@
+dimension, proper cubes, largest observed relative corner width, general upper bound 3 908 35/19 2
+dimension, proper cubes, largest observed relative corner width, general upper bound 4 2891 34/39 1
+dimension, proper cubes, largest observed relative corner width, general upper bound 5 1348 27/52 2/3
+dimension, proper cubes, largest observed relative corner width, general upper bound 6 20 1/60 1/2

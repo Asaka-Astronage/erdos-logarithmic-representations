@@ -1,0 +1,4 @@
+q 2 side, (holes,extra) for both widths, variation, diagonal peak, ordinary peak: (64, [(548, 548), (239, 590)], 535, 10, 12)
+q 3 side, (holes,extra) for both widths, variation, diagonal peak, ordinary peak: (729, [(30369, 30369), (53073, 10090)], 20067, 18, 20)
+q 5 side, (holes,extra) for both widths, variation, diagonal peak, ordinary peak: (15625, [(6369068, 6369068), (6015970, 2545862)], 2545862, 24, 'sampled diagonals')
+Exact rational renewal moment bounds: 16

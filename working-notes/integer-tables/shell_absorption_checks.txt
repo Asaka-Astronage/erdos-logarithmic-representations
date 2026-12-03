@@ -1,0 +1,19 @@
+shell 1 upper log2 4 threshold 96 rate,mix,new 8.65557129 0.0 0.0 failure 0.0027864621
+shell 2 upper log2 8 threshold 107 rate,mix,new 14.32402038 0.0 0.0 failure 0.00015395612
+shell 3 upper log2 16 threshold 123 rate,mix,new 24.58053087 0.0 0.0 failure 1.3844938e-06
+shell 4 upper log2 32 threshold 143 rate,mix,new 40.33051434 0.0 0.0 failure 1.3111127e-08
+shell 5 upper log2 64 threshold 168 rate,mix,new 63.94942478 0.0 0.0 failure 3.1119845e-09
+shell 6 upper log2 128 threshold 199 rate,mix,new 97.2052558 0.01369239 6.7e-07 failure 0.00020993268
+shell 7 upper log2 150 threshold 235 rate,mix,new 143.10967668 5.91371667 0.14062363 failure 4.2866995e-15
+all upper 0.0031517515736003785
+six weighted holes fail 0.03263050151858708
+seven weighted holes fail 0.11137877851677726
+large window failure 4.930322227773539e-06
+small starts window failure 7.21091919164778e-36
+core hole mean >= 47.6464739 range 1600 65536
+core hole mean >= 55.2111545 range 65536 4294967296
+core hole mean >= 59.7015814 range 4294967296 73786976294838206465
+core hole mean >= 59.9991757 range 73786976294838206464 1427247692705959881058285969449495136382746624
+core pre-absorption coverage failure 0.009831610553143126
+window bound including small starts 4.930322227773539e-06
+finite completions 48 ordinary targets 5692 balanced repairs 275

@@ -1,0 +1,29 @@
+K=2, all 256 masks and cancellation at N=8: -4421911/43046721 ; feasible N=5 and mod 3 controls
+K=2 M,N,h 2 356 33 constant <= -4045 / 1000000
+K=2 M,N,h 3 356 33 constant <= -4045 / 1000000
+K=2 M,N,h 4 5118 319 constant <= -1034 / 1000000
+K=2 M,N,h 5 5118 319 constant <= -1034 / 1000000
+K=2 M,N,h 6 25456 1321 constant <= -1016 / 1000000
+compact size and tail inequalities, M=1..100
+rational profile, direct convolution through 192 and numerator checked
+heterogeneous matching, actual atoms and all moments: 54
+integer scope 8 actual atoms 96
+integer scope 10 actual atoms 324
+integer scope 1 all shared moments, exact finite sign law
+integer scope 2 all shared moments, exact finite sign law
+integer scope 3 all shared moments, exact finite sign law
+integer scope 9 all shared moments, exact finite sign law
+integer scope 18 all shared moments, exact finite sign law
+integer scope 35 all shared moments, exact finite sign law
+integer scope 36 all shared moments, exact finite sign law
+integer scope 37 all shared moments, exact finite sign law
+integer scope 38 all shared moments, exact finite sign law
+integer scope 40 all shared moments, exact finite sign law
+integer scope 65 all shared moments, exact finite sign law
+integer scope 66 all shared moments, exact finite sign law
+negative control: omitting latent sign variances breaks shared moments
+cyclic full shared moments and support, all targets m= 26
+cyclic full shared moments and support, all targets m= 42
+K=4 M=1 rational prefix, N= 66 positive atoms 1105 scope moments 50116
+old fixed moments: single target 66 accepts h=59; both parities fail at h=60
+ALL CHECKS PASSED

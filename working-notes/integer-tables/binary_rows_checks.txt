@@ -1,0 +1,8 @@
+Dyadic parity/order branches 8144 two-block one-bridge tests 127702
+half shift 4 even addresses 3 outside small-degree test 0
+half shift 8 even addresses 15 outside small-degree test 1
+half shift 16 even addresses 63 outside small-degree test 1
+half shift 32 even addresses 255 outside small-degree test 8
+half shift 64 even addresses 1023 outside small-degree test 12
+half shift 128 even addresses 4095 outside small-degree test 1
+half shift 256 even addresses 16383 outside small-degree test 68

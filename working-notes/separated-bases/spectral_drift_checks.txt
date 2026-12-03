@@ -1,0 +1,6 @@
+all pairs of tables at moduli 3,6 512 positive drift 388 negative drift 246
+lagged energy tests 900 coarse alias bounds 3600 exact equality 53
+nonuniform same spectrum at two levels (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))
+projection Fourier identities 3512 exactly periodic 54 maximum numerical discrepancy 2.4424906541753444e-14
+no-window small-index counterexamples 8
+entropy supports 4096 conditional energy identities 1000 sorted relabel optima 20

@@ -1,0 +1,7 @@
+Rectangular cuts and denominator in reduced form: {'integer cutoffs': 1660732, 'exact rectangles': 328180, 'digit tables': 8812, 'two nontrivial sides': 123408}
+r=3/2 integer denominator 8 common unit 11 inner minor span 10
+r=5/2 integer denominator 8 common unit 11 inner minor span 10
+r=7/3 integer denominator 27 common unit 11 inner minor span 10
+r=8/3 integer denominator 27 common unit 11 inner minor span 10
+r=11/4 integer denominator 64 common unit 11 inner minor span 10
+r=17/6 integer denominator 216 common unit 11 inner minor span 10

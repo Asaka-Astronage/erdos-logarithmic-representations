@@ -1,0 +1,3 @@
+m, candidate translates, contained translates leaving an odd run 9 45 27
+m, candidate translates, contained translates leaving an odd run 27 648 252
+m, candidate translates, contained translates leaving an odd run 81 9153 2439

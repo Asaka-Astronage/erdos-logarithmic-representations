@@ -1,0 +1,15 @@
+K3 M4 targets 1..46: 17293 integer-weight atoms; 17296 exact moments.
+Mirror law: 191 atoms, 190 first/second moments; no simultaneous completions.
+K3 M4 targets 47..511: 60334 matching edge bounds; uniform n>=512 and interval cuts pass.
+K4 M1 seam=20, end=80: 1284 weighted atoms, 100 in joint tail; all 3321 distinct moments; interval / terminal cut violations [] / [].
+K3 M3 N15: integer constant -4343 on 17679 permitted row/atom pairs.
+Integer positive control 2 2 last 9 sets 1 example (0, 2, 3, 7, 8)
+Integer positive control 3 1 last 12 sets 1 example (0, 1, 2, 5, 8, 11)
+Integer positive control 3 3 last 14 sets 1 example (0, 3, 4, 5, 11, 12, 13)
+Integer positive control 3 4 last 15 sets 1 example (0, 2, 4, 5, 11, 12)
+Integer positive control 4 1 last 55 sets 8 example (0, 1, 2, 4, 5, 7, 11, 16, 19, 24, 32, 40, 45, 53)
+Original (2,2,10): integer dual and 19 target/monomial deletions, 29 single-equation deletions, full singleton controls pass.
+Original (3,1,13): integer dual and 41 target/monomial deletions, 138 single-equation deletions, full singleton controls pass.
+Z/14: all 14 targets with K=3, 1221 unit-image atoms agree.
+cyclic m=17: feasible, 1802 weighted atoms, 2312 moment checks
+perturbed atom weight rejected

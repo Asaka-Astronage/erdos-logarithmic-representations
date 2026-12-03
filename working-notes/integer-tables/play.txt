@@ -1,0 +1,34 @@
+checkpoints 1 [(1, 135), (2, 20), (3, 12), (4, 4), (5, 1)]
+budget 1 1/3 14 [14] 1
+budget 1 2/5 14 [14] 1
+budget 1 3/7 14 [12] 1
+budget 1 1/2 24 [24] 1
+budget 1 19/26 49 [23, 29, 33, 37, 44] 44/23
+checkpoints 2 [(1, 23), (2, 57), (3, 8), (4, 6)]
+budget 2 1/3 88 [63, 88] 88/63
+budget 2 2/5 108 [88, 108] 27/22
+budget 2 3/7 114 [65, 93, 114] 114/65
+budget 2 1/2 144 [80, 99, 143] 143/80
+checkpoints 3 []
+reflection 0 rows 10 both_full 10 one_full 10 min_max_fraction 1
+sample 0 [(5, 5, 5, 5, 5, 1), (7, 7, 7, 7, 7, 1), (9, 9, 9, 9, 9, 1), (12, 12, 12, 12, 12, 0)]
+reflection 1 rows 17 both_full 0 one_full 16 min_max_fraction 2/3
+sample 1 [(5, 5, 2, 5, 3, 3), (7, 7, 2, 7, 5, 3), (9, 9, 2, 9, 7, 3), (12, 12, 2, 12, 10, 0)]
+reflection 2 rows 10 both_full 0 one_full 8 min_max_fraction 2/3
+sample 2 [(5, 4, 3, 4, 4, 1), (7, 7, 2, 7, 5, 1), (9, 9, 2, 9, 7, 1), (12, 12, 2, 12, 10, 0)]
+reflection 3 rows 10 both_full 0 one_full 0 min_max_fraction 1/2
+sample 3 [(5, 4, 2, 4, 4, 3), (7, 6, 2, 6, 6, 1), (9, 6, 6, 6, 6, 1), (12, 8, 8, 8, 8, 0)]
+one_scar 5 1 5 10 (5, 5) (3, 3) 4
+one_scar 5 1 5 10 (5, 5) (3, 3) 4
+one_scar 7 1 7 14 (7, 7) (5, 5) 6
+one_scar 7 2 7 21 (7, 7) (3, 4) 5
+one_scar 11 1 11 22 (11, 11) (9, 9) 10
+one_scar 11 3 11 44 (11, 11) (5, 7) 8
+one_scar 17 1 17 34 (17, 17) (15, 15) 16
+one_scar 17 5 17 102 (17, 17) (7, 11) 12
+one_scar 29 1 29 58 (29, 29) (27, 27) 28
+one_scar 29 9 29 290 (29, 29) (11, 19) 20
+two_scar 5 [1, 23] (5, 5) (2, 4)
+two_scar 7 [1, 47] (7, 7) (2, 6)
+two_scar 11 [1, 119] (11, 11) (2, 10)
+two_scar 17 [1, 287] (17, 17) (2, 16)

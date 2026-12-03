@@ -1,0 +1,4 @@
+External periods: {'external orders at compatible classes': 1380, 'odd multiples of three': 175}
+Clean source block placements: 218161 largest distinct source list 40
+Clean prefixes containing a whole factor: 438
+Extra copy of the root -1: admissible or excluded {False: 37657, True: 319}

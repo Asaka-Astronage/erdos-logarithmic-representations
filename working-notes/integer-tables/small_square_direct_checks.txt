@@ -1,0 +1,26 @@
+Non-square positive control: 4 5 4 14
+Non-square positive control: 4 7 6 20
+square 4 addresses 18 factor groups 6 mask divisions 11
+square 6 addresses 80 factor groups 6 mask divisions 76
+square 8 addresses 210 factor groups 10 mask divisions 188
+square 10 addresses 432 factor groups 19 mask divisions 464
+square 12 addresses 770 factor groups 10 mask divisions 5340
+square 14 addresses 1248 factor groups 18 mask divisions 1288
+square 16 addresses 1890 factor groups 13 mask divisions 3003
+square 18 addresses 2720 factor groups 24 mask divisions 20281
+square 20 addresses 3762 factor groups 24 mask divisions 15386
+square 22 addresses 5040 factor groups 15 mask divisions 4827
+square 24 addresses 6578 factor groups 32 mask divisions 299193
+square 26 addresses 8400 factor groups 10 mask divisions 7340
+square 28 addresses 10530 factor groups 30 mask divisions 38246
+square 30 addresses 12992 factor groups 36 mask divisions 760154
+square 32 addresses 15810 factor groups 46 mask divisions 62530
+square 34 addresses 19008 factor groups 10 mask divisions 16420
+square 36 addresses 22610 factor groups 32 mask divisions 2249075
+square 38 addresses 26640 factor groups 22 mask divisions 24509
+square 40 addresses 31122 factor groups 54 mask divisions 643133
+square 42 addresses 36080 factor groups 20 mask divisions 1863856
+square 44 addresses 41538 factor groups 32 mask divisions 128956
+square 46 addresses 47520 factor groups 22 mask divisions 43405
+square 48 addresses 54050 factor groups 19 mask divisions 14264752
+All even squares 4..48: {'addresses': 349048, 'mask divisions': 20452433} factor groups: 510

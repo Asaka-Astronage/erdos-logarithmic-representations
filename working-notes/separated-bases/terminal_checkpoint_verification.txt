@@ -1,0 +1,2 @@
+terminal, quota, forced, minimum, one-shorter candidate sets checked 16 6 12 13 1
+terminal, quota, forced, minimum, one-shorter candidate sets checked 32 3 8 18 817190

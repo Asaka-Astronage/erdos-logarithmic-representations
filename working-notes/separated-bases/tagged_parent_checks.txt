@@ -1,0 +1,7 @@
+p, tagged parents, covered residues, private nonvertical tag-zero sums 7 167 833 9
+p, tagged parents, covered residues, private nonvertical tag-zero sums 11 247 2057 21
+p, tagged parents, covered residues, private nonvertical tag-zero sums 19 431 6137 65
+p, tagged parents, covered residues, private nonvertical tag-zero sums 31 719 16337 177
+p, tagged parents, covered residues, private nonvertical tag-zero sums 43 983 31433 297
+p, private nonvertical mixed sums, fraction 83 1085 0.1575
+p, private nonvertical mixed sums, fraction 179 5525 0.17244

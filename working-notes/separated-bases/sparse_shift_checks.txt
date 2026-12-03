@@ -1,0 +1,6 @@
+exhaustive_inputs 512
+pass 1 maxbad 59 counting_bound 130 population 24
+pass 2 maxbad 261 counting_bound 370 population 50
+pass 3 maxbad 313 counting_bound 630 population 72
+pass 4 maxbad 469 counting_bound 850 population 98
+pass 5 maxbad 537 counting_bound 1110 population 124

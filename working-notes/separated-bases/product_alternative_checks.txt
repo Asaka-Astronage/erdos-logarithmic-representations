@@ -1,0 +1,7 @@
+projection masks, independent sumset checks, maximum tag-zero holes, nonempty individual-thinning rectangles with holes, unique rows (512, 31, 77, 11, 4, 7)
+full common-unit orbit 80 360 ordered bin collisions 71688
+full common-unit orbit 100 360 ordered bin collisions 113952
+width, two affine variance/mean ratios 26 [0.457531, 0.413837]
+width, two affine variance/mean ratios 78 [0.225158, 0.182025]
+width, two affine variance/mean ratios 156 [0.17318, 0.140289]
+nonzero difference orbits checked 692

@@ -1,0 +1,4 @@
+row length, anchor rows, counts, guarded sum multiplicity, other minima 16385 (6810, 10200) (973, 999) 1 [6, 14, 8]
+row length, anchor rows, counts, guarded sum multiplicity, other minima 16385 (4610, 11402) (1052, 1024) 1 [12, 17, 12]
+modulus, unique two-color edges, largest degree, mask pairs, prescribed ordinary sum 9 2 1 256 2097152
+modulus, unique two-color edges, largest degree, mask pairs, prescribed ordinary sum 25 7 3 65536 2097152

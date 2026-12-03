@@ -1,0 +1,5 @@
+actual outside 2 3 shapes 9 both asymmetric 0 min edge-run ratio if both 1 min maxpeak/minsize 1.0 example None
+actual outside 3 3 shapes 12 both asymmetric 2 min edge-run ratio if both 0.55556 min maxpeak/minsize 0.66667 example ((0, 1, 4), (0, 2, 7), 5, 2)
+actual outside 3 4 shapes 13 both asymmetric 0 min edge-run ratio if both 1 min maxpeak/minsize 1.0 example None
+actual outside 4 4 shapes 22 both asymmetric 0 min edge-run ratio if both 1 min maxpeak/minsize 1.0 example None
+three-run long middles checked 784 ordinary profiles with one exterior point 49 homometric partners 97

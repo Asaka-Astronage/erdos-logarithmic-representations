@@ -1,0 +1,14 @@
+p,parents,central,total unique,central edges,central with zero unique degree 19 79 2 0 0 2
+two minimal counts,common retained central,all common parents,three legal and one reflected peak 46 46 0 28 [26, 28, 26, 79]
+p,parents,central,total unique,central edges,central with zero unique degree 31 133 4 0 0 4
+two minimal counts,common retained central,all common parents,three legal and one reflected peak 81 80 4 52 [32, 30, 32, 133]
+p,parents,central,total unique,central edges,central with zero unique degree 43 187 6 0 0 6
+two minimal counts,common retained central,all common parents,three legal and one reflected peak 117 119 0 75 [31, 33, 31, 187]
+p,parents,central,total unique,central edges,central with zero unique degree 59 259 8 0 0 8
+two minimal counts,common retained central,all common parents,three legal and one reflected peak 168 164 4 111 [33, 36, 33, 259]
+p,parents,central,total unique,central edges,central with zero unique degree 83 367 10 0 0 10
+two minimal counts,common retained central,all common parents,three legal and one reflected peak 242 244 6 173 [35, 34, 35, 367]
+true p,H,d,points,full targets,width,window,top residues 7 64 1 1000 3136 56 30 25
+true p,H,d,points,full targets,width,window,top residues 7 128 2 1950 6272 79 42 25
+true p,H,d,points,full targets,width,window,top residues 7 256 5 3850 12544 112 60 25
+independent reflected upper-fibre packet checks 32

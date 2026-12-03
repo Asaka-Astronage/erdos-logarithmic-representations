@@ -1,0 +1,5 @@
+cyclic modulus, minimal points, subset-pairs, min shared+2*holes 9 4 256 4
+cyclic modulus, minimal points, subset-pairs, min shared+2*holes 25 8 65536 8
+ordinary covered sums checked across stage boundaries 984 minimal cyclic sizes {11: 23, 179: 570}
+fixed-difference sample, prime and max count in one period 11 7
+fixed-difference sample, prime and max count in one period 179 15

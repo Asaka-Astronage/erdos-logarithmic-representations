@@ -1,0 +1,10 @@
+random parent classes 11808 positive constant refinements 1502
+square channels 4096 differences [(206, 1024), (130, 512), (77, 256), (38, 128), (26, 64), (15, 32), (7, 16)]
+square channels 16384 differences [(795, 4096), (493, 2048), (277, 1024), (153, 512), (73, 256), (52, 128), (22, 64)]
+square channels 65536 differences [(3172, 16384), (1985, 8192), (1135, 4096), (608, 2048), (319, 1024), (163, 512), (101, 256)]
+square channels 262144 differences [(12648, 65536), (7879, 32768), (4492, 16384), (2422, 8192), (1277, 4096), (658, 2048), (341, 1024)]
+two exact channels 9 input sqrt-window near m/2 1
+two exact channels 81 input sqrt-window near m/2 2
+two exact channels 729 input sqrt-window near m/2 3
+two exact channels 6561 input sqrt-window near m/2 6
+third-session non-coset example at 9 checked

@@ -1,0 +1,11 @@
+M=9 finite laws: 24 targets, 2616 atoms
+tilted matching: 3092 edge/positive-branch checks on targets 25..95
+M=4 width 1 end 20 atoms 1350
+M=4 width 2 end 18 atoms 817
+width 3 separator: 7566 admissible columns, constant -6462295
+integral control through 15: [0, 2, 4, 5, 11, 12] no extension to 16
+Z/17 width 3: 2329 atoms, all residues covered
+two-target cut (3,4): 13 legal masks, expectation -1431/40000
+quartic zero sets: 6138 comparisons to ordered counts
+anchored positive control (3,17): 19845 full atoms; all moments and the prefix law agree
+M=9 actual profile: prefix up to 9 glues at 360 and 361, rational tests

@@ -1,0 +1,8 @@
+removed 1580 24603 43353 43355 43356 2328 9653 10453 18926 22603 24600 24601 28103 28105 43350 43351 63178 63180
+points 490102 pretrim_window 56 at 65541
+range 4 16 ordinary_holes 0 balanced_holes 2 unordered_peaks 4 3
+range 16 256 ordinary_holes 0 balanced_holes 0 unordered_peaks 17 12
+range 256 65536 ordinary_holes 0 balanced_holes 0 unordered_peaks 66 58
+range 65536 131082 ordinary_holes 0 balanced_holes 0 unordered_peaks 149 139
+range 131082 327705 ordinary_holes 0 balanced_holes 0 unordered_peaks 147 142
+balanced_missing 4 5

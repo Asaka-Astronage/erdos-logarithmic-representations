@@ -1,0 +1,12 @@
+Digit tables, independent grids and one-point additions: {'triples': 3597, 'switches': 1165, 'both positive': 520, 'nonzero tests': 764, 'exact switches at ratio 2': 496}
+bits, defect above power, outgoing subdoubling gap, maximum three relative errors, ratio
+8 0.0625 0.25 0.14508929 1.72308
+12 0.015625 0.125 0.06679688 1.87135
+16 0.00390625 0.0625 0.03226594 1.93703
+20 0.0009765625 0.03125 0.0158735 1.96869
+24 0.0002441406 0.015625 0.00787405 1.98437
+28 6.10352e-05 0.0078125 0.00392157 1.99219
+32 1.52588e-05 0.00390625 0.00195695 1.99609
+36 3.8147e-06 0.00195312 0.00097752 1.99805
+40 9.537e-07 0.00097656 0.00048852 1.99902
+Finite first factor size 7, consecutive grid defect numerators: [3, 4, 4, 6, 7, 7, 4, 3, 2, 3]

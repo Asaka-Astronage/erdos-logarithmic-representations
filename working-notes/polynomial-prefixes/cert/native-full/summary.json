@@ -1,0 +1,49 @@
+{
+  "sample": 512,
+  "first_verified": 344,
+  "second_verified": 168,
+  "remaining": 0,
+  "second_new_nodes": 132116287,
+  "second_leaves": 2180,
+  "second_joins": 308,
+  "second_worker_seconds": 387.27417600096305,
+  "second_cpu": 373.91651800000017,
+  "worker_distribution": {
+    "n": 512,
+    "mean": 0.797599534562393,
+    "median": 0.07009893699970783,
+    "p90": 1.232693558999868,
+    "p95": 2.2618107920007233,
+    "p99": 9.067351874998984,
+    "max": 77.51314971600021,
+    "total": 408.3709616959452
+  },
+  "worker_projection": {
+    "hours": 1196.3476794292692,
+    "standard_error_hours": 312.12312567201167,
+    "bootstrap_observed_95_h": [
+      670.8571410085742,
+      1886.1489552940986
+    ]
+  },
+  "hybrid_projection": {
+    "hours": 1190.0562919779447,
+    "standard_error_hours": 312.16945681026766,
+    "bootstrap_observed_95_h": [
+      663.9394126375953,
+      1880.0521499993033
+    ]
+  },
+  "with_prepass_hours": 1190.3557818565905,
+  "global_pass_seconds": 1078.1635631250028,
+  "already_covered": 90,
+  "measured_component_hours": 1157.2156043040059,
+  "case_manifest_sha256": "0a461b22f76418a84149f4fce1d2fda79d68a3b5bd1bfacbc189cb80504ac1f5",
+  "compressed_storage": {
+    "sample_descriptor_bytes": 869395714,
+    "sample_retained_lrat_bytes": 63582932,
+    "projected_descriptor_TB": 9.16901227812234,
+    "projected_retained_lrat_TB": 0.6705723007360235
+  },
+  "fully_measured_cpu_hours": 1152.6111085691498
+}

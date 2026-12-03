@@ -1,0 +1,26 @@
+m 4 fixed tilings 3 all one-scar masks 8
+m 5 fixed tilings 1 all one-scar masks 12
+m 6 fixed tilings 7 all one-scar masks 36
+m 7 fixed tilings 1 all one-scar masks 30
+m 8 fixed tilings 10 all one-scar masks 82
+m 9 fixed tilings 3 all one-scar masks 72
+m 10 fixed tilings 7 all one-scar masks 136
+m 11 fixed tilings 1 all one-scar masks 90
+m 12 fixed tilings 42 all one-scar masks 394
+m 13 fixed tilings 1 all one-scar masks 132
+m 14 fixed tilings 7 all one-scar masks 300
+m 15 fixed tilings 7 all one-scar masks 288
+m 16 fixed tilings 35 all one-scar masks 610
+m 17 fixed tilings 1 all one-scar masks 240
+m 18 fixed tilings 42 all one-scar masks 956
+m 19 fixed tilings 1 all one-scar masks 306
+Entire archived census matched: 3692
+m 24 count by formula 3588
+m 30 count by formula 4468
+m 36 count by formula 10644
+m 48 count by formula 29106
+m 60 count by formula 53432
+m 72 count by formula 103636
+m 100 count by formula 70888
+m 120 count by formula 537144
+m 256 count by formula 811646

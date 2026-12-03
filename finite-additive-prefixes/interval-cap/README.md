@@ -1,0 +1,17 @@
+# Finite prefixes with a cap on the covered interval
+
+Let $N(R)$ be the greatest endpoint for which $0\in A\subseteq[0,N]$ represents every $0\le n\le N$ in one to $R$ ordered ways. A diagonal counts once. Every endpoint below is a lower bound. The last column counts the maximum over **all** sums of this particular witness. A value greater than $R$ is permitted beyond the covered interval.
+
+| $R$ | Covered through | Points | Maximum over all sums |
+|---:|---:|---:|---:|
+| 6 | 300 | 38 | 14 |
+| 8 | 600 | 61 | 15 |
+| 10 | 1,700 | 114 | 16 |
+| 12 | 4,385 | 180 | 12 |
+| 14 | 10,867 | 302 | 14 |
+| 16 | 29,778 | 531 | 16 |
+| 18 | 75,876 | 877 | 18 |
+
+Grade C finite records. SAT assignments or finite-set searches supplied the points. A direct count checked every covered integer, and a second pair-counting implementation verified the table at publication. Separate ChatGPT review and Lean formalization are unrecorded. There is no upper-bound certificate for these endpoints. Run `python3 verify.py` with assertions enabled. The SAT encoder takes the cap and endpoint as arguments. The prefix counter provides a smaller enumeration check.
+
+For comparison Grekos, Haddad, Helou and Pihko give the values 0, 5, 12, 55 and 69 at caps 1 through 5; Borwein, Choi and Chu's polynomial convention bounds every coefficient, including those beyond the endpoint. Global priority for these numerical lower bounds is unconfirmed. [Grekos et al.](https://www.impan.pl/shop/en/publication/transaction/download/product/82265) · [Borwein et al.](https://www.sfu.ca/~schoia/paper/erdos.pdf) · [Earlier all-sum witnesses](../README.md)

@@ -1,0 +1,2 @@
+Cap-conditioned insertions, including a shared endpoint with earlier trials: 290 204
+Distinct weighted factorial moments: 640 exact subset/order checks

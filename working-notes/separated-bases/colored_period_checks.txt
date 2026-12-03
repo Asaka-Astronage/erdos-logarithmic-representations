@@ -1,0 +1,2 @@
+p,colors,palette,output points,covered cyclic residues,min cyclic gap 3 2 803 690 7227 3
+p,colors,palette,output points,covered cyclic residues,min cyclic gap 5 3 1204 1400 30100 5

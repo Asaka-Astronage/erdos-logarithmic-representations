@@ -1,0 +1,1 @@
+Spreadsheet import verified: 145 endpoints, 2050 sets, minimum 24 at endpoint 200.

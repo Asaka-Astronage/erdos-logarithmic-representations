@@ -1,0 +1,11 @@
+ordinary cumulative identities 440
+both asymmetric 4 holes [2, 13] doubles [9, 10]
+both asymmetric 5 holes [2, 23] doubles [17, 18]
+both asymmetric 8 holes [2, 61, 62] doubles [53, 54, 58]
+both asymmetric 13 holes [2, 166, 167] doubles [153, 154, 158]
+both asymmetric 21 holes [2, 438, 439] doubles [417, 418, 422]
+both asymmetric 37 holes [2, 1366, 1367] doubles [1329, 1330, 1334]
+separated factorable profiles 101 h 2 out of 100 55 first endpoints [49, 60, 62, 63]
+separated factorable profiles 257 h 3 out of 100 36 first endpoints [23, 68, 96, 135, 205, 242]
+separated factorable profiles 503 h 4 out of 100 26 first endpoints [54, 76, 134, 170, 173, 223, 358, 473]
+separated factorable profiles 997 h 5 out of 100 24 first endpoints [19, 128, 379, 450, 451, 590, 809, 870, 887, 956]

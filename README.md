@@ -83,3 +83,11 @@ For each fixed $h\ge3$ and $0<\varepsilon<1$, a separate working note gives a se
 A fixed number of scalar-weighted and translated cubic moment curves cannot provide both full three-term coverage in $\mathbb F_p^3$ and a representation bound uniform in $p$. This includes sums mixing different curves, and allows the weights and translations to vary with $p$. A separate argument gives a growing peak for the inverse curve from a cubic field extension. The general arguments are in the written proof. Lean checks the algebraic identities, a zero-sum lower bound and a concrete coverage failure. [Proof and scope](ORDER-THREE-CURVES.md) · [Computational reproduction](ORDER-THREE-CURVES-CHECK.md) · [Related work](ORDER-THREE-CURVES-REFERENCES.md)
 
 Licensed under the [Apache License 2.0](LICENSE).
+
+## Interval witnesses and automatic bases
+
+[Finite prefix lower bounds with explicit points](finite-additive-prefixes/interval-cap/) · [Automatic bases and Albayrak’s prior result](automatic-bases/) · [Even-target identity and cap two](even-targets/)
+
+[Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
+
+The [level-eight density formalization](working-notes/level-eight-density/lean/Density.lean) is an independent Lean proof. Priority for the unconditional infinitely-often threshold eight belongs to Hesse. The positive lower-density consequence for bounded representation functions also follows from Hesse’s method. The additional conditional level-eight and level-24 estimates are in the [density manuscript](working-notes/representation-density/FULL_REPORT.md). [Hesse, original proof](https://github.com/azxer-gif/erdos-turan-lower-bound-8/tree/8851938685892275deca53cf90b0b3d2d14fea61)

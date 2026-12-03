@@ -1,0 +1,4 @@
+k, points, energy, fixed sum, ordered peak there, squared contribution 2 8 168 512 8 64
+k, points, energy, fixed sum, ordered peak there, squared contribution 3 32 2656 8192 24 576
+k, points, energy, fixed sum, ordered peak there, squared contribution 4 116 35380 131072 84 7056
+k, points, energy, fixed sum, ordered peak there, squared contribution 5 448 533280 2097152 332 110224

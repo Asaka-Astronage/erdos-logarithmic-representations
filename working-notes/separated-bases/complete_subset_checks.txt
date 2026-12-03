@@ -1,0 +1,3 @@
+physical band 0 points 54432 coverage samples 162 window inversions 200 sample max 122 max inner residues 4
+physical band 1 points 217728 coverage samples 162 window inversions 200 sample max 166 max inner residues 4
+outer modulus 3481 outer table 168 unique lower fibers 297 unique tested targets 300 all-point inverse scans 24

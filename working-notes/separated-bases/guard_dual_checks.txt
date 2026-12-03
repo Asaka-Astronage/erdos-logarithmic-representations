@@ -1,0 +1,2 @@
+m, total designations, weighted common loads, optimum at half-integer caps 9 16 [2, 1] [3.0, 2.0, 1.0, 0.5, 0.0]
+m, total designations, weighted common loads, optimum at half-integer caps 25 16384 [9, 6, 3] [18.0, 13.5, 9.0, 6.0, 3.0, 1.5, 0.0]

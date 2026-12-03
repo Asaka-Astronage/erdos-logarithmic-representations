@@ -1,0 +1,2 @@
+models, endpoint assignments, tilted edge checks, path components, cycles>=3, parallel pairs 71 53117 270 19185 0 464
+Explicit disjoint-value true cycles at target 1000 of lengths 3,4,5,6

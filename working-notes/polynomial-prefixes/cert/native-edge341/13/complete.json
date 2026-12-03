@@ -1,0 +1,12 @@
+{
+  "method": "compact",
+  "case": 13,
+  "prefix": "111111001110000001101001",
+  "N": 342,
+  "witness_N": 341,
+  "witness": "cert/bcc-matching.json",
+  "pieces_sha256": "0ccc62f05b446fe10e12bbfce0ac7125b7d22d38fdf3d19f03208764a6355240",
+  "leaves": 2475,
+  "joins": 408,
+  "max_coverage_sum": 342
+}

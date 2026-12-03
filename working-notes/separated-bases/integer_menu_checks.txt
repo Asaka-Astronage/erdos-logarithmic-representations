@@ -1,0 +1,5 @@
+small p,root size,ordered spectra,legal peak and forbidden target count 17 273 12 [(126, 79), (130, 79), (127, 79), (129, 79)] typed peak range 3 17
+small p,root size,ordered spectra,legal peak and forbidden target count 23 381 12 [(141, 73), (144, 73), (141, 73), (142, 73)] typed peak range 3 23
+small p,root size,ordered spectra,legal peak and forbidden target count 31 525 12 [(174, 81), (170, 81), (171, 81), (164, 81)] typed peak range 4 31
+p 65537 baseline curves [1, 3, 32770] three interface curves [2, 4, 5] analytic good cap 1444 bad target 21475491845 explicit bad pairs 65537 t 2048 disjoint witnesses 32
+four interfaces,possible paths 8 failure probabilities 1/3 1/3 1/3 1/3 valid paths 0

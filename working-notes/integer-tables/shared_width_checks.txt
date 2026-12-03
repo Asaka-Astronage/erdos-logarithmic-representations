@@ -1,0 +1,9 @@
+Gap polynomial degrees 3..99, real mesh tests 11737 maximum r times coefficient norm 15.992105939782311
+Exact common interval factors: 33 pairs of widths 3836
+Quadratic-irrational linewidth comparison: 12 denominators checked
+width approximation 2 5 CDF/width^3 8.009431 TV/width^2 3.203772
+width approximation 5 12 CDF/width^3 8.187012 TV/width^2 3.411255
+width approximation 12 29 CDF/width^3 8.235506 TV/width^2 3.407796
+width approximation 29 70 CDF/width^3 8.240995 TV/width^2 3.414126
+width approximation 70 169 CDF/width^3 8.24243 TV/width^2 3.414024
+width approximation 169 408 CDF/width^3 8.242592 TV/width^2 3.414211

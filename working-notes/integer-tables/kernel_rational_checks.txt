@@ -1,0 +1,3 @@
+8192 rational interval suprema; maximal row: 13
+Upper bound rounded outwards to twelve places: 0.012638082322
+Verified input bounds: q < 4.71954e-36, early < 3.75279e-7, c_82 < 7.22516.

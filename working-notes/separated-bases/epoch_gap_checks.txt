@@ -1,0 +1,2 @@
+buffer cases 42108 cases with a working nonzero displacement 41839 unshifted strong representation absent 172
+epoch inputs 48 joint-label pair tests 6083 total output points 41964 components crossing the boundary 92 forbidden labels 535

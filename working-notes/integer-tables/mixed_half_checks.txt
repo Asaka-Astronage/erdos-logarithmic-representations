@@ -1,0 +1,12 @@
+Odd common periods through 67. Cyclotomic products, signed complements, full-prefix and shortened-prefix identities: 117 53 117 117
+4 necessary addresses left 0 first []
+8 necessary addresses left 0 first []
+16 necessary addresses left 0 first []
+32 necessary addresses left 3 first [56, 146, 350]
+64 necessary addresses left 0 first []
+128 necessary addresses left 0 first []
+256 necessary addresses left 6 first [992, 3640, 5642, 9362, 10570, 26810]
+512 necessary addresses left 0 first []
+1024 necessary addresses left 0 first []
+2048 necessary addresses left 9 first [16256, 135474, 233016, 599186, 647192, 693546, 1446872]
+Coprime odd families, both nonempty: prefixes tested 59 negative in every first period; latest first occurrence / odd period 0.42857

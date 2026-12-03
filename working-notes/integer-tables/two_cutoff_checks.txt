@@ -1,0 +1,1 @@
+Nested prefixes and exact ordinary factors: {'nested comparisons': 14496, 'exact pairs': 2229, 'actual exact stars': 433, 'small defect comparisons': 1201}

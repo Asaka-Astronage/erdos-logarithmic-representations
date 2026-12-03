@@ -1,0 +1,16 @@
+2,3: starts=167, max wait=4, later distinct pairs=47, smallest gap up to denominator 16=0.00076438
+2,5: starts=167, max wait=6, later distinct pairs=30, smallest gap up to denominator 16=0.00114695
+3,4: starts=167, max wait=4, later distinct pairs=39, smallest gap up to denominator 16=0.000982667
+6,10: starts=167, max wait=8, later distinct pairs=22, smallest gap up to denominator 16=0.00597148
+12,18: starts=167, max wait=14, later distinct pairs=21, smallest gap up to denominator 16=0.00076438
+Small tables, shared-factor replacement in total variation: {'pairs': 266}
+Dependent control 4,8: 4^(3j)=8^(2j) exactly for all j=1..60
+Finite tile sparse phase changes, X, bad sums, fixed-shift exceptions: 85 3 11
+Finite tile sparse phase changes, X, bad sums, fixed-shift exceptions: 160 4 16
+Finite tile sparse phase changes, X, bad sums, fixed-shift exceptions: 513 6 24
+Exact first multiples and the isolated rational near a measured ratio: 67
+2,3 alignment record (a,b,error): 19 12 0.01364326
+2,3 alignment record (a,b,error): 65 41 0.01152885
+2,3 alignment record (a,b,error): 84 53 0.002090314
+2,3 alignment record (a,b,error): 485 306 0.001022762
+2,3 alignment record (a,b,error): 1054 665 4.365506e-05

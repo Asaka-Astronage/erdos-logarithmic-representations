@@ -1,0 +1,2 @@
+Product models / target sets: 180; retained target addresses: 1263; nonconstant hole counts: 179
+Exact miss products, Bernoulli variance bound, and deletion / unique-witness identity: all matched

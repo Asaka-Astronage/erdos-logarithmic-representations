@@ -1,0 +1,6 @@
+L 7 directions 7 kept 7 Gram bound 80/7 self peak, max collisions, Bessel ratio [(7, 6, 0.0419), (7, 3, 0.0109), (2, 5, 0.2101)]
+L 13 directions 13 kept 13 Gram bound 164/13 self peak, max collisions, Bessel ratio [(5, 10, 0.1145), (13, 36, 0.0448), (4, 10, 0.1394)]
+L 21 directions 21 kept 21 Gram bound 265/21 self peak, max collisions, Bessel ratio [(4, 15, 0.1107), (21, 24, 0.0113), (4, 15, 0.105)]
+L 33 directions 33 kept 33 Gram bound 424/33 self peak, max collisions, Bessel ratio [(6, 22, 0.0893), (33, 528, 0.0661), (6, 36, 0.0976)]
+L 49 directions 49 kept 49 Gram bound 675/49 self peak, max collisions, Bessel ratio [(6, 33, 0.0825), (49, 96, 0.0044), (8, 37, 0.0933)]
+L 67 directions 67 kept 67 Gram bound 976/67 self peak, max collisions, Bessel ratio [(8, 46, 0.0838), (67, 512, 0.0075), (4, 45, 0.1176)]

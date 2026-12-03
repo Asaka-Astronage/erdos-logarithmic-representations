@@ -1,0 +1,6 @@
+Y, self covered ordinary targets, skip covered ordinary targets, designated row pair, occupied points main/aux 1048576 964690 262144 1 60259 588
+ordinary holes in the entire protected interval after one anchor-point deletion 2
+Y, self covered ordinary targets, skip covered ordinary targets, designated row pair, occupied points main/aux 4194304 3858760 1048576 1 241665 2358
+ordinary holes in the entire protected interval after one anchor-point deletion 2
+private target pair and fixed ordinary sum 1101005 4404024 2097152
+private target pair and fixed ordinary sum 1101006 4404023 2097152

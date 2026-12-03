@@ -1,0 +1,31 @@
+{
+  "budget": 50000,
+  "depth": 48,
+  "sample": 512,
+  "closed": 344,
+  "novel_after_global": 254,
+  "known_by_bulk": 90,
+  "fallback": 168,
+  "search_worker_seconds": 5.387443583000277,
+  "measured_search_seconds": 5.191310938999997,
+  "end_to_end_seconds": 21.66779979200146,
+  "per_uncached_prefix": {
+    "n": 422,
+    "mean": 0.04490339521800676,
+    "median": 0.02844350049872093,
+    "p90": 0.10610910000108197,
+    "p95": 0.12364238299935959,
+    "p99": 0.14643751600021418,
+    "max": 0.20237554100312097,
+    "total": 18.94923278199885
+  },
+  "hybrid_projection": {
+    "hours": 8879.721691701565,
+    "standard_error_hours": 1999.5815661988279,
+    "bootstrap_observed_95_h": [
+      5517.685659017736,
+      13355.809426576487
+    ]
+  },
+  "with_global_filter_hours": 8880.02118158021
+}

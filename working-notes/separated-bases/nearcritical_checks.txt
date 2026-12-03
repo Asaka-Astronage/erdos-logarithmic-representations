@@ -1,0 +1,2 @@
+parent/residue tests 13266 positive with all children at least parent 205 of which strictly positive excess 200 zero parents 317 unequal child layers 182
+maximum dyadic multiplier sum on 6000 grids 4.83176

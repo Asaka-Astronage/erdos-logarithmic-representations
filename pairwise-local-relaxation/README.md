@@ -17,3 +17,5 @@ python3 -B verify.py
 ~~~
 
 The checker uses standard-library integer and rational arithmetic. It verifies the finite weighted rows, the fixed table, the matching inequalities for targets 35 through 255, the constants for the uniform tail estimate, and the integer prefix count. The analytic argument for all targets is in the working proof.
+
+[All-length construction for coverage from 4](../working-notes/local-moments/16/START4.md) · [Earlier finite and structural arguments](../WORKING-NOTES.md)

@@ -1,0 +1,5 @@
+M,N,directions 9 13 9 template comparisons 81 chosen offsets 181 matched incidences 584 positive collision lower bounds 2 Gram row max 223
+M,N,directions 25 9 25 template comparisons 225 chosen offsets 517 matched incidences 2248 positive collision lower bounds 2 Gram row max 170
+M,N,directions 49 13 28 template comparisons 252 chosen offsets 580 matched incidences 2752 positive collision lower bounds 1 Gram row max 188
+M,N,directions 25 31 25 template comparisons 225 chosen offsets 517 matched incidences 2297 positive collision lower bounds 3 Gram row max 619
+M,N,directions 9 91 9 template comparisons 81 chosen offsets 181 matched incidences 924 positive collision lower bounds 4 Gram row max 1576

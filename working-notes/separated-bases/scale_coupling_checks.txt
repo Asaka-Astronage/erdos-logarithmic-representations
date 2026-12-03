@@ -1,0 +1,2 @@
+order 2 grid/sets 150 max mean quadratic mass ratio 0.96 ordinary targets 611 rounding incidences 756 synchronized pairs 12 peak ranges [(93, 136), (179, 216), (95, 145)]
+order 4 grid/sets 1326 max mean quadratic mass ratio 1.07951 ordinary targets 3156 rounding incidences 4200 synchronized pairs 0 peak ranges []

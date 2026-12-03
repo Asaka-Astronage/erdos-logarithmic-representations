@@ -1,0 +1,6 @@
+Common unit for all later exact cutoffs: {'digit factorizations': 7656, 'nontrivial exact reference cutoffs': 97130, 'smaller diameter > 1': 76790}
+Rank counts checked against explicit point lists: {'individual prefix pairs': 38416}
+Periodic ratios 3/2, 8/3: 24 exact cutoffs; d=2, preceding relative width=3/8
+Prescribed X_j=j*2^j; (first,last,max error,sum errors) by successive runs: [(18, 43, 0.157895, 0.331576), (44, 99, 0.111111, 0.331054), (100, 223, 0.069307, 0.248923), (224, 499, 0.04, 0.162634), (500, 1099, 0.021956, 0.103334), (1100, 1499, 0.011807, 0.066575)]
+Exact normalized CDF identities for nonuniform restricted tables: 160
+A={0}, B=5N at multiples of 5: hole density=4/5; CDF discrepancy=4/X

@@ -1,0 +1,17 @@
+m 4 coprime-displacement full count 4
+m 5 coprime-displacement full count 12
+m 6 coprime-displacement full count 8
+m 7 coprime-displacement full count 30
+m 8 coprime-displacement full count 24
+m 9 coprime-displacement full count 42
+m 10 coprime-displacement full count 32
+m 11 coprime-displacement full count 90
+m 12 coprime-displacement full count 40
+m 13 coprime-displacement full count 132
+m 14 coprime-displacement full count 72
+m 15 coprime-displacement full count 104
+m 16 coprime-displacement full count 112
+m 17 coprime-displacement full count 240
+m 18 coprime-displacement full count 96
+m 19 coprime-displacement full count 306
+total 1344
