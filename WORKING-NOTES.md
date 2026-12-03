@@ -51,3 +51,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [強 Rayleigh 過程には対数の障害がある](working-notes/repair-obstructions/RAYLEIGH.md). 特定の段階構成を対象にした障害。一般の下界は未証明。
 
 上の補遺で格・ChatGPT 査読・独立検査・Lean の記載がない項目は、その段階を確認できていない。文献と仮定は各本文に示す。
+
+[Simultaneous saturation in two finite windows](working-notes/two-window-counterexample/README.md)

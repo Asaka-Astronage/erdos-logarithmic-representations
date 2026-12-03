@@ -3,7 +3,8 @@
 This Lean-verified result concerns Paul Erdős’s 1989 logarithmic representation conjecture, equation (2). It constructs a single set $S$ of positive integers such that every sufficiently large integer is a sum of two elements of $S$, and the number of ordered representations (with the diagonal counted once) satisfies
 
 $$
-r_{S,S}(n)\le Crac{\log n}{\log\log n}
+r_{S,S}(n)\le C
+rac{\log n}{\log\log n}
 $$
 
 for every sufficiently large $n$. In particular, $r_{S,S}(n)/\log n\to0$, giving a counterexample to the logarithmic conjecture. The written construction can also be chosen with an unbounded representation function. The Erdős–Turán conjecture on unboundedness for all additive bases remains open. [Erdős, *Some Old and New Problems on Additive and Combinatorial Number Theory*, p. 181, equation (2)](https://combinatorica.hu/~p_erdos/1989-33.pdf)
@@ -91,3 +92,5 @@ Licensed under the [Apache License 2.0](LICENSE).
 [Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
 
 The [level-eight density formalization](working-notes/level-eight-density/lean/Density.lean) is an independent Lean proof. Priority for the unconditional infinitely-often threshold eight belongs to Hesse. The positive lower-density consequence for bounded representation functions also follows from Hesse’s method. The additional conditional level-eight and level-24 estimates are in the [density manuscript](working-notes/representation-density/FULL_REPORT.md). [Hesse, original proof](https://github.com/azxer-gif/erdos-turan-lower-bound-8/tree/8851938685892275deca53cf90b0b3d2d14fea61)
+
+[Counterexample to the moving-start two-window inequality, with an independent checker](working-notes/two-window-counterexample/README.md)
