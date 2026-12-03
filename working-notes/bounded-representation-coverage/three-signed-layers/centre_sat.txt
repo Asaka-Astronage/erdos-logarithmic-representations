@@ -1,0 +1,12 @@
+19 (0, 1) (0, 3) normal gaps 7 cover SAT/SAT exactly one SAT/SAT
+19 (0, 2) (1, 7) normal gaps 1 cover SAT/SAT exactly one SAT/SAT
+43 (0, 1) (0, 3) normal gaps 23 cover SAT/SAT exactly one SAT/SAT
+43 (0, 2) (1, 7) normal gaps 22 cover SAT/SAT exactly one SAT/SAT
+83 (0, 1) (0, 3) normal gaps 116 cover SAT/SAT exactly one UNSAT/UNSAT
+83 (0, 2) (1, 7) normal gaps 101 cover SAT/SAT exactly one UNSAT/UNSAT
+167 (0, 1) (0, 3) normal gaps 437 cover UNSAT/UNSAT exactly one UNSAT/UNSAT
+167 (0, 2) (1, 7) normal gaps 442 cover UNSAT/UNSAT exactly one UNSAT/UNSAT
+251 (0, 1) (0, 3) normal gaps 1015 cover UNSAT/UNSAT exactly one UNSAT/UNSAT
+251 (0, 2) (1, 7) normal gaps 956 cover UNSAT/UNSAT exactly one UNSAT/UNSAT
+503 (0, 1) (0, 3) normal gaps 3953 cover UNSAT/UNSAT exactly one UNSAT/UNSAT
+503 (0, 2) (1, 7) normal gaps 3958 cover UNSAT/UNSAT exactly one UNSAT/UNSAT

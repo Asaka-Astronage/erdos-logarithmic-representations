@@ -63,3 +63,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Sharp spacing for two shifts sharing a root and simultaneous Costas transfer](working-notes/two-window-models/README.md#two-shifts-with-common-high-endpoints)
 
 [Four-pair uniqueness and saturation](working-notes/two-window-models/README.md#four-pair-uniqueness-and-saturation) · [Bounded representation, holes and doubling windows](working-notes/bounded-representation-coverage/README.md) · [Scale-limited integer sums](finite-additive-prefixes/scale-limited-integer-sums/README.md) · [Infinite Sidon sumset density](https://github.com/Asaka-Astronage/sidon-sumset-density)
+
+[Minimal thin asymptotic basis from Theorem L](working-notes/minimal-thin-basis/README.md) · [Signed cyclic tables and density](working-notes/bounded-representation-coverage/README.md#signed-cyclic-tables-and-density) · [Finite prefixes and fractional weights](finite-additive-prefixes/scale-limited-integer-sums/nonnegative/README.md) · [Two-target polynomial controls](working-notes/two-kernel-controls/README.md)

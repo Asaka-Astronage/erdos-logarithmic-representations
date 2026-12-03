@@ -1,0 +1,17 @@
+marked capacity identities {'Ruzsa': 904, 'Bose': 2444, 'Singer': 6956}
+four mixed shifts 7 (0, 1, 3, 4) min holes 12 / 42
+four mixed shifts 7 (0, 2, 6, 8) min holes 11 / 42
+four mixed shifts 11 (0, 1, 3, 4) min holes 29 / 110
+four mixed shifts 11 (0, 2, 6, 8) min holes 28 / 110
+four mixed shifts 13 (0, 1, 3, 4) min holes 37 / 156
+four mixed shifts 13 (0, 2, 6, 8) min holes 39 / 156
+four mixed shifts 17 (0, 1, 3, 4) min holes 71 / 272
+four mixed shifts 17 (0, 2, 6, 8) min holes 72 / 272
+max mark discrepancy Ruzsa 5 raw 1/2 centred on defined differences 15/64
+max mark discrepancy Bose 5 raw 7/25 centred on defined differences 26/125
+max mark discrepancy Singer 5 raw 13/72 centred on defined differences 13/72
+rounding checks 7380
+K, relative gap, upper density 1 0.0039814948 0.3170425370
+K, relative gap, upper density 2 0.0013139853 0.3178916317
+K, relative gap, upper density 3 0.0006041104 0.3181175919
+K, relative gap, upper density 8 0.0000673678 0.3182884424

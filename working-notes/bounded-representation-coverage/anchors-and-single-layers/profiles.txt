@@ -1,0 +1,14 @@
+cyclic subfamilies and lifts checked 466
+exact convolution bounds tested 5733
+two-scale finite energy comparisons 1680
+sum-free unions of unit cells on [0,10] with prefix bounds 70
+least representatives, p, N, covered incl 0, ratio 13 220 47 0.213636
+least representatives, p, N, covered incl 0, ratio 29 1148 288 0.250871
+least representatives, p, N, covered incl 0, ratio 67 6253 1616 0.258436
+least representatives, p, N, covered incl 0, ratio 251 88741 25479 0.287116
+least representatives, p, N, covered incl 0, ratio 1009 1438357 420823 0.292572
+maximal prefix of first eigenfunction: t, coefficient 0.7420192964071032 0.960522685933334
+flat cyclic threshold 0.29289321881345254 spectral threshold 0.3183098861837907
+midpoint cosine check 16 0.32801736253630215
+midpoint cosine check 32 0.32322155765472704
+midpoint cosine check 64 0.3207809527315319

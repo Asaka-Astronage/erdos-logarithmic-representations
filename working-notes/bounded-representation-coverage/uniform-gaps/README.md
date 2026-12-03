@@ -19,3 +19,5 @@ python3 -B finite.py
 python3 -B packets.py
 python3 -B trees.py
 ~~~
+
+The infinite Sidon lower bound also follows from Cilleruelo and Nathanson’s 2006 perfect difference set and Erdős–Freud equidistribution. Its novelty claim has been withdrawn. The $31/240$ bound has been verified in Lean. [Priority correction and formalization](https://github.com/Asaka-Astronage/sidon-sumset-density)

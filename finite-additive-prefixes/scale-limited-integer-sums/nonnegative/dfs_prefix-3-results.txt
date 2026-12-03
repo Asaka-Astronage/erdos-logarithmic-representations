@@ -1,0 +1,5 @@
+K=3: N_1(K) = 10   nodes=22 time=0.0s aborted=False
+  witnesses A cap [0,N] at N=10: 1
+  distinct lower halves A cap [0,N/2]: 1
+    [0, 1, 2, 5]
+  e.g. [0, 1, 2, 5, 8]

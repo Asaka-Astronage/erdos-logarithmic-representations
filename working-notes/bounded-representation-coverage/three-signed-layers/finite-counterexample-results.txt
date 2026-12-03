@@ -1,0 +1,2 @@
+two-colour witness holes [13, 39, 65, 91, 117, 143]
+independent layers: residues covered, peak 156 22

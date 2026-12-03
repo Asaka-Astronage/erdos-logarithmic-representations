@@ -1,0 +1,14 @@
+p=11 C=[0, 1]: |A|=20, A in [0,214], max ordered r=4, |A|/sqrt(N)=1.3672 (limit 1.4142), fraction of [0,N] covered by A+A: 0.307
+p=11 C=[0, 1, 3]: |A|=30, A in [0,434], max ordered r=4, |A|/sqrt(N)=1.4400 (limit 1.5000), fraction of [0,N] covered by A+A: 0.405
+p=11 C=[0, 1, 4, 6]: |A|=40, A in [0,764], max ordered r=4, |A|/sqrt(N)=1.4471 (limit 1.5119), fraction of [0,N] covered by A+A: 0.374
+p=23 C=[0, 1]: |A|=44, A in [0,990], max ordered r=4, |A|/sqrt(N)=1.3984 (limit 1.4142), fraction of [0,N] covered by A+A: 0.363
+p=23 C=[0, 1, 3]: |A|=66, A in [0,2002], max ordered r=4, |A|/sqrt(N)=1.4751 (limit 1.5000), fraction of [0,N] covered by A+A: 0.432
+p=23 C=[0, 1, 4, 6]: |A|=88, A in [0,3520], max ordered r=4, |A|/sqrt(N)=1.4832 (limit 1.5119), fraction of [0,N] covered by A+A: 0.390
+p=47 C=[0, 1]: |A|=92, A in [0,4321], max ordered r=4, |A|/sqrt(N)=1.3996 (limit 1.4142), fraction of [0,N] covered by A+A: 0.350
+p=47 C=[0, 1, 3]: |A|=138, A in [0,8645], max ordered r=4, |A|/sqrt(N)=1.4842 (limit 1.5000), fraction of [0,N] covered by A+A: 0.425
+p=47 C=[0, 1, 4, 6]: |A|=184, A in [0,15131], max ordered r=4, |A|/sqrt(N)=1.4958 (limit 1.5119), fraction of [0,N] covered by A+A: 0.386
+p=97 C=[0, 1]: |A|=192, A in [0,18528], max ordered r=4, |A|/sqrt(N)=1.4105 (limit 1.4142), fraction of [0,N] covered by A+A: 0.346
+p=97 C=[0, 1, 3]: |A|=288, A in [0,37152], max ordered r=4, |A|/sqrt(N)=1.4942 (limit 1.5000), fraction of [0,N] covered by A+A: 0.423
+p=97 C=[0, 1, 4, 6]: |A|=384, A in [0,65088], max ordered r=4, |A|/sqrt(N)=1.5052 (limit 1.5119), fraction of [0,N] covered by A+A: 0.385
+K=6: p=23 C=[0, 1, 2]: |A|=66, max ordered r=6, |A|/sqrt(N)=1.7064 (limit 1.7321)
+K=6: p=97 C=[0, 1, 2]: |A|=288, max ordered r=6, |A|/sqrt(N)=1.7261 (limit 1.7321)

@@ -20,3 +20,5 @@ python3 -B balance_check.py
 python3 -B midband_check.py
 python3 -B restricted_z.py 2 2 pos 7 60 6
 ~~~
+
+[Nonnegative prefixes, independent cap-five enumeration and fractional weights](nonnegative/README.md)

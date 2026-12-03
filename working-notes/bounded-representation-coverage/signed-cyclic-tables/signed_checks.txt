@@ -1,0 +1,12 @@
+endpoint identity 5 132 incompatible red-blue hits checked 16
+endpoint identity 7 870 incompatible red-blue hits checked 108
+endpoint identity 11 8010 incompatible red-blue hits checked 1000
+endpoint identity 17 57360 incompatible red-blue hits checked 7168
+signed 5 [(1, 2), (-1, 3)] Sidon cases 81 masked used 36 marked same-label 27
+signed 5 [(1, 0), (1, 2), (-1, 5)] Sidon cases 218 masked used 0 marked same-label 80
+signed 7 [(1, 2), (-1, 3)] Sidon cases 651 masked used 0 marked same-label 496
+signed 7 [(1, 0), (1, 2), (-1, 5)] Sidon cases 3124 masked used 517 marked same-label 2841
+signed 19 [(1, 2), (-1, 3)] Sidon cases 300 masked used 963 marked same-label 3242
+signed 19 [(1, 0), (1, 2), (-1, 5)] Sidon cases 300 masked used 669 marked same-label 2722
+signed 31 [(1, 2), (-1, 3)] Sidon cases 300 masked used 2656 marked same-label 9671
+signed 31 [(1, 0), (1, 2), (-1, 5)] Sidon cases 300 masked used 1117 marked same-label 7011

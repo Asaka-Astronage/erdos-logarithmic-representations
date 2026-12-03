@@ -1,0 +1,5 @@
+K=4: N_1(K) = 45   nodes=1765 time=0.0s aborted=False
+  witnesses A cap [0,N] at N=45: 1
+  distinct lower halves A cap [0,N/2]: 1
+    [0, 1, 2, 4, 5, 7, 11, 16, 19]
+  e.g. [0, 1, 2, 4, 5, 7, 11, 16, 19, 24, 32, 40]

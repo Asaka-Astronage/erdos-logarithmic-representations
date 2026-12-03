@@ -1,0 +1,42 @@
+prefix 10 1 1 (1,)
+prefix 10 2 8 (0, 1, 3, 7)
+prefix 10 3 10 (0, 1, 2, 5, 8)
+prefix 10 4 10 (0, 1, 2, 3, 5, 7)
+prefix 10 5 10 (0, 1, 2, 3, 4, 6, 8)
+prefix 10 6 10 (0, 1, 2, 3, 4, 5, 7, 9)
+prefix 10 7 10 (0, 1, 2, 3, 4, 5, 6, 8, 10)
+prefix 10 8 10 (0, 1, 2, 3, 4, 5, 6, 7, 9)
+prefix 17 1 1 (1,)
+prefix 17 2 13 (1, 2, 4, 8, 13)
+prefix 17 3 15 (0, 1, 2, 4, 8, 13)
+prefix 17 4 17 (0, 1, 2, 3, 5, 7, 11, 15)
+prefix 17 5 17 (0, 1, 2, 3, 4, 6, 8, 11, 15)
+prefix 17 6 17 (0, 1, 2, 3, 4, 5, 7, 9, 11, 15)
+prefix 17 7 17 (0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15)
+prefix 17 8 17 (0, 1, 2, 3, 4, 5, 6, 7, 9, 11, 13, 15)
+prefix 28 1 1 (1,)
+prefix 28 2 19 (0, 1, 5, 7, 15, 18, 27)
+prefix 28 3 24 (0, 1, 2, 4, 8, 14, 19, 24)
+prefix 28 4 28 (0, 1, 2, 3, 5, 8, 12, 14, 18, 22)
+prefix 28 5 28 (0, 1, 2, 3, 4, 6, 8, 11, 16, 20, 25)
+prefix 28 6 28 (0, 1, 2, 3, 4, 5, 7, 9, 11, 15, 19, 23)
+prefix 28 7 28 (0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 19, 21, 28)
+prefix 28 8 28 (0, 1, 2, 3, 4, 5, 6, 7, 9, 11, 13, 15, 19, 23, 27)
+prefix 37 1 1 (1,)
+prefix 37 2 24 (0, 1, 4, 9, 15, 22, 32, 34)
+prefix 37 3 28 (0, 1, 2, 4, 8, 15, 24, 29, 34)
+prefix 37 4 37 (0, 1, 2, 4, 5, 7, 11, 16, 19, 24, 32)
+prefix 37 5 37 (0, 1, 2, 3, 4, 6, 8, 11, 17, 23, 29, 33)
+prefix 37 6 37 (0, 1, 2, 3, 4, 5, 7, 9, 11, 15, 19, 24, 27, 32, 35)
+prefix 37 7 37 (0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 19, 21, 28, 32)
+prefix 37 8 37 (0, 1, 2, 3, 4, 5, 6, 7, 9, 11, 13, 15, 19, 23, 27, 31)
+cyclic 5 (0, 1) (0, 3) centres 4 omega 1 all, omega, mixed-only min holes (value, red mask) [(1, 8), (0, 4), (7, 6)]
+cyclic 5 (0, 2) (1, 7) centres 4 omega 1 all, omega, mixed-only min holes (value, red mask) [(1, 5), (0, 1), (5, 3)]
+cyclic 7 (0, 1) (0, 3) centres 4 omega 1 all, omega, mixed-only min holes (value, red mask) [(1, 44), (0, 2), (12, 12)]
+cyclic 7 (0, 2) (1, 7) centres 4 omega 0 all, omega, mixed-only min holes (value, red mask) [(2, 26), (0, 0), (11, 13)]
+cyclic 11 (0, 1) (0, 3) centres 4 omega 2 all, omega, mixed-only min holes (value, red mask) [(6, 282), (0, 256), (29, 371)]
+cyclic 11 (0, 2) (1, 7) centres 4 omega 2 all, omega, mixed-only min holes (value, red mask) [(5, 66), (0, 72), (28, 75)]
+cyclic 13 (0, 1) (0, 3) centres 4 omega 2 all, omega, mixed-only min holes (value, red mask) [(7, 2092), (0, 4), (37, 1445)]
+cyclic 13 (0, 2) (1, 7) centres 4 omega 1 all, omega, mixed-only min holes (value, red mask) [(8, 484), (0, 16), (39, 934)]
+cyclic 17 (0, 1) (0, 3) centres 4 omega 2 all, omega, mixed-only min holes (value, red mask) [(14, 60686), (0, 4), (71, 26081)]
+cyclic 17 (0, 2) (1, 7) centres 4 omega 3 all, omega, mixed-only min holes (value, red mask) [(17, 15556), (0, 20), (72, 17967)]

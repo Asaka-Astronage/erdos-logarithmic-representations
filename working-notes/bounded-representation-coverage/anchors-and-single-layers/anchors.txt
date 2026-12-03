@@ -1,0 +1,11 @@
+p, size, T(S), T(S+H+1), shifted mean/p 839 419 [0, 0, 0, 0, 0, 0, 0, 0] [51, 72, 64, 46, 60, 44, 59, 46] 0.065852
+coverage at N, sqrt(2)N, cosine at N 0.035979 0.038399 0.023261
+p, size, T(S), T(S+H+1), shifted mean/p 3359 1679 [0, 0, 0, 0, 0, 0, 0, 0] [217, 232, 240, 206, 254, 184, 219, 226] 0.066166
+coverage at N, sqrt(2)N, cosine at N 0.033773 0.037624 0.021679
+p, size, T(S), T(S+H+1), shifted mean/p 5039 2519 [0, 0, 0, 0, 0, 0, 0, 0] [359, 358, 340, 352, 357, 350, 361, 312] 0.069185
+coverage at N, sqrt(2)N, cosine at N 0.033280 0.037435 0.021330
+p, size, T(S), T(S+H+1), shifted mean/p 21839 10919 [0, 0, 0, 0, 0, 0, 0, 0] [1395, 1464, 1414, 1428, 1400, 1450, 1365, 1498] 0.065330
+coverage at N, sqrt(2)N, cosine at N 0.032360 0.037072 0.020669
+p, size, T(S), T(S+H+1), shifted mean/p 87359 43679 [0, 0, 0, 0, 0, 0, 0, 0] [5359, 5330, 5654, 5506, 5612, 5384, 5413, 5498] 0.062609
+coverage at N, sqrt(2)N, cosine at N 0.031919 0.036892 0.020355
+consecutive stages 7 103 old [1, 17, 36, 66] new size 51 global peak 2 hits [0, 0, 0, 0]

@@ -1,0 +1,10 @@
+31 baseline red True red count 7 forced 0 all holes 147
+31 baseline red False red count 23 forced 0 all holes 159
+83 baseline red True red count 19 forced 0 all holes 954
+83 baseline red False red count 63 forced 0 all holes 979
+167 baseline red True red count 40 forced 0 all holes 3906
+167 baseline red False red count 126 forced 0 all holes 4136
+251 baseline red True red count 61 forced 1 all holes 9481
+251 baseline red False red count 189 forced 0 all holes 9406
+503 baseline red True red count 124 forced 0 all holes 37579
+503 baseline red False red count 378 forced 0 all holes 37278

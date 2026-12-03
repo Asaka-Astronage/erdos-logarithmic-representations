@@ -1,0 +1,12 @@
+(a) Theorem 1:  N_1(2) <= (137, 17)    N_1(3) <= (824, 42)   (true values 4, 10)
+(b) two-level threshold theta = 1.4790783085124697 ; profile threshold sqrt(8/pi) = 1.5957691216057308 ; dense r<=4 sets: 3/2 and 4/sqrt7 = 1.5118578920369088 ; dense r<=6 sets: sqrt3 = 1.7320508075688772
+(c) K=2 N=4 k=3 k^2/N=2.25  distinct diffs=3 of 3 (max mult 1)  pairs>N: 1  excess below N: 0  |A cap [0,N/2]|=2
+(c) K=3 N=10 k=5 k^2/N=2.50  distinct diffs=8 of 10 (max mult 2)  pairs>N: 2  excess below N: 2  |A cap [0,N/2]|=4
+(c) K=4 N=45 k=12 k^2/N=3.20  distinct diffs=37 of 66 (max mult 4)  pairs>N: 12  excess below N: 20  |A cap [0,N/2]|=9
+(c) K=5 N=59 k=14 k^2/N=3.32  distinct diffs=51 of 91 (max mult 5)  pairs>N: 17  excess below N: 28  |A cap [0,N/2]|=10
+(d) c=1: inequality fails for ln u >= 18.93  => N_c(2) < e^37.9/c   (SAT value: 4)
+(d) c=2: inequality fails for ln u >= 35.03  => N_c(2) < e^70.1/c   (SAT value: 6)
+(d) c=3: inequality fails for ln u >= 51.06  => N_c(2) < e^102.1/c   (SAT value: 8)
+(d) c=4: inequality fails for ln u >= 67.08  => N_c(2) < e^134.2/c   (SAT value: 13)
+(d) c=6: inequality fails for ln u >= 99.10  => N_c(2) < e^198.2/c   (SAT value: 15)
+(d) c=8: inequality fails for ln u >= 131.11  => N_c(2) < e^262.2/c   (SAT value: 20)

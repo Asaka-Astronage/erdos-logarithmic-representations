@@ -1,0 +1,13 @@
+interval=[363,400] support=129 asc=12/22/6 desc=13/21/5
+interval=[0,400] support=162 asc=39/317/20 desc=51/134/25
+interval=[363,800] support=345 asc=57/151/31 desc=53/131/15
+interval=[0,800] support=378 asc=58/600/37 desc=70/234/22
+interval=[363,1600] support=823 asc=102/297/59 desc=93/271/27
+interval=[0,1600] support=856 asc=97/1087/76 desc=107/343/29
+interval=[363,3200] support=1764 asc=165/499/103 desc=153/432/55
+interval=[0,3200] support=1797 asc=175/2047/154 desc=159/521/56
+stage p=11 [363,483] 168 -> 26, unique=52
+stage p=23 [1587,2115] 384 -> 61, unique=154
+witness window [185963,333706] 147744 targets, missing 196479 -> 0
+witness window [1827563,1975306] 147744 targets, missing 1838079 -> 0
+modulus=513, original q=(383, 3583), anchor=92084, partners=104395,1733684

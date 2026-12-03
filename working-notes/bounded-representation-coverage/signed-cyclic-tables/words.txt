@@ -1,0 +1,9 @@
+p,u,b,signs 11 1 2 ((True, 1, 0), (False, 2, 1)) fibre sizes [4, 5, 198] word-position checks 396 square products / distinct sampled pairs 253 292 regular tail and simple surviving branch 0 7
+p,u,b,signs 11 2 0 ((True, 1, 0), (False, 2, 1)) fibre sizes [2, 5, 210] word-position checks 372 square products / distinct sampled pairs 231 287 regular tail and simple surviving branch 0 2
+p,u,b,signs 11 3 2 ((True, 1, 0), (False, 2, 1)) fibre sizes [2, 3, 159] word-position checks 348 square products / distinct sampled pairs 253 280 regular tail and simple surviving branch 0 0
+p,u,b,signs 17 1 2 ((True, 1, 0), (False, 2, 1)) fibre sizes [7, 12, 510] word-position checks 774 square products / distinct sampled pairs 276 363 regular tail and simple surviving branch 0 51
+p,u,b,signs 17 2 0 ((True, 1, 0), (False, 2, 1)) fibre sizes [24, 30, 496] word-position checks 1296 square products / distinct sampled pairs 276 828 regular tail and simple surviving branch 0 462
+p,u,b,signs 17 3 2 ((True, 1, 0), (False, 2, 1)) fibre sizes [4, 8, 445] word-position checks 648 square products / distinct sampled pairs 276 310 regular tail and simple surviving branch 0 34
+p,u,b,signs 23 1 2 ((True, 1, 0), (False, 2, 1)) fibre sizes [16, 22, 966] word-position checks 1488 square products / distinct sampled pairs 276 627 regular tail and simple surviving branch 0 211
+p,u,b,signs 23 2 0 ((True, 1, 0), (False, 2, 1)) fibre sizes [0, 33, 990] word-position checks 1152 square products / distinct sampled pairs 231 552 regular tail and simple surviving branch 0 211
+p,u,b,signs 23 3 2 ((True, 1, 0), (False, 2, 1)) fibre sizes [13, 18, 877] word-position checks 1320 square products / distinct sampled pairs 253 507 regular tail and simple surviving branch 0 186

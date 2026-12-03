@@ -1,0 +1,6 @@
+13 (0, 1) (0, 3) cases 924 normal_gaps 2 min_uncovered 0 min_multiply_hit 0
+13 (0, 2) (1, 7) cases 924 normal_gaps 1 min_uncovered 0 min_multiply_hit 0
+17 (0, 1) (0, 3) cases 12870 normal_gaps 2 min_uncovered 0 min_multiply_hit 0
+17 (0, 2) (1, 7) cases 12870 normal_gaps 3 min_uncovered 0 min_multiply_hit 0
+19 (0, 1) (0, 3) cases 48620 normal_gaps 7 min_uncovered 0 min_multiply_hit 0
+19 (0, 2) (1, 7) cases 48620 normal_gaps 1 min_uncovered 0 min_multiply_hit 0

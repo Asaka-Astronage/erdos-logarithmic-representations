@@ -1,0 +1,11 @@
+Two outputs, cap 4: 32 edges, integer slacks 0..229; gap >= 1/3.
+Scalar comparison at the elementary variance floor: surplus 5/81
+Cap 5 blocks: 20 joins; mean V = 958/1317 ; white variance / mean = 271/479
+Two-point-factor coefficient model:
+  basis dimension 2 : quotient supremum in ('8.540', '8.541')
+  basis dimension 3 : quotient supremum in ('8.849', '8.850')
+  basis dimension 4 : quotient supremum in ('9.348', '9.349')
+Independent endpoint model:
+  basis dimension 3 : quotient supremum in ('6.561', '6.562')
+  scalar and tensor suprema: 6 and 8; pair certificate has mean 109/9
+Varying rank displacement: actual and constant-shift prediction at 4: 2 4

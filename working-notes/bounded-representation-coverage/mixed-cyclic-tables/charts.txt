@@ -1,0 +1,30 @@
+charts Ruzsa 5 q 19 regular endpoint checks 256 max singular indices 1
+charts Bose 5 q 23 regular endpoint checks 475 max singular indices 1
+charts Singer 5 q 30 regular endpoint checks 900 max singular indices 1
+charts Ruzsa 7 q 41 regular endpoint checks 1296 max singular indices 1
+charts Bose 7 q 47 regular endpoint checks 2009 max singular indices 1
+charts Singer 7 q 56 regular endpoint checks 3136 max singular indices 1
+Jacobian regular triples, max regular fibre 526 2
+words Ruzsa 11 1 inputs 729 images 473 max-fibre incl. singular Jacobians 19
+Jacobian regular triples, max regular fibre 720 4
+words Ruzsa 11 55 inputs 1000 images 380 max-fibre incl. singular Jacobians 20
+Jacobian regular triples, max regular fibre 526 4
+words Ruzsa 11 109 inputs 729 images 487 max-fibre incl. singular Jacobians 19
+charts Ruzsa 11 q 109 regular endpoint checks 10000 max singular indices 1
+Jacobian regular triples, max regular fibre 740 4
+words Bose 11 1 inputs 1000 images 616 max-fibre incl. singular Jacobians 21
+Jacobian regular triples, max regular fibre 1000 4
+words Bose 11 60 inputs 1331 images 761 max-fibre incl. singular Jacobians 21
+Jacobian regular triples, max regular fibre 732 4
+words Bose 11 119 inputs 1000 images 603 max-fibre incl. singular Jacobians 21
+charts Bose 11 q 119 regular endpoint checks 13189 max singular indices 1
+Jacobian regular triples, max regular fibre 999 4
+words Singer 11 1 inputs 1331 images 699 max-fibre incl. singular Jacobians 23
+Jacobian regular triples, max regular fibre 736 4
+words Singer 11 66 inputs 1331 images 710 max-fibre incl. singular Jacobians 23
+Jacobian regular triples, max regular fibre 740 3
+words Singer 11 132 inputs 1331 images 762 max-fibre incl. singular Jacobians 23
+charts Singer 11 q 132 regular endpoint checks 17424 max singular indices 1
+charts Ruzsa 13 q 155 regular endpoint checks 20736 max singular indices 1
+charts Bose 13 q 167 regular endpoint checks 26195 max singular indices 1
+charts Singer 13 q 182 regular endpoint checks 33124 max singular indices 1

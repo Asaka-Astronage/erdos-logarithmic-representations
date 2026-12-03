@@ -1,0 +1,1 @@
+N=3000: max|conv-2| on [1,N] = 3.55e-15;  min rho_w on [1,N] = 1.000000;  max r_w over all sums = 2.250000;  sum w = 87.41, (sum w)^2/N = 2.5469  (8/pi = 2.5465)

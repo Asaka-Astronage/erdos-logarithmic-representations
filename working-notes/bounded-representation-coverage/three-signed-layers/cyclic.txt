@@ -1,0 +1,5 @@
+p,m,cases,min_holes,mask,h,w,cyclic_peak 3 6 144 0 3 2 0 4
+p,m,cases,min_holes,mask,h,w,cyclic_peak 5 20 6400 0 7 8 4 6
+p,m,cases,min_holes,mask,h,w,cyclic_peak 7 42 112896 0 63 7 0 6
+p,m,cases,min_holes,mask,h,w,cyclic_peak 11 110 12390400 0 1023 11 0 8
+p,m,cases,min_holes,mask,h,w,cyclic_peak 13 156 99680256 6 4095 52 0 8

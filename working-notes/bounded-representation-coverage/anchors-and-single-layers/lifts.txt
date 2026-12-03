@@ -1,0 +1,12 @@
+affine modular and ordinary triple cross-checks 624
+11 upper modular 9 integer 0 integer/p 0.0
+11 split modular 9 integer 4 integer/p 0.363636
+29 upper modular 27 integer 0 integer/p 0.0
+29 split modular 27 integer 14 integer/p 0.482759
+67 upper modular 65 integer 0 integer/p 0.0
+67 split modular 65 integer 26 integer/p 0.38806
+251 upper modular 249 integer 0 integer/p 0.0
+251 split modular 249 integer 82 integer/p 0.326693
+1009 upper modular 1007 integer 0 integer/p 0.0
+1009 split modular 1007 integer 394 integer/p 0.390486
+prefix polynomial identities checked for primes 5 through 97

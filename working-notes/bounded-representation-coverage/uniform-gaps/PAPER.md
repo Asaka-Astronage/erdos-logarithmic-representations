@@ -15,7 +15,7 @@ $$
 $$
  \tfrac18<\tfrac{31}{240}\ \le\ \delta_{\rm up}(2)\ \le\ \tfrac1\pi<\tfrac12 .
 $$
-同問題が求めるのは両端を同時に狭める定数の存在である。下界では巡回 Sidon 集合を平行移動し、右上で捨てる和を平均してから、古い差と重なる対の端だけを削って無限に接続した。同じ解答の刊行先は今回の検索では確認できず、国際的な初出は判定していない。[Kiss–Sándor 刊行版 Problem 2](https://www.sciencedirect.com/science/article/pii/S0195669822000968/pdf#page=3)・[証明](https://github.com/Asaka-Astronage/sidon-sumset-density/blob/main/PROOF.md)・[整数検算](https://github.com/Asaka-Astronage/sidon-sumset-density/blob/main/sidon.txt)
+同問題が求めるのは両端を同時に狭める定数の存在である。下界では巡回 Sidon 集合を平行移動し、右上で捨てる和を平均してから、古い差と重なる対の端だけを削って無限に接続した。既知の Cilleruelo–Nathanson の完全差集合に Erdős–Freud の一様分布を適用すれば、同じ列で最適化下界まで得られる。新規性の主張を取り下げた。[先行構成による導出](https://github.com/Asaka-Astronage/sidon-sumset-density/blob/main/PRIOR.md)[Kiss–Sándor 刊行版 Problem 2](https://www.sciencedirect.com/science/article/pii/S0195669822000968/pdf#page=3)・[証明](https://github.com/Asaka-Astronage/sidon-sumset-density/blob/main/PROOF.md)・[整数検算](https://github.com/Asaka-Astronage/sidon-sumset-density/blob/main/sidon.txt)
 
 ## 下密度の証明で上限7が効く場所
 
