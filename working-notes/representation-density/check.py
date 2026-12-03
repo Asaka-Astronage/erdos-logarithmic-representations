@@ -106,16 +106,14 @@ if __name__=="__main__":
     if paths[:1]!=["--reports"]:
         for path in paths: check(path)
     else:
-        tables=[]
-        for name in ("REPORT.md","FULL_REPORT.md"):
-            rows=re.findall(r"^\| (\d+) \| (\d+\.\d+) \| (\d+\.\d+) \|$",Path(name).read_text(),re.M)
-            tables.append({int(d):(F(lo),F(hi)) for d,lo,hi in rows})
-        require(tables[0]==tables[1] and tables[0],"published tables")
-        remaining=tables[0].copy()
+        manuscript = Path(__file__).with_name("FULL_REPORT.md").read_text()
+        rows = re.findall(r"^\| (\d+) \| (\d+\.\d+) \| (\d+\.\d+) \|$", manuscript, re.M)
+        remaining = {int(d): (F(lo), F(hi)) for d, lo, hi in rows}
+        require(remaining, "published table")
         for path in paths[1:]:
             degree=json.loads(gzip.decompress(Path(path).read_bytes()))["degree"]
             lo,hi=check(path)
             printed_lo,printed_hi=remaining.pop(degree)
             require(printed_lo<lo<hi<=printed_hi,("published bounds",degree))
         require(not remaining,"missing published degrees")
-        print("PASS both reports give the verified outward rational endpoints.")
+        print("PASS the published table gives the verified outward rational endpoints.")

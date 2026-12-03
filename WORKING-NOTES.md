@@ -8,7 +8,7 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [追補の相手が入る区間を用いた八殻の評価（未査読）](working-notes/integer-tables/WIDE_REPAIR.md) · [資料](working-notes/integer-tables/) — 草稿。ChatGPT 査読成立の記録はない。証明と有限計算の範囲は本文に記載。格の指定・先取性は未確定。
 - [固定種類数の判定と区別できる薄い (II) 基底　手証明・未査読](working-notes/fixed-differences/PROOF_EXAMPLE.md) · [資料](working-notes/fixed-differences/) — 固定差と三進符号化に関する紙の草稿。ChatGPT 査読成立は未確認。C1 は既知の帰着との関係を参照。
 - [漸近2次基底の飽和極限と固定差の表現　未査読](working-notes/decomposable-bases/FULL_REPORT.md) · [資料](working-notes/decomposable-bases/) — 分解可能な基底に限った表現数10と密度の下界。格Bの紙の議論。
-- [二核モーメントの閾値と表現数の等号構造（未査読）](working-notes/representation-density/FULL_REPORT.md) · [資料](working-notes/representation-density/) — Hesse の先行結果とその系に関する先取性を撤回。追加の条件付き密度評価 D2・D3 は紙・未査読。有理証明書と検査器を同梱。
+- [二核モーメントの閾値と表現数の等号構造（未査読）](working-notes/representation-density/FULL_REPORT.md) · [資料](working-notes/representation-density/) — Hesse の先行結果とその系に関する先取性を撤回。D2（末尾上限9）と D3（末尾上限29）は紙の証明で内部 ChatGPT 査読成立。D3 の数値定数は末尾上限29での値。有理証明書と検査器を同梱。
 - [低い添字を優先する二段目の次数付け](working-notes/polynomial-certificates/PROOF.md) · [資料](working-notes/polynomial-certificates/) — 格B相当の部分結果。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
 - [GE5 第2回　固定幅の限界と二座標共有の整数性ギャップ](working-notes/bounded-distance-moments/REPORT.md) · [資料](working-notes/bounded-distance-moments/) — 格B相当の部分結果。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
 - [一つの逆極限の桁表から作る正整数基底（未査読）](working-notes/integer-towers/INTEGER_TOWER.md) · [資料](working-notes/integer-towers/) — 草稿。ChatGPT 査読成立の記録はない。証明と有限計算の範囲は本文に記載。格の指定・先取性は未確定。
