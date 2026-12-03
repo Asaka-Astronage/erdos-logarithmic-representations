@@ -1,0 +1,5 @@
+field=7 witnesses=3 matchings=264 solutions_histogram=[(3, 264)] lifts_per_solution=42
+field=7 witnesses=4 matchings=90 solutions_histogram=[(6, 18), (7, 24), (8, 36), (10, 12)] lifts_per_solution=42
+field=8 witnesses=3 matchings=1232 solutions_histogram=[(3, 1232)] lifts_per_solution=56
+field=8 witnesses=4 matchings=966 solutions_histogram=[(4, 42), (5, 126), (6, 504), (7, 42), (8, 252)] lifts_per_solution=56
+field=11 witnesses=3 matchings=27920 solutions_histogram=[(3, 27920)] lifts_per_solution=110

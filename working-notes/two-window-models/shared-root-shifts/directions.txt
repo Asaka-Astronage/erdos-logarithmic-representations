@@ -1,0 +1,3 @@
+Q 7 prime 1123 distinct moves/gaps 6 difference vectors 30 disjoint records 6 test average 7/1123
+Q 31 prime 4967 distinct moves/gaps 30 difference vectors 870 disjoint records 28 test average 31/4967
+Q 127 prime 20323 distinct moves/gaps 126 difference vectors 15750 disjoint records 123 test average 127/20323

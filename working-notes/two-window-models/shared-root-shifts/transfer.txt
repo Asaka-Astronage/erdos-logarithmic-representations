@@ -1,0 +1,7 @@
+small cut rank bounds {'sets': 16061, 'exactly_two': 1044, 'same_pair': 420, 'one_common_root': 624, 'disjoint': 0}
+integer cuts 64 80 {'records': 323, 'simultaneous': 346, 'other_receiver': 23, 'other_true4': 5, 'row_checks': 692}
+integer cuts 128 80 {'records': 805, 'simultaneous': 911, 'other_receiver': 106, 'other_true4': 42, 'row_checks': 1822}
+integer cuts 256 80 {'records': 1059, 'simultaneous': 1125, 'other_receiver': 66, 'other_true4': 38, 'row_checks': 2250}
+affine system 200 3203 2 3 diagonals 34 distinct gaps 34 solutions 78
+affine system 400 6421 159 17 diagonals 11 distinct gaps 11 solutions 11
+weighted three-point inequalities 1143

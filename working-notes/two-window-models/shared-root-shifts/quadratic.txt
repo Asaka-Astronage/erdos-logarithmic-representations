@@ -1,0 +1,10 @@
+matching orbits 5 3 cases 22 min/max solutions 3 5 minimizer ((0, 1, 4), (0, 3, 2))
+matching orbits 7 3 cases 360 min/max solutions 3 5 minimizer ((0, 1, 2), (0, 1, 4))
+matching orbits 7 4 cases 418 min/max solutions 4 10 minimizer ((0, 2, 3, 6), (0, 1, 6, 5))
+matching orbits 11 4 cases 65324 min/max solutions 4 10 minimizer ((0, 1, 2, 3), (0, 1, 3, 5))
+squared identity and change of coordinates 7 10
+squared identity and change of coordinates 13 10
+squared identity and change of coordinates 23 10
+localized kernel 31 points 3 support 5 maximum 31/3
+localized kernel 67 points 5 support 9 maximum 67/5
+localized kernel 127 points 11 support 21 maximum 127/11

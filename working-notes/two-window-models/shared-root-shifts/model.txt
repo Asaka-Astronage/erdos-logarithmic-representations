@@ -1,0 +1,7 @@
+r 4 centers [5642, 6137, 7036, 7841, 4358, 3863, 2964, 2159, 10182, 10677, 11358, 12752, 6271, 8269, 5850, 8690, 7467, 8249, 6732, 8984] masses 1,25/2,81/5,169/10,16,9/2,4/5,1/10,49/2,36,49/5,25,27,27/2,867/41,1587/82,507/23,432/115,1323/67,2028/335
+repeated band sums {10000: [(0, 4), (1, 5), (2, 6), (3, 7)], 16319: [(0, 9), (1, 8)], 18394: [(0, 11), (2, 10)], 14540: [(4, 8), (5, 9), (12, 13), (14, 15)], 15716: [(4, 10), (6, 11), (16, 17), (18, 19)]}
+p=137 parameters=18769 largest_carry_class=116 points=291 targets=16 shifts=[16, 16] gaps=14 max_gap_use=2 max_r=8 max_b=4 cartesian_choices_per_target=37856
+p=257 parameters=66049 largest_carry_class=346 points=515 targets=28 shifts=[28, 28] gaps=24 max_gap_use=2 max_r=8 max_b=3 cartesian_choices_per_target=388700
+p=421 parameters=177241 largest_carry_class=958 points=716 targets=40 shifts=[40, 40] gaps=34 max_gap_use=3 max_r=8 max_b=3 cartesian_choices_per_target=1249083
+one prescribed field gap parameter
+p=1009 parameters=1009 largest_carry_class=10 points=182 targets=10 shifts=[10, 10] gaps=1 max_gap_use=10 max_r=8 max_b=3 cartesian_choices_per_target=10000

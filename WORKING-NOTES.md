@@ -59,3 +59,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Finite all-sum witnesses through 11,268 at cap 14 and 76,122 at cap 18](finite-additive-prefixes/interval-cap/README.md)
 
 [Five reviewed two-window results](working-notes/two-window-models/README.md#further-reviewed-results) · [Prefixes with bounded carry runs](finite-additive-prefixes/binary-carries/README.md) · [Carry identities, short differences and finite controls](working-notes/short-difference-models/README.md)
+
+[Sharp spacing for two shifts sharing a root and simultaneous Costas transfer](working-notes/two-window-models/README.md#two-shifts-with-common-high-endpoints)

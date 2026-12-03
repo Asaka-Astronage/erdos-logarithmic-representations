@@ -1,0 +1,14 @@
+n=7 B=1 subsets=256 with_exception=165
+n=7 B=2 subsets=256 with_exception=88
+n=11 B=1 subsets=4096 with_exception=3633
+n=11 B=2 subsets=4096 with_exception=2719
+two_colors_max_endpoint=7 assignments_under_test=6561
+prefix=0 cap=1 B=2 exceptions,selected,within_bins=(0, 1, 0)
+prefix=5 cap=2 B=2 exceptions,selected,within_bins=(0, 4, 0)
+prefix=5 points=4 q=4 maximum_in_1_or_2_levels=(3, 4)
+prefix=12 cap=3 B=2 exceptions,selected,within_bins=(1, 4, 0)
+prefix=12 points=6 q=4 maximum_in_1_or_2_levels=(3, 6)
+prefix=55 cap=4 B=2 exceptions,selected,within_bins=(10, 4, 0)
+prefix=55 points=14 q=8 maximum_in_1_or_2_levels=(7, 9)
+prefix=69 cap=5 B=2 exceptions,selected,within_bins=(11, 4, 0)
+prefix=69 points=15 q=8 maximum_in_1_or_2_levels=(6, 9)

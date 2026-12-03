@@ -1,0 +1,6 @@
+q=4 norm_identity_cases=648 nonempty_classes=162 largest_r_fiber=4 bound=8 candidates_before_low_test=12
+q=8 norm_identity_cases=115248 nonempty_classes=14406 largest_r_fiber=8 bound=16 candidates_before_low_test=56
+q=16 norm_identity_cases=11340000 nonempty_classes=708750 largest_r_fiber=16 bound=32 candidates_before_low_test=240
+prime=5 forms=4 solutions=20 lifts_each=100 total=2000
+prime=7 forms=4 solutions=42 lifts_each=294 total=12348
+q=64 quadratic_root_histogram=[(0, 2048), (1, 64), (2, 1920)] nonempty_slopes=61 max_directions_per_slope=64
