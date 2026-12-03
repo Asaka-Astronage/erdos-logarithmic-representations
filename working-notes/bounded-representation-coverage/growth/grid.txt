@@ -1,0 +1,7 @@
+primes (3, 11) old (0, 1) new points 33 X 47814 new sums 396 global cap 4 face size 11
+cap 3 maximum subset 14
+primes (5, 29) old (0, 1) new points 145 X 975246 new sums 6525 global cap 4 face size 29
+cap 3 maximum subset 39
+primes (3, 5, 7) old (0, 1) new points 105 X 1844934 new sums 2520 global cap 8 face size 35
+primes (3, 3, 3, 3) old (0, 1) new points 81 X 3743142 new sums 1296 global cap 16 face size 27
+cube (2,2,3) subsets 4096 cap 7 maximum subset 10

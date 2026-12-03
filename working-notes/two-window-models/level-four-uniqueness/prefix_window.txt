@@ -1,0 +1,18 @@
+q=64 original lows=122 detector=22 four_rows=861 five_or_more=311 incidences=406 mixed_energy=3980
+q=64 after_deletion lows=122 detector=22 four_rows=820 five_or_more=303 incidences=397 mixed_energy=3980
+q=64 test_all=4095 outside=4030 missed_outside=77 outside_hit_range=0,9 deleted_high_points=1
+q=128 original lows=238 detector=43 four_rows=3570 five_or_more=1114 incidences=1392 mixed_energy=15112
+q=128 after_deletion lows=238 detector=43 four_rows=3321 five_or_more=1038 incidences=1299 mixed_energy=15112
+q=128 test_all=16383 outside=16254 missed_outside=16 outside_hit_range=0,15 deleted_high_points=3
+q=256 original lows=510 detector=86 four_rows=14365 five_or_more=4310 incidences=5566 mixed_energy=66560
+q=256 after_deletion lows=510 detector=86 four_rows=13366 five_or_more=3973 incidences=5122 mixed_energy=66560
+q=256 test_all=65535 outside=65278 missed_outside=0 outside_hit_range=2,27 deleted_high_points=6
+q=512 original lows=1020 detector=171 four_rows=57970 five_or_more=19434 incidences=24802 mixed_energy=258272
+q=512 after_deletion lows=1020 detector=171 four_rows=53956 five_or_more=18204 incidences=23242 mixed_energy=258272
+q=512 test_all=262143 outside=261630 missed_outside=0 outside_hit_range=5,48 deleted_high_points=12
+unmodified_digit_basis high_package 1535 missing 1534 tested_F 57970 true_r_at_least_10_in_F 2370
+known_prefix=0 cap=1 external_lows=0 witnessed_high_targets=0
+known_prefix=5 cap=2 external_lows=3 witnessed_high_targets=59
+known_prefix=12 cap=3 external_lows=5 witnessed_high_targets=99
+known_prefix=55 cap=4 external_lows=13 witnessed_high_targets=257
+known_prefix=69 cap=5 external_lows=14 witnessed_high_targets=283

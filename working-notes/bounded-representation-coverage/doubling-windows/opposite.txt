@@ -1,0 +1,5 @@
+p 5 m 20 cases 304 min holes 0 mask,shift (15, 5)
+p 7 m 42 cases 2624 min holes 0 mask,shift (63, 7)
+p 11 m 110 cases 111616 min holes 0 mask,shift (1023, 11)
+p 13 m 156 cases 634880 min holes 6 mask,shift (4095, 52)
+p 17 m 272 cases 17760256 min holes 8 mask,shift (65535, 102)

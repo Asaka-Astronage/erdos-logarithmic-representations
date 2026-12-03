@@ -1,0 +1,5 @@
+q=4 multiplier_lists=91 regular_lines=67 exceptional_lines=297 individual_trace_checks=201 all_split_in_quarter_period_minmax=0,3
+q=8 multiplier_lists=1891 regular_lines=6981 exceptional_lines=8147 individual_trace_checks=104715 all_split_in_quarter_period_minmax=0,8
+q=32 multiplier_lists=1 regular_lines=20 exceptional_lines=12 individual_trace_checks=2700 all_split_in_quarter_period_minmax=6,12
+q=64 multiplier_lists=1 regular_lines=51 exceptional_lines=13 individual_trace_checks=15045 all_split_in_quarter_period_minmax=28,42
+q=128 multiplier_lists=1 regular_lines=114 exceptional_lines=14 individual_trace_checks=70110 all_split_in_quarter_period_minmax=123,154

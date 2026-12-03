@@ -1,0 +1,14 @@
+records 384
+digits 11 {2: 53, 3: 12, 4: 56} unrestricted carries without duplicates (max U,t-offset) (6, 8)
+integer 11 points 2640 start 378611164800 width 121 min_gap 10 four_checked 56 A 0 first t, all two-or-more, all four (378611164800, 3, 3)
+global 11 {1: 2640, 2: 1775072, 4: 833460, 6: 64, 8: 10324}
+digits 13 {2: 76, 3: 14, 4: 79} unrestricted carries without duplicates (max U,t-offset) (6, 6)
+integer 13 points 3120 start 522024484800 width 169 min_gap 12 four_checked 79 A 0 first t, all two-or-more, all four (522024484800, 3, 3)
+global 13 {1: 3120, 2: 2449896, 4: 1159724, 6: 88, 8: 24008}
+digits 19 {2: 160, 3: 38, 4: 163} unrestricted carries without duplicates (max U,t-offset) (6, 7)
+integer 19 points 4560 start 1089941232000 width 361 min_gap 18 four_checked 163 A 0 first t, all two-or-more, all four (1089941232000, 3, 3)
+digits 29 {2: 378, 3: 82, 4: 381} unrestricted carries without duplicates (max U,t-offset) (6, 17)
+integer 29 points 6960 start 2495391768000 width 841 min_gap 27 four_checked 381 A 0 first t, all two-or-more, all four (2495391768000, 3, 3)
+digits 53 {2: 1281, 3: 244, 4: 1284} unrestricted carries without duplicates (max U,t-offset) (6, 29)
+digits 101 {2: 4663, 3: 872, 4: 4666} unrestricted carries without duplicates (max U,t-offset) (6, 33)
+digits 211 {2: 20376, 3: 3766, 4: 20379} unrestricted carries without duplicates (max U,t-offset) (6, 14)

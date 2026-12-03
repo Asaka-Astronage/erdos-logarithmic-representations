@@ -1,0 +1,7 @@
+shape (2, 3) subsets 64 box-free 54
+shape (3, 4) subsets 4096 box-free 1952
+shape (2, 2, 3) subsets 4096 box-free 4050
+word distribution agrees 15 positions, q = 1
+word distribution agrees 15 positions, q = 2
+word distribution agrees 15 positions, q = 3
+word distribution agrees 15 positions, q = 5

@@ -1,0 +1,24 @@
+GHHP K=4 N=55: |A|=14, max r on [0,N]=4, on all sums=7
+   delta=0.02: targets in [N/2,N] with a delta-balanced rep: 3/29;  Lemma1 lower bound on sup r if all were balanced: 3.00
+   delta=0.05: targets in [N/2,N] with a delta-balanced rep: 4/29;  Lemma1 lower bound on sup r if all were balanced: 1.20
+   delta= 0.1: targets in [N/2,N] with a delta-balanced rep: 7/29;  Lemma1 lower bound on sup r if all were balanced: 0.60
+   delta= 0.2: targets in [N/2,N] with a delta-balanced rep: 9/29;  Lemma1 lower bound on sup r if all were balanced: 0.30
+   delta= 0.3: targets in [N/2,N] with a delta-balanced rep: 10/29;  Lemma1 lower bound on sup r if all were balanced: 0.20
+   delta= 0.5: targets in [N/2,N] with a delta-balanced rep: 29/29;  Lemma1 lower bound on sup r if all were balanced: 0.12
+   interval inequality |A∩[x,x+g]|^2 <= K_all(2g+1): violations = 0
+GHHP K=5 N=69: |A|=15, max r on [0,N]=5, on all sums=7
+   delta=0.02: targets in [N/2,N] with a delta-balanced rep: 3/36;  Lemma1 lower bound on sup r if all were balanced: 3.00
+   delta=0.05: targets in [N/2,N] with a delta-balanced rep: 3/36;  Lemma1 lower bound on sup r if all were balanced: 1.20
+   delta= 0.1: targets in [N/2,N] with a delta-balanced rep: 5/36;  Lemma1 lower bound on sup r if all were balanced: 0.60
+   delta= 0.2: targets in [N/2,N] with a delta-balanced rep: 8/36;  Lemma1 lower bound on sup r if all were balanced: 0.30
+   delta= 0.3: targets in [N/2,N] with a delta-balanced rep: 11/36;  Lemma1 lower bound on sup r if all were balanced: 0.20
+   delta= 0.5: targets in [N/2,N] with a delta-balanced rep: 36/36;  Lemma1 lower bound on sup r if all were balanced: 0.12
+   interval inequality |A∩[x,x+g]|^2 <= K_all(2g+1): violations = 0
+allsums K=4 N=45: |A|=12, max r on [0,N]=4, on all sums=4
+   delta=0.02: targets in [N/2,N] with a delta-balanced rep: 3/24;  Lemma1 lower bound on sup r if all were balanced: 3.00
+   delta=0.05: targets in [N/2,N] with a delta-balanced rep: 4/24;  Lemma1 lower bound on sup r if all were balanced: 1.20
+   delta= 0.1: targets in [N/2,N] with a delta-balanced rep: 7/24;  Lemma1 lower bound on sup r if all were balanced: 0.60
+   delta= 0.2: targets in [N/2,N] with a delta-balanced rep: 9/24;  Lemma1 lower bound on sup r if all were balanced: 0.30
+   delta= 0.3: targets in [N/2,N] with a delta-balanced rep: 12/24;  Lemma1 lower bound on sup r if all were balanced: 0.20
+   delta= 0.5: targets in [N/2,N] with a delta-balanced rep: 24/24;  Lemma1 lower bound on sup r if all were balanced: 0.12
+   interval inequality |A∩[x,x+g]|^2 <= K_all(2g+1): violations = 0

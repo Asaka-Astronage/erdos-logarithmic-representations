@@ -1,0 +1,7 @@
+p 13 X 2027 base 74 cyclic peak 26 low/high holes 58 30 longest 12 endpoint counts [88, 39, 22, 10, 0]
+p 31 X 11531 base 182 cyclic peak 32 low/high holes 427 185 longest 30 endpoint counts [612, 370, 231, 131, 54]
+p 61 X 44651 base 362 cyclic peak 38 low/high holes 1148 1008 longest 60 endpoint counts [2156, 1150, 618, 306, 174]
+p 101 X 122411 base 602 cyclic peak 42 low/high holes 3057 2814 longest 100 endpoint counts [5871, 3109, 1686, 913, 515]
+p 251 X 756011 base 1502 cyclic peak 42 low/high holes 17346 19883 longest 250 endpoint counts [37229, 19637, 10593, 5917, 3343]
+toy depth 1 words 3 points 328 global peak 246 common interval and ordered convolution: OK
+toy depth 2 words 3 points 4164 global peak 2636 common interval and ordered convolution: OK

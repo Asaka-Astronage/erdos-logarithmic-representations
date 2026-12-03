@@ -1,0 +1,43 @@
+p 17 curves [(1, 1, 0), (1, 2, 1)] types 3 holes 37 of 272 observed 0.136029 main 1/8 direct True
+p 17 curves [(1, 1, 0), (3, 1, 0)] types 3 holes 34 of 272 observed 0.125 main 3/32 direct True
+p 17 curves [(1, 1, 0), (3, 2, 1)] types 3 holes 32 of 272 observed 0.117647 main 3/32 direct True
+p 17 curves [(1, 1, 0), (3, 2, 1), (5, 3, 4)] types 6 holes 4 of 272 observed 0.014706 main 112307/17694720 direct True
+p 17 curves [(1, 1, 0), (-3, 2, 1)] types 3 holes 30 of 272 observed 0.110294 main 1/12 direct True
+p 17 curves [(3, 1, 0), (5, 1, 0), (15, 10, 0)] types 6 holes 0 of 272 observed 0.0 guaranteed asymptotic lower bound 1/729 direct True
+p 29 curves [(1, 1, 0), (1, 2, 1)] types 3 holes 97 of 812 observed 0.119458 main 1/8 direct True
+p 29 curves [(1, 1, 0), (3, 1, 0)] types 3 holes 86 of 812 observed 0.105911 main 3/32 direct True
+p 29 curves [(1, 1, 0), (3, 2, 1)] types 3 holes 92 of 812 observed 0.1133 main 3/32 direct True
+p 29 curves [(1, 1, 0), (3, 2, 1), (5, 3, 4)] types 6 holes 10 of 812 observed 0.012315 main 112307/17694720 direct True
+p 29 curves [(1, 1, 0), (-3, 2, 1)] types 3 holes 78 of 812 observed 0.096059 main 1/12 direct True
+p 29 curves [(3, 1, 0), (5, 1, 0), (15, 20, 0)] types 6 holes 26 of 812 observed 0.03202 guaranteed asymptotic lower bound 1/729 direct True
+p 53 curves [(1, 1, 0), (1, 2, 1)] types 3 holes 338 of 2756 observed 0.122642 main 1/8 direct True
+p 53 curves [(1, 1, 0), (3, 1, 0)] types 3 holes 292 of 2756 observed 0.105951 main 3/32 direct True
+p 53 curves [(1, 1, 0), (3, 2, 1)] types 3 holes 269 of 2756 observed 0.097605 main 3/32 direct True
+p 53 curves [(1, 1, 0), (3, 2, 1), (5, 3, 4)] types 6 holes 18 of 2756 observed 0.006531 main 112307/17694720 direct True
+p 53 curves [(1, 1, 0), (-3, 2, 1)] types 3 holes 269 of 2756 observed 0.097605 main 1/12 direct True
+p 53 curves [(3, 1, 0), (5, 1, 0), (15, 45, 0)] types 6 holes 26 of 2756 observed 0.009434 guaranteed asymptotic lower bound 1/729 direct True
+p 113 curves [(1, 1, 0), (1, 2, 1)] types 3 holes 1570 of 12656 observed 0.124052 main 1/8 direct False
+p 113 curves [(1, 1, 0), (3, 1, 0)] types 3 holes 1244 of 12656 observed 0.098293 main 3/32 direct False
+p 113 curves [(1, 1, 0), (3, 2, 1)] types 3 holes 1234 of 12656 observed 0.097503 main 3/32 direct False
+p 113 curves [(1, 1, 0), (3, 2, 1), (5, 3, 4)] types 6 holes 72 of 12656 observed 0.005689 main 112307/17694720 direct False
+p 113 curves [(1, 1, 0), (-3, 2, 1)] types 3 holes 1084 of 12656 observed 0.085651 main 1/12 direct False
+p 113 curves [(3, 1, 0), (5, 1, 0), (15, 79, 0)] types 6 holes 78 of 12656 observed 0.006163 guaranteed asymptotic lower bound 1/729 direct False
+p 233 curves [(1, 1, 0), (1, 2, 1)] types 3 holes 6728 of 54056 observed 0.124464 main 1/8 direct False
+p 233 curves [(1, 1, 0), (3, 1, 0)] types 3 holes 5088 of 54056 observed 0.094125 main 3/32 direct False
+p 233 curves [(1, 1, 0), (3, 2, 1)] types 3 holes 5152 of 54056 observed 0.095309 main 3/32 direct False
+p 233 curves [(1, 1, 0), (3, 2, 1), (5, 3, 4)] types 6 holes 363 of 54056 observed 0.006715 main 112307/17694720 direct False
+p 233 curves [(1, 1, 0), (-3, 2, 1)] types 3 holes 4574 of 54056 observed 0.084616 main 1/12 direct False
+p 233 curves [(3, 1, 0), (5, 1, 0), (15, 143, 0)] types 6 holes 322 of 54056 observed 0.005957 guaranteed asymptotic lower bound 1/729 direct False
+p 383 curves [(1, 1, 0), (1, 2, 1)] types 3 holes 18339 of 146306 observed 0.125347 main 1/8 direct False
+p 383 curves [(1, 1, 0), (3, 1, 0)] types 3 holes 13907 of 146306 observed 0.095054 main 3/32 direct False
+p 383 curves [(1, 1, 0), (3, 2, 1)] types 3 holes 13643 of 146306 observed 0.09325 main 3/32 direct False
+p 383 curves [(1, 1, 0), (3, 2, 1), (5, 3, 4)] types 6 holes 986 of 146306 observed 0.006739 main 112307/17694720 direct False
+p 383 curves [(1, 1, 0), (-3, 2, 1)] types 3 holes 12298 of 146306 observed 0.084057 main 1/12 direct False
+p 383 curves [(3, 1, 0), (5, 1, 0), (15, 371, 0)] types 6 holes 920 of 146306 observed 0.006288 guaranteed asymptotic lower bound 1/729 direct False
+p 503 curves [(1, 1, 0), (1, 2, 1)] types 3 holes 31626 of 252506 observed 0.125249 main 1/8 direct False
+p 503 curves [(1, 1, 0), (3, 1, 0)] types 3 holes 24097 of 252506 observed 0.095431 main 3/32 direct False
+p 503 curves [(1, 1, 0), (3, 2, 1)] types 3 holes 23549 of 252506 observed 0.093261 main 3/32 direct False
+p 503 curves [(1, 1, 0), (3, 2, 1), (5, 3, 4)] types 6 holes 1518 of 252506 observed 0.006012 main 112307/17694720 direct False
+p 503 curves [(1, 1, 0), (-3, 2, 1)] types 3 holes 21296 of 252506 observed 0.084339 main 1/12 direct False
+p 503 curves [(3, 1, 0), (5, 1, 0), (15, 341, 0)] types 6 holes 1442 of 252506 observed 0.005711 guaranteed asymptotic lower bound 1/729 direct False
+p 29 curves [(1, 1, 0), (1, 1, 1), (1, 1, 2)] types 5 holes 20 of 812 observed 0.024631 main 1/32 direct True

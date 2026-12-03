@@ -1,0 +1,5 @@
+parameters {'k': 9, 'shared': 2, 'seed': 14, 'records': 4, 'targets': 2}
+sources 4 bands [3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 968, 3, 3, 4, 3, 3, 3, 4, 4, 3, 4, 5, 5, 102] points 1193 max_ordered 8 offered_and_uncovered_by_band [(0, 4, 0), (1, 6, 0), (2, 6, 0), (3, 6, 0), (12, 8, 0), (13, 8, 0), (14, 8, 0), (15, 8, 0), (16, 8, 0), (17, 8, 0), (18, 8, 0), (19, 8, 0), (20, 1936, 0)]
+t 1845486861193 d1 837851202908 d2 1054880212942 roots 1015 four_rows 29161 safe_single_roots 4 full_quartets 1 root_band_quartets_passing_3 192 min_four_row_hits_per_wrong_root 1
+example_wrong_low 804263241049 row 2986401214682 four_high_pairs [(1493200213748, 1493201000934), (1493200214505, 1493201000177), (1493200475891, 1493200738791), (1493200476648, 1493200738034)] fifth_pair (804263241049, 2182137973633)
+t 1845486732114 d1 837851232133 d2 1054880370164 roots 1015 four_rows 29161 safe_single_roots 4 full_quartets 1 root_band_quartets_passing_3 192 min_four_row_hits_per_wrong_root 1

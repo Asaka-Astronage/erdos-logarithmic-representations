@@ -1,0 +1,2 @@
+prefix through 243 old cap 9 new p 293 new points 70320 all distinct mixed sums 2601840
+uncovered open gap (468, 98831288583745) new target start 247078204228800 new window histogram from digit pairs {2: 39311, 3: 7224, 4: 39314}

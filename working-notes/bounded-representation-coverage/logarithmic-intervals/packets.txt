@@ -1,0 +1,2 @@
+p 13 digits 66 max modular 36 max mixed (one order) 3 max global 214 63 height masks
+p 17 digits 90 max modular 43 max mixed (one order) 3 max global 256 63 height masks

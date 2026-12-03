@@ -1,0 +1,4 @@
+row means and errors [(Fraction(43, 1), Fraction(3296, 1)), (Fraction(0, 1), Fraction(2896, 1))]
+fourth coefficients {(0, 0): Fraction(1701, 1)} error 665910
+total error 1799734 hole-average error 899867/10206
+deficit 609167/138883248 sufficient length 40204

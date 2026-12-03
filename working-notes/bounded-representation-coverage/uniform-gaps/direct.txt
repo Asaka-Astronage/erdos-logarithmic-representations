@@ -1,0 +1,3 @@
+cap <= 7 factor pairs 1260 direct with all colourings checked 662
+two-collision configurations: offset obstruction 532 ten actual ordered sums 236
+ternary boundary checked on 255 sets

@@ -1,0 +1,7 @@
+two-row all-subsets identities: 87376 sets; m=2..8
+p 11 m 968 points 107 cyclic peak 26 old [1, 3, 4, 8] u 491 first 38 cross 2 global peak 46 complete (968, 2903)
+p 17 m 2312 points 167 cyclic peak 28 old [1, 3, 4, 8] u 33 first 59 cross 2 global peak 52 complete (2312, 6935)
+p 29 m 6728 points 289 cyclic peak 30 old [1, 3, 4, 8] u 5 first 111 cross 2 global peak 64 complete (6728, 20183)
+p 43 m 14792 points 425 cyclic peak 32 old [1, 3, 4, 8] u 5 first 291 cross 2 global peak 60 complete (14792, 44375)
+p 71 m 40328 points 707 cyclic peak 32 old [1, 3, 4, 8] u 5 first 472 cross 2 global peak 60 complete (40328, 120983)
+signed-rotation intermediate inequalities: 55734

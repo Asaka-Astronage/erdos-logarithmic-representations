@@ -1,0 +1,7 @@
+shared=2 centers=34 unordered_band_pairs=595 row_multiplicities={1: 408, 2: 81, 4: 5, 5: 1} min_point_sum_center_distance=9 optional_new_unique_sums=35 special=[(4, 21), (5, 22), (6, 23), (7, 24), (20, 20)]
+shared=1 centers=34 unordered_band_pairs=595 row_multiplicities={1: 410, 2: 80, 4: 5, 5: 1} min_point_sum_center_distance=9 optional_new_unique_sums=35 special=[(4, 21), (5, 22), (6, 23), (7, 24), (20, 20)]
+q=4 line=4 exceptional_scalar_log=0 off_line_nonspecial=10 triples_per_residue=[1, 2] min_greedy_disjoint=1
+q=8 line=8 exceptional_scalar_log=0 off_line_nonspecial=54 triples_per_residue=[3, 4] min_greedy_disjoint=1
+q=16 line=16 exceptional_scalar_log=0 off_line_nonspecial=238 triples_per_residue=[7, 8] min_greedy_disjoint=2
+q=32 line=32 exceptional_scalar_log=0 off_line_nonspecial=990 triples_per_residue=[15, 16] min_greedy_disjoint=4
+q=64 line=64 exceptional_scalar_log=0 off_line_nonspecial=4030 triples_per_residue=[31, 32] min_greedy_disjoint=11

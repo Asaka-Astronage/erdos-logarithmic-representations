@@ -1,0 +1,21 @@
+GHHP K=4 N=55 unordered reps of n in [N/2,N]: 37 | with a negative summand: 0
+   min(x,y)/n in [0.00,0.05): 11
+   min(x,y)/n in [0.05,0.10): 3
+   min(x,y)/n in [0.10,0.20): 9
+   min(x,y)/n in [0.20,0.30): 3
+   min(x,y)/n in [0.30,0.40): 4
+   min(x,y)/n in [0.40,0.50): 7
+GHHP K=5 N=69 unordered reps of n in [N/2,N]: 45 | with a negative summand: 0
+   min(x,y)/n in [0.00,0.05): 9
+   min(x,y)/n in [0.05,0.10): 13
+   min(x,y)/n in [0.10,0.20): 8
+   min(x,y)/n in [0.20,0.30): 5
+   min(x,y)/n in [0.30,0.40): 5
+   min(x,y)/n in [0.40,0.50): 5
+restricted-Z K=3 c=4 N=19 unordered reps of n in [N/2,N]: 13 | with a negative summand: 4
+   min(x,y)/n in [0.00,0.05): 0
+   min(x,y)/n in [0.05,0.10): 0
+   min(x,y)/n in [0.10,0.20): 1
+   min(x,y)/n in [0.20,0.30): 3
+   min(x,y)/n in [0.30,0.40): 2
+   min(x,y)/n in [0.40,0.50): 3

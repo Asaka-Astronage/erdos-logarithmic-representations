@@ -1,0 +1,4 @@
+q=32 regular_slices_rank_counts=[(3, 6), (4, 20), (5, 1)] all_five_split=19 pattern_range=17,33
+q=64 regular_slices_rank_counts=[(3, 3), (4, 27), (5, 29)] all_five_split=110 pattern_range=102,130
+q=128 regular_slices_rank_counts=[(3, 1), (4, 39), (5, 83)] all_five_split=460 pattern_range=436,524
+q=256 regular_slices_rank_counts=[(3, 1), (4, 40), (5, 210)] all_five_split=1936 pattern_range=1904,2064
