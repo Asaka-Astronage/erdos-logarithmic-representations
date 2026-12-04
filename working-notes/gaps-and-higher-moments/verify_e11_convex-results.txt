@@ -1,0 +1,52 @@
+=== PART 1: Exact Rational Verification of Hesse-upgraded et_convex Sec 1 ===
+  K = 6 discriminant (8 - kappa0)^2 - 48 = -0.30319711 < 0 : True
+  b_k/k -> 3/4 (mu = 2*pi/3 in [2.09439510, 2.09439510]):
+    Q_26(2*pi_hi/3) = 0.03409471 > 0 : True  ==> K <= 26 IMPOSSIBLE! (limsup r >= 28)
+    Q_28(2*pi_lo/3) = -0.15469549 < 0 : True  ==> K = 28 allowed by variance test
+    Old (kappa=1): Q_24 > 0 (True), Q_26 < 0 (True) ==> old gave >= 26, NEW gives >= 28!
+
+  Slope table b_k / k -> c (alpha = c/2, mu = pi/(2c)):
+    c = 1/2 (0.500), mu=3.14159: old limsup r >=   6  -->  NEW (Hesse) >=   8
+    c = 2/3 (0.667), mu=2.35619: old limsup r >=  10  -->  NEW (Hesse) >=  10
+    c = 7/10 (0.700), mu=2.24399: old limsup r >=  12  -->  NEW (Hesse) >=  14
+    c = 3/4 (0.750), mu=2.09440: old limsup r >=  26  -->  NEW (Hesse) >=  28
+    c = 77/100 (0.770), mu=2.04000: old limsup r >=  54  -->  NEW (Hesse) >=  58
+    c = 78/100 (0.780), mu=2.01384: old limsup r >= 148  -->  NEW (Hesse) >= 162
+
+  Admissible intervals and flat-step lower bounds (valid WITHOUT assuming mu_t converges!):
+    K= 8 (R<= 9): m_-=2.43845->2.49598, m_+=6.56155->6.41031 | alpha in [0.12252, 0.31467] | flat (Z-J)/k >= 0.35582 -> 0.37067
+    K=10 (R<=11): m_-=2.29844->2.33276, m_+=8.70156->8.57352 | alpha in [0.09161, 0.33668] | flat (Z-J)/k >= 0.31658 -> 0.32664
+    K=12 (R<=13): m_-=2.22800->2.25278, m_+=10.77200->10.65351 | alpha in [0.07372, 0.34864] | flat (Z-J)/k >= 0.29497 -> 0.30273
+    K=14 (R<=15): m_-=2.18493->2.20440, m_+=12.81507->12.70189 | alpha in [0.06183, 0.35629] | flat (Z-J)/k >= 0.28108 -> 0.28743
+    K=16 (R<=17): m_-=2.15571->2.17177, m_+=14.84429->14.73452 | alpha in [0.05330, 0.36164] | flat (Z-J)/k >= 0.27133 -> 0.27672
+
+  EXACT RATIONAL CHECK K=8: Q_8(2.4959) = 0.00031459 > 0 ==> m_-(8; kappa0) > 2.4959
+    ==> limsup (Z(k)-J(k))/k >= 1 - pi_hi / 4.9918 = 0.37064933 > 0.37065 (old: 0.35582)
+  EXACT RATIONAL CHECK K=10: Q_10(2.331) = 0.01100554 > 0 ==> m_-(10; kappa0) > 2.331
+    ==> limsup (Z(k)-J(k))/k >= 0.32612770 (old: 0.31658091)
+
+  Hole Abel density at critical a_k ~ (pi/8) k^2 (mu = 2):
+    p_0 >= kappa0 / K = 1.0937128 / K  (strictly > 1/K; e.g. K=8 => p_0 >= 0.136714 vs 0.125)
+
+=== PART 2: Numerical Exploration — Strictly Convex Surplus S_B (EMPIRICAL, NOT PROOF) ===
+  Note: Strictly convex B subset [0, X] ALWAYS satisfies X >= m(m-1)/2, so m/sqrt(X) <= sqrt(2) = 1.41421...
+
+  m = 40 (total pairs m(m+1)/2 = 820, m^(4/3) = 136.8):
+    rho_target   X_max  best_X  best_S_B  S_B/pairs S_B/m^(4/3)
+          0.70    3265    3256        34     0.0415       0.249
+          0.90    1975    1946        61     0.0744       0.446
+          1.00    1600    1586        76     0.0927       0.556
+          1.10    1322    1309        98     0.1195       0.716
+          1.20    1111    1099       118     0.1439       0.863
+          1.30     946     940       143     0.1744       1.045
+          1.40     816     811       162     0.1976       1.184
+
+  m = 60 (total pairs m(m+1)/2 = 1830, m^(4/3) = 234.9):
+    rho_target   X_max  best_X  best_S_B  S_B/pairs S_B/m^(4/3)
+          0.70    7346    7346        87     0.0475       0.370
+          0.90    4444    4405       165     0.0902       0.702
+          1.00    3600    3576       201     0.1098       0.856
+          1.10    2975    2932       252     0.1377       1.073
+          1.20    2500    2465       302     0.1650       1.286
+          1.30    2130    2128       342     0.1869       1.456
+          1.40    1836    1833       411     0.2246       1.750

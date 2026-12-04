@@ -1,0 +1,4 @@
+cap 2: witness through 4, LRAT verified at 5
+cap 3: witness through 10, LRAT verified at 11
+cap 4: witness through 45, LRAT verified at 46
+cap 5: witness through 59, LRAT verified at 60

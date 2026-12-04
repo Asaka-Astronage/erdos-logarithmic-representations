@@ -1,0 +1,18 @@
+K=2 N=5 models=1 higher_models=0
+  L>=2 pairs=1/5..1/5 forced=1..1 majority=1..1 all_models=[4]
+  L>=3 pairs=0..0 forced=0..0 majority=0..0 all_models=[]
+  target incidence [(4, 1)]
+K=3 N=12 models=1 higher_models=0
+  L>=2 pairs=1/13..1/13 forced=1..1 majority=1..1 all_models=[12]
+  L>=3 pairs=0..0 forced=0..0 majority=0..0 all_models=[]
+  target incidence [(12, 1)]
+K=4 N=55 models=8 higher_models=0
+  L>=2 pairs=16/79..16/75 forced=7..8 majority=8..9 all_models=[12, 14, 22, 30, 38, 49, 50]
+  L>=3 pairs=15/158..1/10 forced=1..2 majority=2..3 all_models=[14]
+  L>=4 pairs=3/79..1/25 forced=0..1 majority=0..1 all_models=[]
+  target incidence [(14, 8), (52, 3)]
+K=5 N=69 models=29 higher_models=0
+  L>=2 pairs=97/224..131/185 forced=21..48 majority=23..49 all_models=[16, 32, 33, 35, 37, 40, 41, 48, 49, 50, 51, 64]
+  L>=4 pairs=11/76..54/185 forced=4..17 majority=4..20 all_models=[32, 33, 64]
+  L>=5 pairs=11/228..29/185 forced=0..8 majority=0..10 all_models=[]
+  target incidence [(16, 4), (30, 18), (32, 29), (33, 29), (34, 5), (36, 18), (37, 19), (38, 14), (41, 14), (48, 18), (49, 10), (50, 18), (52, 18), (54, 18), (64, 29), (65, 26), (66, 16), (67, 7), (68, 5), (69, 3)]

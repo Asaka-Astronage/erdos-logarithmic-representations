@@ -16,3 +16,5 @@ python3 -B carry_prefix.py 2,3,4,5 0,1,2,3,4,inf
 ~~~
 
 A separate greedy set covers the first 16,384 positive targets with 439 points. Its peak ordered multiplicity is 20 on the prefix. The minimum carry-run length among representations is tabulated by the target’s binary digit sum. Run `python3 -B carry_greedy.py 16384`. [Histogram](carry_greedy-results.txt)
+
+[Fixed-weight layers, short-carry representations and the Nešetřil–Serra comparison](short-carry-layers/README.md)

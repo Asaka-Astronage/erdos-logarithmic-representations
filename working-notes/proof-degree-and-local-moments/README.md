@@ -1,0 +1,13 @@
+# Polynomial calculus and finite moment relaxations for additive coverage
+
+For fixed $K\ge2$ the dynamic PC/PCR degree is at least $c_K M^{1/16}$ over the admissible prime fields $p>N+K+1$. Over the rationals the exponent is at least $\max\{1/16,1/(K+1)\}$. For $K=1$, $M\ge25$ and all $N\ge M$, degree four is excluded over the rationals and primes $p>N+2$. The proof uses the earlier Koszul exactness through the required degree. The finite-field checks sample one prime per size. [Degree proof](polynomial-calculus.md)
+
+For every fixed total degree $d\ge2$ the delayed coverage constraints admit compatible local distributions for all endpoints at a cap $K(d)\le1456d+1$. These give Sherali–Adams feasibility in the total-degree convention and Lasserre feasibility for the quadratic encoding at level $\lfloor d/2\rfloor$. The certified sufficient caps are 11 at degree 3, 17 at 4–5, 25 at 6–7 and 31 at 8. With start fixed to 1 there is also a finite cap depending on $d$. These are relaxation results. They give no integral basis or exact threshold at cap 8. [Proof, degree conventions and small certificates](local-moments.md) · [Exact moment tests](verify_e18_wall-results.txt)
+
+Grade C. Internal ChatGPT review accepted both degree statements and the fixed-start result, and accepted the delayed-start result with the qualifications in the proof. The three scripts were rerun. The small caps use rational certificates, while printed eigenvalues are numerical samples. There is no Lean proof. For context see Laurent on moment matrices, Schoenebeck on local distributions for CSPs and the earlier finite additive models. Priority for these extensions is unconfirmed. Run `python3 -B verify_e17_pc_and_rank.py`, `python3 -B verify_e17_k1.py` and `python3 -B verify_e18_wall.py` with NumPy and SciPy installed. [Earlier local relaxations](../../pairwise-local-relaxation/README.md)
+
+The earlier [all-endpoint characteristic-zero argument](earlier-degree-bound.md) and [two-degree Koszul argument](../polynomial-certificates/PROOF.md) are the proof dependencies for the dynamic degree bound.
+
+[Buss–Nordström on ordinary PC and PCR](https://jakobnordstrom.se/docs/publications/ProofComplexityChapter.pdf#page=42) · [Prior work on polynomial-calculus degree](https://eccc.weizmann.ac.il/report/1997/042/) · [Gottlieb’s inclusion matrices](https://www.math.purdue.edu/~gottlieb/Bibliography/5.pdf)
+
+The rank comparisons that call NumPy linear algebra are floating-point diagnostics. The general degree result uses the rank proof. Finite-field elimination is exact at the selected prime, and the small Poisson moment certificates use rational arithmetic.

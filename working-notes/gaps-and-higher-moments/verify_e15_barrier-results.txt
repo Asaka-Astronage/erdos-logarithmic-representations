@@ -1,0 +1,42 @@
+=== 1. Exact Phase-Average Identity Verification (Monte Carlo + Algebraic Check) ===
+  Test a=[1,2,3] via exact Z_7 phase average:
+    E|G|^2: exact=14.000000, formula=14.000000
+    E|G|^4: exact=294.000000, formula=294.000000
+    E|G|^6: exact=7292.000000, formula=7292.000000
+  ALL THREE PHASE-AVERAGE IDENTITIES VERIFIED TO 1e-10!
+
+=== 2. Explicit Log-Lattice Invariant Analytic Field for h = 2 and h = 3 ===
+  [Check h = 2] Log-lattice field (compare Hesse Sec 6.2 b_2 ~ 1.25015 at optimal Q):
+    Q =   2.0: b_2 = 1.889682, b_3 = 5.066004
+    Q =   4.0: b_2 = 1.779370, b_3 = 4.249797
+    Q =   8.0: b_2 = 1.669650, b_3 = 3.556020
+    Q =  12.0: b_2 = 1.607355, b_3 = 3.215217
+    Q =  16.0: b_2 = 1.565208, b_3 = 3.005788
+    Q =  20.0: b_2 = 1.534232, b_3 = 2.862277
+    Q =  30.0: b_2 = 1.482889, b_3 = 2.642969
+    Q =  50.0: b_2 = 1.429205, b_3 = 2.437537
+    Q = 100.0: b_2 = 1.378623, b_3 = 2.267219
+
+  [NEW h = 3] Log-lattice field G_Q(w) (b_1 = 1) + 0-mixture (tilde_b1 = 1, tilde_b2 = 2):
+         Q |       b_2       b_3 |  b_3/b_2^2 | 0-mix tilde_b3 (b_2=2)
+       1.5 |  1.951805  5.577651 |   1.464125 |               5.856501
+       2.0 |  1.917611  5.291818 |   1.439077 |               5.756306
+       3.0 |  1.869416  4.908450 |   1.404534 |               5.618137
+       5.0 |  1.808709  4.458035 |   1.362718 |               5.450873
+       8.0 |  1.753016  4.077018 |   1.326695 |               5.306780
+      12.0 |  1.705553  3.777101 |   1.298459 |               5.193837
+      20.0 |  1.647698  3.442518 |   1.268005 |               5.072021
+      40.0 |  1.575557  3.072069 |   1.237551 |               4.950203
+      80.0 |  1.514017  2.795902 |   1.219720 |               4.878882
+     150.0 |  1.469174  2.617785 |   1.212795 |               4.851180
+     300.0 |  1.432521  2.488098 |   1.212455 |               4.849819
+
+  >>> CONSTRUCTIVE h=3 UPPER BOUNDS (explicit invariant analytic field!):
+      Unconstrained b_1=1       : inf b_3 <= 2.488098 (at Q=300.00, b_2=1.432521)
+      Constrained b_1=1, b_2=2  : inf b_3 <= 4.849819 (at Q=300.00, base b_2=1.432521, b_3=2.488098)
+      (Compare Gaussian field: b_2=2, b_3=6.000000; SDP lower bound with b_2>=2: b_3 >= 4.000000!)
+
+  Translation & Scaling Invariance Check:
+    G_Q(w + i y) multiplies each i.i.d. uniform phase sigma_k by e^{-i y Q^{k+U}} in S^1 -> IDENTICAL LAW!
+    c^{1/6} G_Q(c w) shifts U -> (U + log_Q c) mod 1 (and relabels k) -> IDENTICAL LAW!
+    0-mixture tilde_G = sqrt(2/b_2) G_Q (prob b_2/2) or 0 (prob 1 - b_2/2) preserves BOTH invariances!

@@ -9,10 +9,10 @@ Let $N(R)$ be the greatest endpoint for which $0\in A\subseteq[0,N]$ represents 
 | 10 | 1,700 | 114 | 16 |
 | 12 | 4,385 | 180 | 12 |
 | 14 | 11,268 | 306 | 14 |
-| 16 | 29,778 | 531 | 16 |
+| 16 | 29,805 | 527 | 16 |
 | 18 | 77,833 | 887 | 18 |
 
-The two improved sets miss 11,269 and 77,834 respectively. Earlier witnesses for the same caps remain in the data file.
+The witnesses for caps 14, 16 and 18 miss 11,269, 29,806 and 77,834 respectively. Earlier witnesses for the same caps remain in the data file.
 
 Grade C finite records. SAT assignments or finite-set searches supplied the points. A direct count checked every covered integer, and a second pair-counting implementation verified the table at publication. Separate ChatGPT review and Lean formalization are unrecorded. There is no upper-bound certificate for these endpoints. Run `python3 verify.py` with assertions enabled. The SAT encoder takes the cap and endpoint as arguments. The prefix counter provides a smaller enumeration check.
 

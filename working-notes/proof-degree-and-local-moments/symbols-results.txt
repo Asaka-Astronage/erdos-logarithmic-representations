@@ -1,0 +1,6 @@
+map rank mod 101 : 5 2 5 1 5 1 Koszul 0 extra 4
+map rank mod 101 : 18 2 16 3 2448 2448 Koszul 0 extra 0
+map rank mod 101 : 18 2 16 4 9180 9176 Koszul 3 extra 1
+map rank mod 101 : 22 2 20 4 21945 21942 Koszul 3 extra 0
+map rank mod 101 : 20 3 18 2 570 570 Koszul 0 extra 0
+exact maximal off-diagonal absolute row sum 15 2 12 2 1

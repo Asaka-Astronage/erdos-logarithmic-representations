@@ -1,0 +1,15 @@
+=== 1. Exact F_p (p > N+2) syzygy verification for b=1 (M=7..14) and b=2 (M=10..16) ===
+[PASS] Exact F_p (p > N+2) verification for b=1, M in [7, 8, 9, 10, 11, 12, 13, 14], span 0..6: all 924 weight blocks have ZERO extra syzygies!
+[PASS] Exact F_p (p > N+2) verification for b=2, M in [10, 11, 12, 13, 14, 15, 16], span 0..4: all 1015 weight blocks have ZERO extra syzygies!
+
+=== 2. Positive & negative controls: Dynamic PC vs Static NS at degree 4 ===
+[PASS] Positive control (K=1, M=5, N=10, F_19): dim(NS)=320, dim(PC)=386, 1 in ideal=True
+[PASS] Negative control (K=1, M=10, N=12, F_17): dim(NS)=234 == dim(PC)=234, 1 in ideal=False
+[PASS] Negative control (K=1, M=11, N=13, F_19): dim(NS)=273 == dim(PC)=273, 1 in ideal=False
+
+=== 3. Exact dimension threshold M_dim(b) for K=1 top-degree syzygy map ===
+  b=1: dimension threshold M_dim(b) = 6  (asymptotic b^2/e = 0.37)
+  b=2: dimension threshold M_dim(b) = 10  (asymptotic b^2/e = 1.47)
+  b=3: dimension threshold M_dim(b) = 13  (asymptotic b^2/e = 3.31)
+  b=4: dimension threshold M_dim(b) = 17  (asymptotic b^2/e = 5.89)
+  b=5: dimension threshold M_dim(b) = 21  (asymptotic b^2/e = 9.20)

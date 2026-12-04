@@ -1,0 +1,7 @@
+# Consequences and limits of logarithmic moment inequalities
+
+For an asymptotic basis with successive gaps $b_k/k\to3/4$, the resulting lower bound on the limsup ordered representation count rises from 26 to 28. The weakly convex case yields a flat-gap count and a direct application of Bloom’s control inequality. The hole-density improvement needs a logarithmic block average. [Hypotheses and proof](gaps.md) · [Finite coefficient checks](verify_e11_convex-results.txt)
+
+For the third moment problem, the abstract Gaussian and logarithmic lattice examples survive mathematical review. Whole-circle convergence in the uncentered Bernoulli model and feasibility at $b_3=4$ in the stated SDP do not. The rational contradiction is $-1/18$. The lattice example has $b_3<4.84982$. [Construction and corrections](higher-moments.md) · [Numerical comparison](verify_e15_barrier-results.txt)
+
+The accepted conclusions and the withdrawn extensions are identified in the two notes after internal ChatGPT mathematical review. The source programs were rerun. For the gap constants the program uses rational arithmetic where indicated; the lattice experiment uses NumPy quadrature. The gap improvements carry grade C. The higher-moment investigation was closed after review, without a separate A/B/C grade. Neither has a Lean formalization. Reproduce with `python3 -B verify_e11_convex.py` and `python3 -B verify_e15_barrier.py`.

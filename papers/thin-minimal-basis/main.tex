@@ -1,0 +1,928 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hmargin=1.07in,top=0.95in,bottom=0.95in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A thin asymptotic basis with sublogarithmic representation function},
+  pdfauthor={Asaka Astronage}}
+\newtheorem*{mainthm}{Theorem L}
+\newtheorem*{thincor}{Corollary T}
+\newtheorem*{mincor}{Corollary M}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{prop}[lemma]{Proposition}
+\newcommand{\F}{\mathbb F}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\growth}{g}
+\newcommand{\code}[1]{\textnormal{\texttt{\detokenize{#1}}}}
+\title{A thin asymptotic basis with sublogarithmic\\ representation function}
+\author{Asaka Astronage}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We construct a set \(S\) of positive integers such that every sufficiently
+large \(n\) has between one and \(C\log n/\log\log n\) ordered representations
+as a sum of two elements of \(S\). The same set satisfies
+\(\#(S\cap[1,x])=O(\sqrt{x})\). This answers a question of Erd\H{o}s
+from 1956 for sums of two terms and disproves his proposed logarithmic
+lower bound from 1989. At each scale, a product of finite-field parabola
+constructions supplies all required sums. Vertical translations depending
+on the preceding coordinates control representations involving any earlier
+stage. A modification using a fixed set of digits gives a minimal
+asymptotic basis with both bounds. The pointwise bound and thinness for
+the original construction have been verified in Lean~4.
+\end{abstract}
+
+\section{Introduction}
+
+For \(A,B\subseteq\N=\{0,1,2,\ldots\}\), write
+\[
+ r_{A,B}(n)=\#\{(a,b)\in A\times B:a+b=n\},\qquad r_A(n)=r_{A,A}(n).
+\]
+We use the same notation in finite abelian groups. A diagonal pair counts
+once, and a pair of distinct summands counts in both orders. An
+\emph{asymptotic basis of order two} is a set \(A\) for which \(r_A(n)>0\)
+for every sufficiently large \(n\). Erd\H{o}s and Tur\'an conjectured that
+\(\limsup_{n\to\infty}r_A(n)=\infty\) for every such basis
+\cite[p.~215]{et}. This is Erd\H{o}s Problem~\#28 \cite{bloom}.
+
+Erd\H{o}s constructed a basis with \(r_A(n)=O(\log n)\) in 1954
+\cite{erdos54}. His probabilistic construction of 1956 gives
+\(r_A(n)\asymp\log n\) for every sufficiently large \(n\)
+\cite[p.~131, (6)]{erdos56}. On p.~132 he asked whether eventual
+coverage is compatible with \(o(\log n)\) representations, for sums of
+\(k\) terms. For fixed \(k\ge2\), Erd\H{o}s and Tetali later obtained
+two-sided logarithmic bounds counting representations
+\(a_1<\cdots<a_k\) \cite[Theorem~1]{tetali}. For \(k=2\),
+Kolountzakis gave a deterministic algorithm, polynomial in \(x\), to
+enumerate the elements up to \(x\) of a basis with two-sided logarithmic
+bounds \cite{kol}. Here we improve the upper bound for \(k=2\).
+
+\begin{mainthm}
+There exist a set \(S\subseteq\{1,2,\ldots\}\), a constant \(C>0\),
+and an integer \(n_0\) such that for every \(n\ge n_0\),
+\[
+               1\le r_S(n)\le C\,\frac{\log n}{\log\log n}.
+\]
+\end{mainthm}
+
+All logarithms are natural. We write \(g(x)=\log x/\log\log x\) for
+large \(x\), and \(A(x)=\#(A\cap[1,x])\) for a set of positive integers.
+Since \(0\le r_S(n)/\log n\le C/\log\log n\) eventually, this ratio tends
+to zero. This answers Erd\H{o}s's 1956 question in order two and gives
+a counterexample to the conjecture in \cite[p.~181, (2)]{erdos89} that
+the limsup of the ratio is positive for every basis. The original
+unboundedness conjecture remains open. Hesse proved the lower bound
+\(\limsup r_A(n)\ge8\) \cite{hesse}.
+
+Ruzsa's Problem~2.8 asks for
+positive constant multiples of \(g(n)\) as \emph{both} upper and lower
+bounds for all large \(n\) \cite[pp.~77--78]{ruzsa89}. Helm recorded the
+upper-bound question separately \cite[p.~10]{helm}.
+
+\begin{thincor}
+The same set \(S\) in Theorem~L can be chosen to satisfy
+\(S(x)=O(\sqrt{x})\).
+\end{thincor}
+
+Every asymptotic basis has \(A(x)^2\ge x-O(1)\), by counting the pairs
+needed for the sums up to \(x\). Thus Corollary~T attains the smallest
+possible order of growth for \(S(x)\). It also disproves the conjecture
+in \cite[p.~182, (10)]{erdos89} that every thin basis of order two has
+\(\limsup r_A(n)/\log n=\infty\), as well as the stronger suggestion (11)
+on the same page. In fact \(S(X)^2=O(X)\) bounds the total number of
+representations with sum at most \(X\), so this witness cannot satisfy a
+lower bound tending to infinity at every large integer.
+
+\begin{mincor}
+There exists a minimal asymptotic basis \(A\) of positive integers of
+order two for which \(A(x)=O(\sqrt{x})\) and \(r_A(n)=O(g(n))\) for all
+sufficiently large \(n\).
+\end{mincor}
+
+Minimality means that removing any one element destroys infinitely many
+sums. Nathanson constructed thin minimal bases of order two using binary
+expansions \cite{nath,nathsurvey}. Corollary~M adds the pointwise
+representation bound. We obtain \(A\) by modifying \(S\). Whether this
+particular \(S\) contains a minimal subbasis is a separate question.
+
+\paragraph{Finite-field constructions and pointwise bounds.}
+Ruzsa constructed a complete basis with bounded square mean of \(r_A\)
+using finite-field bases \cite{ruzsa90}. The planar ingredient we use
+is the three-parabola construction of Tang \cite[Lemma~2.3]{tang},
+who credits the sum bound to Chen \cite{chen}. Yang used the same curves, affine maps,
+digit corrections and a union of stages to obtain a thin complete basis
+with \(\sum_{n\le x}r_A(n)^4=O(x)\) and
+\(\max_{n\le x}r_A(n)\asymp x^{1/4}\)
+\cite[Theorem~1.1 and Lemma~3.1]{yang}. Jain, Pham, Sawhney and Zakharov
+used modular bases to give an explicit complete basis with
+\(r_A(n)\ll n^{c/\log\log n}\) \cite[Theorem~1.1]{jain}.
+Kuang and Wang obtained \(1\le r_A(n)\ll\log\log n\) on a set of density
+one \cite[Theorem~1.4]{kuang}. The quantifier in Theorem~L includes the
+exceptional targets that a density-one estimate may leave uncontrolled.
+
+A related two-set construction of Howe, Huffman, Kohlmeyer and Kruer
+gives additive complements \(A,B\) with \(a_i/b_i\to1\) and uniformly
+bounded \(r_{A,B}\) \cite[Theorem~1.1]{howe}. On passing to \(A\cup B\)
+one must also bound the self-sums of both sets. For a single basis,
+T\'afula's independent-inclusion model motivates a logarithmic lower
+bound \cite[Theorem~1.5 and Conjecture~1.6]{tafula}. Theorem~L gives a
+counterexample to the conjecture for the unweighted binary sum.
+
+\paragraph{How the maximum is controlled.}
+The two requirements on a new stage \(T\) are different. Its internal
+sums must cover a whole interval, whereas its sums with the union \(P\)
+of earlier stages must have small multiplicity. Estimating these earlier
+stages separately would introduce a growing number of terms. Translating \(T\) as a
+whole only translates the function \(r_{P,T}\) and leaves its maximum
+unchanged. Instead we use sixteen successive planes. Each pair of
+admissible prefixes can be extended to represent any prescribed next
+plane, whatever the vertical translations in that plane. We may therefore
+choose a different translation at each prefix while preserving coverage.
+After thirteen planes, a change of coordinates confines the remaining old
+points over each prefix to a line. At most six of them can survive the
+last three planes. A finite counting argument with this uniform bound
+gives the factor \(\log p/\log\log p\) at scale \(p\).
+
+Coverage within each stage is algebraic. The choices needed to bound mixed
+sums are proved to exist by averaging over finite sets. One may fix a
+stage deterministically by ordering the finitely many admissible choices
+and taking the first one that minimizes the maximum mixed count.
+Sections~\ref{sec:lift} and~\ref{sec:union} pass to positive integers.
+For Section~\ref{sec:min} it matters that every large integer has a
+representation with both summands comparable in size to their sum.
+
+\section{A basis in a product of planes}\label{sec:rows}
+Write \(K=\F_p\) and \(V_i=(K^2)^i\). A point of \(V_i\) will be called
+a word of length \(i\). For \(s\subset K\) and \(c\in K\) put
+\[
+                 \Gamma_c=\{(x,ax^2+c):x\in K,\ a\in s\}.
+\]
+
+\begin{lemma}\label{lem:rows}
+For every prime \(p\ge11\) one can choose at most three nonzero
+coefficients \(s\) so that for any \(c,c'\in K\) and \(v\in K^2\),
+\(1\le r_{\Gamma_c,\Gamma_{c'}}(v)\le18\). Each row \(\Gamma_c\) has
+at most \(3p\) points and meets any affine line in at most six points.
+\end{lemma}
+\begin{proof}
+There are \((p-1)/2>3\) nonsquares, so choose one, \(w\), outside
+\(\{-1,-3,-1/3\}\). Put \(A=1+w\),
+\(\theta=2w/A\), and \(s=\{1,w,\theta\}\). Every sum of two coefficients
+is nonzero. For the mixed sums involving \(\theta\), use
+\(1+\theta=(1+3w)/A\) and \(w+\theta=w(w+3)/A\).
+
+Fix the horizontal sum \(h\), subtract the two vertical shifts, and put
+\(m=wh^2/A\). The branches \(1,w\), with first horizontal coordinate
+\(wh/A+t\), give vertical sums \(m+At^2\). The two branches
+\(\theta,\theta\), with first horizontal coordinate \(h/2+At/2\), give
+\(m+wAt^2\). These exhaust \(K\) by the two square classes.
+For fixed coefficients \(a,b\), the equation for the first horizontal
+coordinate has leading coefficient \(a+b\ne0\) and at most two roots.
+This gives at most \(2\cdot3^2\) ordered representations. A vertical line
+meets each branch once, and substitution of a nonvertical line gives a
+quadratic with nonzero leading coefficient. Summing over branches gives
+the line bound. Counting the choices of \(x\) and \(a\) gives the size bound.
+\end{proof}
+
+Multiplying these three coefficients by \(1+w\) gives
+\(\{1+w,w(1+w),2w\}\), Tang's normalization \cite[Lemma~2.3]{tang}.
+Multiplying them by \(1+1/w\) gives Yang's
+\(\{1+1/w,1+w,2\}\) \cite[Lemma~3.1]{yang}. The elementary quadratic count above suffices for both the multiplicity
+bound and the line-intersection bound.
+
+Fix \(s\) as in Lemma~\ref{lem:rows} and write \(\pi_i z\) for the first
+\(i\) planes of \(z\).
+Here \(d\) is the number of planes. A table consists of functions \(F_i:V_i\to K\) for \(0\le i<d\).
+With plane indices starting at zero, let
+\[
+       T(F)=\{z\in V_d:z_i\in\Gamma_{F_i(\pi_i z)}\ (0\le i<d)\}.
+\]
+\begin{lemma}\label{lem:paths}
+For any two such tables \(F,H\) and all \(v\in V_d\),
+\(1\le r_{T(F),T(H)}(v)\le18^d\). Any affine line meets \(T(F)\)
+in at most six points.
+\end{lemma}
+\begin{proof}
+The empty pair of prefixes gives one representation at depth zero.
+Once a pair of prefixes represents \(\pi_i v\), both vertical shifts
+in plane \(i\) are fixed. Lemma~\ref{lem:rows} gives between one and
+eighteen extensions for the specified plane sum. Induction gives both
+bounds. On a line with nonzero direction take the first plane where the
+direction is nonzero. The preceding prefix is constant, so the shift
+in this plane is fixed. The projection of the line onto this plane is
+injective and Lemma~\ref{lem:rows} bounds the intersection there.
+A constant parametrization accounts for at most one point.
+\end{proof}
+
+\section{Choosing coordinates for the old points}
+For a fixed target \(v\), a point of the new set can be paired with an
+old point precisely when it belongs to \(v-D\). We seek coordinates in
+which all these reflected translates have small fibers over short
+prefixes and lie on lines over long prefixes. Both properties follow
+from collision counts for \(D\) itself.
+Now fix \(d=16\), \(V=V_{16}\), a positive integer \(A\), and
+\(D\subseteq V\) with \(w=\card D\le Ap^{16}\). For a linear map
+\(G:V\to V\), let \(m_i(q)=\#\{a\in D:\pi_i Ga=q\}\) and define
+\[
+ E_i(G)=\sum_{q\in V_i}(m_i(q)-w/p^{2i})^2.
+\]
+Let \(J_i(G)\) count ordered triples \((a,b,c)\in D^3\) with
+\(b-a,c-a\) linearly independent and all three projected images equal.
+
+\begin{lemma}\label{lem:moments}
+If \(p>38\), some \(G\in\operatorname{GL}(V)\) satisfies
+\[
+ E_4(G)\le 19Ap^{16},\qquad
+ J_i(G)\le 19(Ap^{16})^3/p^{4i}\quad(0\le i\le16).
+\]
+\end{lemma}
+\begin{proof}
+Average over all linear endomorphisms. For nonzero \(x\), the evaluation
+\(G\mapsto \pi_i Gx\) is onto \(V_i\). For independent \(x,y\), their
+joint evaluation is onto \(V_i^2\). Indeed one lifts the prescribed values
+and extends the assignment on a basis. These are additive homomorphisms
+with equal-size fibers. The respective zero probabilities are \(p^{-2i}\)
+and \(p^{-4i}\). Expanding \(E_i\) gives the number of ordered collisions
+(including the diagonal) minus \(w^2/p^{2i}\). The expected number of collisions is \(w+w(w-1)p^{-2i}\), so
+\(\E E_i=w(1-p^{-2i})\le w\). Summing the two-vector probability over the eligible
+triples gives \(\E J_i\le w^3/p^{4i}\). At full depth the one-vector
+count also gives \(\E\card{\ker G}=1+(p^{32}-1)/p^{32}\le2\).
+
+Kernel size, \(E_4\), and the seventeen \(J_i\) give nineteen
+nonnegative tests. Divide each by its positive budget \(2\), \(Ap^{16}\),
+or \((Ap^{16})^3/p^{4i}\), respectively. The sum has mean at most
+nineteen, so one map satisfies every budget with multiplier nineteen.
+Its kernel has at most \(38\) elements. Any nonzero kernel vector would
+have \(p\) distinct scalar multiples there. Thus this map is invertible.
+\end{proof}
+
+\begin{lemma}\label{lem:coords}
+If \(p>40A+38\), there are \(G\in\operatorname{GL}(V)\) and \(B=40A\)
+with the following properties.
+\begin{enumerate}
+\item Every depth-four fiber has size at most \(Bp^8\).
+\item At any depth \(0\le i\le16\), if \(e\ge1\) is an integer and
+\(4i+3e\ge48\), every fiber has size at most \(Bp^e\).
+\item Every fiber of \(a\mapsto\pi_{13}Ga\) on \(D\) lies in an affine line
+(allowing a single point or the empty set).
+\end{enumerate}
+The same size and line bounds hold for the prefix fibers of
+\(W_v=G(v-D)\), simultaneously for every \(v\in V\).
+\end{lemma}
+\begin{proof}
+Use Lemma~\ref{lem:moments}. At depth four, each multiplicity is at most
+\(w/p^8+\sqrt{19Ap^{16}}\le Bp^8\).
+In a fiber of size \(m>p\), each of the \(m(m-1)\) ordered pairs of
+distinct points determines a line containing at most \(p\) points.
+The fiber therefore contributes at least \(m(m-1)(m-p)\) noncollinear
+ordered triples.
+Set \(b=20Ap^e\ge p\). Under the exponent condition \(J_i\le b^3\),
+whereas \(m>2b\) would give more than \(b^3\) triples from this fiber
+alone. At depth thirteen \(J_{13}\le19A^3/p^4<1\).
+If a fiber has two distinct points, every other point therefore belongs
+to their line. Finally \(a\mapsto G(v-a)\) maps the fiber
+\(\pi_i Ga=\pi_i Gv-q\) bijectively onto the fiber with prefix \(q\)
+in \(W_v\), carrying lines to lines.
+\end{proof}
+
+\section{One table for all targets}
+Fix the slopes from Lemma~\ref{lem:rows} and coordinates from
+Lemma~\ref{lem:coords}. Write \(N_l(v;F)\) for the number of points of
+\(W_v\) that pass the first \(l\) conditions of \(T(F)\). Points with a
+common prefix still count separately. In constructing planes
+\(l,\ldots,l+k-1\), assign each prefix \(q\in V_l\) one vector of shifts
+\(a_q\in K^k\). All continuations of \(q\) use its \(j\)-th shift in
+plane \(l+j\). This gives a table of the required triangular form.
+
+\begin{lemma}\label{lem:block}
+Fix the first \(l\) conditions and a block of length \(k\), with
+\(l+k\le16\). For each \(v,q,a\), let \(Y_{v,q}(a)\) count points of
+\(W_v\) with prefix \(q\) that pass both the previous conditions and the
+block with shifts \(a\). Suppose \(Y_{v,q}(a)\le b\), where \(b>0\).
+If \(N_l(v;F)(\card{s}/p)^k\le\mu\) for every \(v\), and real numbers \(t\ge0\) and \(z\)
+satisfy
+\begin{equation}\label{eq:budget}
+       p^{32}\exp\!\left(\frac{(e^t-1)\mu-tz}{b}\right)<1 ,
+\end{equation}
+then there is a single block extension with \(N_{l+k}(v)<z\) for every \(v\).
+\end{lemma}
+\begin{proof}
+Choose the \(a_q\) independently and uniformly. For a given point, each
+plane \((x,y)\) allows at most \(\card{s}\) shifts, namely \(y-ux^2\) with
+\(u\in s\). Hence at most \(\card{s}^k\) shift vectors accept the point.
+Summing over previously surviving points gives
+\(\sum_q\E Y_{v,q}(a_q)\le N_l(v;F)(\card s/p)^k\le\mu\).
+Partition by the starting prefix to get \(N_{l+k}(v)=\sum_qY_{v,q}(a_q)\).
+
+For \(0\le y\le b\), convexity gives
+\(e^{ty/b}\le1+(e^t-1)y/b\). Multiply the resulting bounds on the row
+means, using independence across \(q\) and \(1+u\le e^u\). For fixed
+\(v\) this gives \(\E e^{tN_{l+k}(v)/b}\le e^{(e^t-1)\mu/b}\).
+On the event \(N_{l+k}(v)\ge z\) the exponential is at least \(e^{tz/b}\).
+The sum of these tail bounds over the \(p^{32}\) targets is strictly below
+one by \eqref{eq:budget}. The same table consequently works for every target.
+All probabilities here are normalized counts on a finite product.
+\end{proof}
+
+\begin{lemma}\label{lem:prefix}
+For \(p>4096\), one table \(F\) satisfies \(N_{13}(v;F)\le C_{13}p^3\)
+for all \(v\). Here \(C_{13}\) depends only on \(B\).
+\end{lemma}
+\begin{proof}
+Give the first four planes zero shifts. There are at most \((3p)^4\)
+accepted prefixes, each with at most \(Bp^8\) points by
+Lemma~\ref{lem:coords}. Thus \(N_4\le81Bp^{12}\), uniformly in \(v\).
+
+For the induction, the first column below specifies a block. The exponent
+\(e\) gives the parent fiber bound \(Bp^e\) at its \emph{starting} depth.
+The last two columns are the exponents in the bounds on the numbers of
+surviving points at the two ends.
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+depths \(l\to l+k\) & \(e\) & input \(k+e+1\) & output \(e+1\)\\
+\midrule
+\(4\to7\)   & 8 & 12 & 9\\
+\(7\to8\)   & 7 & 9  & 8\\
+\(8\to9\)   & 6 & 8  & 7\\
+\(9\to11\)  & 4 & 7  & 5\\
+\(11\to13\) & 2 & 5  & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first fiber bound is the depth-four estimate. For the other four,
+\(4l+3e\ge48\), so Lemma~\ref{lem:coords} applies to every \(W_v\).
+Each row contributes at most \(b=Bp^e\), even before the new constraints
+are imposed. An input bound \(Cp^{k+e+1}\) gives the mean budget
+\(\mu=C3^kp^{e+1}\) by Lemma~\ref{lem:block}. Set \(t=1\) and
+\(z=(2C3^k+B)p^{e+1}\). Since \(\exp(1)-1<2\), the exponent in
+\eqref{eq:budget} is at most \(-p\), and \(p^{32}e^{-p}<1\) for
+\(p>4096\). This gives the next uniform bound with coefficient
+\(2C3^k+B\). Each step fixes its block before choosing the next one.
+The last line gives the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:terminal}
+Under the preceding hypotheses, one completion through depth sixteen
+satisfies \(N_{16}(v)\le C_A\growth(p)\) simultaneously for all \(v\).
+\end{lemma}
+\begin{proof}
+Keep the first thirteen planes from Lemma~\ref{lem:prefix}. For each
+\(q\in V_{13}\) and each choice of three shifts, its surviving points lie
+in one line by Lemma~\ref{lem:coords}. Extending the fixed table with
+these same three shifts over every depth-thirteen prefix gives a complete
+triangular table containing all the row's surviving points. By Lemma~\ref{lem:paths} the row
+therefore contributes at most six. Only the shifts at different starting prefixes are chosen independently.
+Summed over all prefixes, the mean contributions are bounded by
+\(\mu=C_{13}p^3(3/p)^3=27C_{13}\).
+Take \(b=6,\ t=\log\log p,\ z=(\mu+204)\log p/t\) in
+Lemma~\ref{lem:block}. As \(e^t=\log p\), the left side of
+\eqref{eq:budget} equals
+\[
+            p^{32}\exp\bigl((-204\log p-\mu)/6\bigr)
+                    =p^{-2}e^{-\mu/6}<1 .
+\]
+This proves the assertion with \(C_A=\mu+204\), since \(B=40A\).
+\end{proof}
+
+\begin{prop}\label{prop:finite}
+For every real \(C_0\) there are \(C>0\) and a threshold \(p_\star\), both
+depending only on \(C_0\), such that for each prime \(p\ge p_\star\) and
+every \(D\subseteq V\) of size at most \(C_0p^{16}\), there is a
+set \(U\subseteq V\) with \(U+U=V\) and, for all \(v\in V\),
+\[
+                1\le r_{U,U}(v)\le 18^{16},
+           \qquad r_{D,U}(v)\le C\growth(p).
+\]
+\end{prop}
+\begin{proof}
+Choose an integer \(A\ge\max(1,C_0)\) before \(p,D\), and take \(p\)
+above both thresholds in Lemmas~\ref{lem:coords} and~\ref{lem:prefix}.
+For the \(G,F\) just constructed set \(U=G^{-1}T(F)\). Applying \(G\)
+to both summands gives \(r_{U,U}(v)=r_{T(F),T(F)}(Gv)\), bounded above
+and below by Lemma~\ref{lem:paths}. In particular \(U+U=V\).
+The bijection \(a\mapsto G(v-a)\) from \(D\) to \(W_v\) restricts to a
+bijection from the admissible first summands onto \(W_v\cap T(F)\).
+Thus \(r_{D,U}(v)=N_{16}(v)\), to which Lemma~\ref{lem:terminal} applies.
+
+\end{proof}
+
+\section{From words to a stage of positive integers}\label{sec:lift}
+Let \(M=p^{32}\), write \(\bar n\) for reduction modulo \(M\), and
+flatten a word into digits \(x_0,\ldots,x_{31}\) by listing its sixteen
+horizontal coordinates first, then its sixteen vertical coordinates.
+With \([x_i]_p\in[0,p)\) the standard representative, put
+\[
+ E(x)=\sum_{i=0}^{31}[x_i]_p p^i \pmod M,\qquad
+ H=\left\{\sum_{i=0}^{31}\epsilon_i p^{i+1}\pmod M:
+                         \epsilon_i\in\{0,1\}\right\}.
+\]
+The base-\(p\) expansion makes \(E:V\to\Z/M\Z\) a bijection.
+The error in additivity is controlled by \(H\), which contains zero
+and has size at most \(h=2^{32}\).
+
+\begin{lemma}\label{lem:digits}
+For any \(x,y\in V\) there is \(h_0\in H\) with
+\(E(x)+E(y)=E(x+y)+h_0\). For \(C_U=E(U)-H\), the identity \(U+U=V\)
+implies \(C_U+C_U=\Z/M\Z\). More generally, for correction sets
+\(L_0,R_0\subseteq\Z/M\Z\) and a bound \(r_{D,U}(v)\le K_0\) for every \(v\),
+\[
+       r_{E(D)-L_0,\,E(U)-R_0}(t)
+                    \le |L_0|\,|R_0|\,|H|\,K_0 .
+\]
+\end{lemma}
+\begin{proof}
+For each digit take the quotient and remainder of \([x_i]_p+[y_i]_p\)
+on division by \(p\). The quotient is zero or one and the remainder
+represents \((x+y)_i\). Summing with weights \(p^i\) proves the identity.
+The top overflow contributes zero modulo \(M\). Given \(t=E(x+y)\) with
+\(x,y\in U\), write it as \((E(x)-0)+(E(y)-h_0)\).
+For the count, fix \(\ell\in L_0,\rho\in R_0,h_0\in H\).
+A representation \(t=(E(x)-\ell)+(E(y)-\rho)\) having this overflow
+satisfies \(x+y=E^{-1}(t+\ell+\rho-h_0)\). This fixes a group target.
+At most \(K_0\) choices of \(x\) can occur, and each yields just one
+first residue \(E(x)-\ell\). Taking the union over the three choices
+proves the inequality even when a residue admits several corrections.
+\end{proof}
+
+For any set of residues \(C\) and integer \(L\ge0\), put
+\[
+ T_L(C)=\{jM+[c]_M:1\le j\le L+1,\ c\in C\}.
+\]
+This set consists of the integers in \([M,(L+2)M)\) whose residue lies in \(C\).
+\begin{lemma}\label{lem:lift}
+If \(C+C=\Z/M\Z\), then \(T_L(C)+T_L(C)\) contains all integers in
+\([3M,(2L+3)M)\). Moreover, let finite sets \(P,T\subseteq\N\) reduce
+into \(R,C\) respectively. If \(a<KM\) for every \(a\in P\), where
+\(K\) is a nonnegative integer, then for all \(n\)
+\[
+                   r_{P,T}(n)\le K r_{R,C}(\bar n).
+\]
+\end{lemma}
+\begin{proof}
+Given \(n\) in the displayed interval, choose \(c,d\in C\) with
+\(c+d=\bar n\). Their representatives sum to
+\([\,\bar n\,]_M+uM\), \(u\in\{0,1\}\). The quotient still required is
+\(\lfloor n/M\rfloor-u\in[2,2L+2]\), a sum of two integers from
+\([1,L+1]\). This gives two actual summands in \(T_L(C)\).
+For the second assertion, each admissible first residue for \(\bar n\)
+has at most \(K\) representatives in \([0,KM)\). For each such first
+integer \(a\), the second must be \(n-a\).
+\end{proof}
+
+\begin{prop}\label{prop:stage}
+Fix \(L=16\cdot8^{32}\) and put \(J=(L+1)h18^8\),
+\(H_s=(L+2)h^3 18^{16}\), \(H_m=(L+2)h^2\). There are \(C>0,p_\star\)
+such that for every prime \(p\ge p_\star\) and finite old set
+\(P\subseteq[0,(L+2)M)\cap\N\) with \(\card P\le Jp^{16}\),
+one can choose a stage \(T\) satisfying
+\[
+\begin{gathered}
+ |T|\le Jp^{16},\qquad T\subseteq[M,(L+2)M),\qquad
+ [3M,(2L+3)M)\cap\N\subseteq T+T,\\
+ r_{T,T}(n)\le H_s,\qquad r_{P,T}(n)\le H_m C\growth(p)\quad(n\in\N).
+\end{gathered}
+\]
+\end{prop}
+\begin{proof}
+Reduce \(P\) to its set \(R\) of distinct residues, and take
+\(D=E^{-1}(R)\). Then \(\card D\le\card P\). Apply
+Proposition~\ref{prop:finite} with \(C_0=J\) and set \(T=T_L(C_U)\).
+Counting \(U^2\) by its sum gives \(|U|^2=\sum_v r_{U,U}(v)
+\le p^{32}18^{16}\). Thus \(|T|\le(L+1)|H||U|\le Jp^{16}\).
+The location follows from the definition, and coverage follows from
+Lemmas~\ref{lem:digits} and~\ref{lem:lift}.
+For self-sums use \(L_0=R_0=H\) in Lemma~\ref{lem:digits}, with
+both sets of words equal to \(U\). For mixed sums use \(L_0=\{0\}\),
+\(R_0=H\), and the bound for \(D,U\). These give respective modular
+bounds \(h^3 18^{16}\) and \(h^2 C\growth(p)\).
+Lemma~\ref{lem:lift} with \(K=L+2\) converts both to integer bounds.
+In particular, reducing \(P\) to distinct residues has caused no loss
+of control over the multiplicities of its integer representatives.
+\end{proof}
+
+\section{Choosing the stages and counting their union}\label{sec:union}
+\begin{lemma}\label{lem:sequence}
+There exist primes \(p_k\ge64\), finite sets \(T_k\subseteq\N\)
+(\(k\ge0\)), and one \(C>0\) such that
+\(2p_k\le p_{k+1}\le8p_k\). At every \(k\), the five conclusions of
+Proposition~\ref{prop:stage} hold for \(T=T_k\), \(p=p_k\), and
+\(P=P_k:=\bigcup_{i<k}T_i\).
+\end{lemma}
+\begin{proof}
+Choose an integer \(b\ge\max(p_\star,64)\). By Bertrand's postulate choose
+\(b4^k<p_k\le2b4^k\), which gives both adjacent ratio bounds.
+Start with \(P_0=\varnothing\). The inductive assertions are
+\[
+        |P_k|\le Jp_k^{16},\qquad a<(L+2)p_k^{32}\quad(a\in P_k).
+\]
+They permit the choice of \(T_k\) by Proposition~\ref{prop:stage}. For
+\(P_{k+1}=P_k\cup T_k\), the size is at most \(2Jp_k^{16}\le Jp_{k+1}^{16}\).
+Its elements satisfy the new location bound by monotonicity of the scales.
+Recursion now gives the entire sequence with the same \(C\).
+\end{proof}
+
+Put \(M_k=p_k^{32}\), \(R=2(L+2)\), and \(S=\bigcup_{k\ge0}T_k\).
+Call \(k\) active for \(n\) if \(M_k\le n<R M_k\).
+\begin{lemma}\label{lem:active}
+Every \(n\ge3M_0\) belongs to \(S+S\).
+If \(a\in T_k\) and \(b\in P_k\cup T_k\), then \(k\) is active for \(a+b\).
+There are at most \(R\) active indices for any \(n\).
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:sequence}, the scales at least double and
+\(3M_{k+1}\le3\cdot8^{32}M_k\le(2L+3)M_k\).
+For \(n\ge3M_0\), take the largest \(k\) with \(3M_k\le n\).
+Then \(n<3M_{k+1}\le(2L+3)M_k\), so the coverage interval at \(k\)
+contains \(n\). For the second assertion, \(a\ge M_k\) and both
+\(a,b\) are less than \((L+2)M_k\). For the last assertion, if the
+active set is nonempty, let \(m\) be its least index. Doubling yields
+\(M_{m+j}\ge(j+1)M_m\) by induction. For \(m+j\) active we have
+\((j+1)M_m\le n<RM_m\), so \(j<R\). This bounds the number of indices.
+\end{proof}
+
+\begin{lemma}\label{lem:union}
+For the sequence of Lemma~\ref{lem:sequence} and every \(n\ge64\),
+\[
+                r_S(n)\le R(H_s+2H_m C)\growth(n).
+\]
+\end{lemma}
+\begin{proof}
+For a pair \((a,b)\) with sum \(n\), choose indices containing its two
+summands and take their maximum \(k\). When the indices agree the pair
+is counted by \(r_{T_k,T_k}\). When they differ, the smaller index
+contributes an element of \(P_k\), and either orientation is possible.
+Lemma~\ref{lem:active} gives the finite upper bound
+\[
+     r_S(n)\le \sum_{k\ {\rm active}}
+               \bigl(r_{T_k,T_k}(n)+2r_{P_k,T_k}(n)\bigr).
+\]
+The union bound allows overlap between stages. For an active index
+\(64\le p_k\le M_k\le n\). On \([64,\infty)\), \(\growth\) is increasing
+and at least one. Indeed, for \(u=\log x>e\), the derivative of \(u/\log u\)
+is positive and \(\log u\le u\).
+Insert the stage bounds and sum over at most \(R\) indices.
+\end{proof}
+
+\begin{proof}[Proof of Theorem L]
+Take \(S\) from Lemma~\ref{lem:sequence}. Each member is at least one
+by its stage location. Lemma~\ref{lem:active} gives coverage from \(3M_0\)
+on, while Lemma~\ref{lem:union} gives the stated upper bound from \(64\)
+on, with a positive constant. Taking the larger threshold proves the theorem.
+\end{proof}
+
+\begin{proof}[Proof of Corollary T]
+If \(x<M_0\), then \(S(x)=0\). Otherwise take \(k\) largest with
+\(M_k\le x\). Only stages \(0,\ldots,k\) can contribute. Since
+\(p_{i+1}\ge2p_i\),
+\[
+ S(x)\le J\sum_{i=0}^k p_i^{16}
+       \le \frac{Jp_k^{16}}{1-2^{-16}}\le 2J\sqrt{x}.
+\]
+This estimate concerns the very union used in the proof of Theorem~L.
+\end{proof}
+
+We record one further consequence of the coverage intervals. Put
+\(\eta=(2L+3)^{-1}\). For every \(n\ge3M_0\) there is a representation
+\begin{equation}\label{eq:balanced}
+ n=x+y,\qquad x,y\in S,\qquad \min(x,y)\ge\eta n .
+\end{equation}
+Indeed, the proof of Lemma~\ref{lem:active} chooses one stage \(T_k\)
+with \(n<(2L+3)M_k\). Both summands from that stage are at least \(M_k\).
+
+\section{A minimal basis with the same bounds}\label{sec:min}
+
+Write \(u_S(n)\) for the number of representations \(n=x+y\) with
+\(x\le y\) in \(S\). Thus
+\(r_S(n)=2u_S(n)-\mathbf{1}_{\{n=2s\text{ for some }s\in S\}}\).
+Erd\H{o}s and Nathanson \cite[Theorem~2]{en79} proved that
+\(u_S(n)>c\log n\) for all sufficiently large \(n\), with
+\(c>1/\log(4/3)\), suffices for \(S\) to contain a minimal basis.
+Larsen and Larsen \cite[Theorem~1]{ll} constructed a basis with no
+minimal subbasis despite \(u_S(n)>\varepsilon\log n\) for some
+\(\varepsilon>0\) and all large \(n\). Larsen \cite[Theorem~1]{larsen}
+realized all eight combinations of divergence of the representation
+function, decomposition into two disjoint bases, and existence of a
+minimal subbasis. Fang \cite{fang} constructed a minimal basis with a
+unique unordered representation at \(2\cdot36^k+1\) for \(k\ge3\) and
+\(\gg\sqrt n\) representations at all other sufficiently large \(n\).
+Here we need a small upper bound at every target.
+
+Erd\H{o}s and Nathanson \cite[proof of Theorem~1]{en89} and Larsen
+\cite[\S3.2]{larsen} use recurring unique representations to force
+individual elements into a minimal basis. For each \(s\in S\) we will keep several integers \(qs+d\), where \(q\)
+is fixed and \(d\) is a small signed digit. At a sparse sequence of
+values \(m\), we assign the digits to rule out every background
+representation of \(qm\). For the earlier element \(a\) prescribed at this stage, we
+adjoin \(qm-a\), making \(a+(qm-a)\) the unique unordered representation.
+Repeating this for each \(a\) makes it indispensable. The issue is to preserve
+coverage between these targets. Equation~\eqref{eq:balanced} is used
+at precisely this step.
+
+\subsection{Digit sets with prescribed zero sums}
+
+\begin{lemma}\label{lem:digits-min}
+Fix \(K\ge1\). Label \(2K\) types by \(1,\ldots,2K\) and add a type
+\(*\). Call \(\{2j-1,2j\}\), \(1\le j\le K\), the forbidden pairs.
+There are an integer \(B\ge1\) and digit sets \(D_i\subseteq
+D_*\subseteq[-B,B]\cap\Z\) such that every \(D_i+D_j\) contains
+all nonzero integers of \([-B,B]\), and \(0\in D_i+D_j\) exactly when
+\(\{i,j\}\) is not forbidden. These statements include equal types.
+\end{lemma}
+
+\begin{proof}
+There are \(R=\binom{2K+1}{2}-K=2K^2\) allowed unordered pairs of
+numbered types, including repeated types. Assign each such pair
+\(i\le j\) its own positive integer \(s\in[1,R]\). Reserve \(+s\) for
+\(D_i\) and \(-s\) for \(D_j\). In particular each numbered type gets
+both signs of one private magnitude.
+
+For each magnitude in \([R+1,B]\) choose one sign independently and
+uniformly, and let \(P\) consist of the signed digits so obtained.
+For \(0<|t|\le B\) there are \(2B+1-|t|\ge B+1\) ordered pairs
+\(a+b=t\) in \([-B,B]\). Discard those with \(|a|\le R\) or \(|b|\le R\),
+and the possible diagonal. At least \(B-4R-2\) ordered pairs remain.
+Each has \(|a|\ne|b|\), since \(t\ne0\). Regard each remaining
+\emph{unordered} pair as an edge on its two magnitudes. Each magnitude
+has degree at most two, since each of its two signs determines at most
+one partner. Greedily selecting an edge removes at most three edges
+including itself. We obtain a matching of size at least
+\(J_0=\lfloor(B-4R-2)/6\rfloor\). The events that the required signs
+are selected on its different edges are independent, each of probability
+\(1/4\). Thus the chance that a particular \(t\) is missed by \(P+P\)
+is at most \((3/4)^{J_0}\). Choose \(B\) so large that
+\(2B(3/4)^{J_0}<1\). Some \(P+P\) then contains every required nonzero
+digit, and it omits zero because \(P\) uses only one sign per magnitude.
+
+Adjoin \(P\) to the reserved digits of each numbered type and take
+\(D_*=\bigcup_{i=1}^{2K}D_i\). A zero sum can come only from opposite
+reserved digits of the same magnitude. Among numbered types this gives
+exactly the allowed pairs. The private magnitude of each type supplies
+a zero sum with \(D_*\), and \(D_*+D_*\) also contains zero.
+\end{proof}
+
+\subsection{Choosing and protecting the witness sums}
+
+Take \(C_0\ge1\) with \(S(x)\le C_0\sqrt{x}\), and fix an integer
+\(K\ge8C_0^2\). We shall use the preceding lemma with this one \(K\)
+at every stage. For any fixed integer \(F\ge1\), there are arbitrarily
+large integers \(m\) with
+\begin{equation}\label{eq:witness}
+ 1\le u_S(m)\le K,\qquad m\notin S+\{1,\ldots,F\},\qquad
+ m\notin\{2s:s\in S\}.
+\end{equation}
+Indeed, \(\sum_{X\le m\le2X}u_S(m)\le S(2X)^2\le2C_0^2X\).
+At most \(X/4\) candidates have \(u_S(m)>K\). The last two exclusions
+cost at most \((F+1)S(2X)=O_F(\sqrt X)\) more. All sufficiently large
+candidates already lie in \(S+S\).
+
+Set \(q=2B+1\). Every integer has a unique expression \(qx+d\) with
+\(-B\le d\le B\), and in the construction every such \(x\), called the
+quotient, will be positive. A pair of these integers can sum to \(qm\)
+only if the quotients sum to \(m\) and the digits sum to zero, since the
+absolute digit sum is less than \(q\).
+
+Choose an initial cutoff \(T\ge2\) large enough to contain a point of
+\(S\). Give every \(s\in S\cap[1,T]\) the ordinary type \(*\). Whenever
+\(s\) receives type \(j\), include all the \emph{background} elements
+\(qs+D_j\). At the start of a stage all elements of quotient at most
+\(T\) have been decided. Choose one included element \(a=qx+d\) with
+\(x\le T\). The schedule for choosing it is specified below.
+
+At stage \(i\), use \eqref{eq:witness} with
+\(F=\lceil T/\eta\rceil\) to choose \(m_i>4(T+1)^2\).
+Enumerate all unordered \(S\)-pairs summing to \(m_i\).
+Their endpoints exceed \(F\), they have no diagonal, and they are
+pairwise disjoint since the partner of each endpoint is determined.
+Assign a different forbidden pair of types to the endpoints of each
+pair. The bound \(u_S(m_i)\le K\) makes this possible. Give every
+remaining unassigned \(s\in S\cap[1,m_i]\) type \(*\).
+Finally include the single additional element
+\[
+                         b_i=q(m_i-x)-d .
+\]
+Its quotient \(m_i-x\) lies strictly between \(T\) and \(m_i\). It
+cannot belong to \(S\), since \(1\le x\le F\) and \eqref{eq:witness}
+excludes \(m_i\in S+\{1,\ldots,F\}\).
+Freeze all choices through quotient \(m_i\), update \(T=m_i\), and
+continue. Let \(A\) be the union of the included elements.
+
+In the final set \(A\), the integer \(qm_i\) has the unique unordered
+representation \(a+b_i\). Two background elements would require one of
+the enumerated quotient pairs, all of which forbid digit sum zero.
+An additional point from an earlier stage has quotient at most the
+old cutoff \(T\), so \eqref{eq:witness} excludes a background partner.
+Two earlier additional points have quotient sum at most \(2T<m_i\).
+Every later additional point has quotient greater than \(m_i\).
+Thus every representation uses \(b_i\), and its partner must be \(a\).
+Their quotients differ.
+
+\subsection{Coverage, minimality and the upper bounds}
+
+Consider a large integer \(qm+t\) with \(|t|\le B\), and choose
+\(m=x+y\) as in \eqref{eq:balanced}. If \(t\ne0\), digits on the two
+background elements always supply \(t\) by Lemma~\ref{lem:digits-min}.
+If \(t=0\) and \(m=m_i\), we have the protected representation just
+proved. Suppose then that \(t=0\) and \(m\) is not a chosen witness
+quotient. If either type is ordinary, the digits can sum to zero.
+Two numbered types assigned at the same stage can be forbidden only
+on the particular pair assigned those types, whose sum was \(m_i\).
+Finally, if the two numbered types were assigned at different stages,
+then at the start of the later stage the earlier endpoint was \(\le T\)
+and the later one is \(>T/\eta\). This would give
+\(\min(x,y)\le T<\eta(x+y)\), contrary to \eqref{eq:balanced}.
+Thus in every case the required integer is represented.
+
+At stage \(i=1,2,\ldots\), choose for \(a\) the included element of
+rank \(1+v_2(i)\) in increasing order among the frozen elements, or
+the smallest one if there are too few. Here \(v_2(i)\) is the exponent
+of \(2\) dividing \(i\). All later elements exceed all frozen elements,
+because intervals of digits for consecutive quotients are disjoint
+and ordered. Each fixed rank in \(A\) therefore stabilizes and is then
+chosen infinitely often. Removing its element destroys the infinitely
+many corresponding sums \(qm_i\). This also applies to the additional
+elements \(b_i\), proving minimality.
+
+For a fixed pair of digits \(d,e\in D_*\), the background contribution
+to \(r_A(n)\) is at most \(r_S((n-d-e)/q)\) when the argument is an
+integer, and zero otherwise. There are at most \(|D_*|^2\) such pairs,
+and \((n-d-e)/q=n/q+O(1)\). Their total is \(O(g(n))\).
+At the next stage the old cutoff \(T=m_i\) is at least the previous
+additional quotient \(z_i=m_i-x\). The new choice \(m_{i+1}>4(T+1)^2\)
+therefore gives \(z_{i+1}>T^2\ge z_i^2\). Hence only \(O(\log\log(n+3))\) additional points
+are at most \(n\). Each can enter at most two ordered pairs of sum
+\(n\). Their total contribution is \(o(g(n))\). Finally,
+\[
+  A(x)\le |D_*|\,S\bigl((x+B)/q\bigr)+O(\log\log(x+3))=O(\sqrt x).
+\]
+All elements of \(A\) are positive. This proves Corollary~M.
+
+\clearpage
+\section{Formal verification}
+
+Theorem~L and its thin-basis refinement are recorded in
+\href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000117&version=1}
+{Palomar \texttt{PALOMAR-2026-12-03-000117}, version~1}.
+The \href{https://github.com/Asaka-Astronage/erdos-logarithmic-representations}
+{GitHub repository} provides build instructions and preserves the
+\href{https://github.com/Asaka-Astronage/erdos-logarithmic-representations/tree/1255b77afe71f5fd83797b301e6c0fa810f2e3e7/palomar}{submitted source revision}.
+
+In the namespace \code{LogBound}, \code{theorem_L_positive} asserts positivity of the elements, eventual coverage, and the eventual
+pointwise inequality for one witness \(S\). The formal count uses first
+summands \(a\le n\) with \(a,n-a\in S\). The declaration \code{r_eq_orderedPairs} identifies
+this with the ordered count used here. The declaration
+\code{ratio_tendsto_zero} gives the limit, and \code{theorem_L_thin}
+gives coverage, the pointwise bound and the counting-function bound for
+the same witness.
+
+The 25 modules establishing Theorem~L, its limit consequence and
+Corollary~T were rebuilt from source with Lean~4.37.0-rc1 for this paper.
+The axiom reports for the three declarations list propositional
+extensionality, classical choice and quotient soundness. An earlier
+kernel check also accepted the exported proof terms for Theorem~L.
+The formalization covers the construction through Corollary~T.
+Corollary~M rests on the written proof in Section~\ref{sec:min}.
+
+\section*{Use of artificial intelligence}
+
+OpenAI Codex (GPT-6.2 series) and Anthropic Claude produced the mathematical
+constructions, proofs and manuscript text. Codex developed the pointwise
+argument and its Lean formalization. Claude checked the argument and
+the exported proof and formalized the limit and thinness statements.
+A separate ChatGPT review examined the proof of Corollary~M.
+Asaka Astronage is the human author and submitting contributor.
+
+\begin{thebibliography}{99}
+\bibitem{bloom}
+T.~F. Bloom, Erd\H{o}s Problem \#28, \emph{Erd\H{o}s Problems}.
+\url{https://www.erdosproblems.com/28}.
+
+\bibitem{chen}
+Y.-G. Chen, The analogue of Erd\H{o}s--Tur\'an conjecture in \(\Z_m\),
+\emph{J. Number Theory} \textbf{128} (2008), 2573--2581.
+\href{https://doi.org/10.1016/j.jnt.2008.03.005}{doi:10.1016/j.jnt.2008.03.005}.
+
+\bibitem{erdos54}
+P.~Erd\H{o}s, On a problem of Sidon in additive number theory,
+\emph{Acta Sci. Math. (Szeged)} \textbf{15} (1954), 255--259.
+\href{https://acta.bibl.u-szeged.hu/13757/}{Journal archive}.
+
+\bibitem{erdos56}
+P.~Erd\H{o}s, Problems and results in additive number theory,
+in \emph{Colloque sur la th\'eorie des nombres, Bruxelles, 1955},
+1956, 127--137.
+\href{https://www.renyi.hu/~p_erdos/1956-17.pdf}{Author's archive}.
+
+\bibitem{erdos89}
+P.~Erd\H{o}s, Some old and new problems on additive and combinatorial
+number theory, \emph{Ann. New York Acad. Sci.} \textbf{555} (1989), 181--186.
+\href{https://doi.org/10.1111/j.1749-6632.1989.tb22450.x}{Journal version}.
+
+\bibitem{en79}
+P.~Erd\H{o}s and M.~B. Nathanson, Systems of distinct representatives and
+minimal bases in additive number theory, in \emph{Number Theory, Carbondale
+1979}, Lecture Notes in Mathematics \textbf{751}, Springer, 1979, 89--107.
+\href{https://combinatorica.hu/~p_erdos/1979-25.pdf}{Author's archive}.
+
+\bibitem{en89}
+P.~Erd\H{o}s and M.~B. Nathanson, Additive bases with many representations,
+\emph{Acta Arith.} \textbf{52} (1989), 399--406.
+\href{https://doi.org/10.4064/aa-52-4-399-406}{Journal version}.
+
+\bibitem{tetali}
+P.~Erd\H{o}s and P.~Tetali, Representations of integers as the sum of \(k\)
+terms, \emph{Random Structures Algorithms} \textbf{1} (1990), 245--261.
+\href{https://doi.org/10.1002/rsa.3240010302}{Journal version}.
+
+\bibitem{et}
+P.~Erd\H{o}s and P.~Tur\'an, On a problem of Sidon in additive number
+theory, and on some related problems, \emph{J. London Math. Soc.}
+\textbf{16} (1941), 212--215.
+\href{https://combinatorica.hu/~p_erdos/1941-01.pdf}{Author's archive}.
+
+\bibitem{fang}
+J.-H. Fang, On minimal asymptotic bases, \emph{J. Number Theory}
+\textbf{287} (2026), 16--30.
+\href{https://doi.org/10.1016/j.jnt.2026.02.012}{Journal version}.
+
+\bibitem{helm}
+M.~Helm, A generalization of a theorem of Erd\H{o}s on asymptotic basis
+of order 2, \emph{J. Th\'eor. Nombres Bordeaux} \textbf{6} (1994), 9--19.
+\href{https://www.numdam.org/item/JTNB_1994__6_1_9_0/}{Journal archive}.
+
+\bibitem{hesse}
+J.~Hesse, On representation counts of asymptotic additive bases of
+order two, preprint (2026).
+\href{https://github.com/azxer-gif/erdos-turan-lower-bound-8/tree/17cf026ab0fbc9e91d472743cad5284777e017f6}{Manuscript and formalization}.
+
+\bibitem{howe}
+W.~Howe, G.~Huffman, J.~Kohlmeyer and L.~Kruer, Balanced additive
+complements with bounded representation functions, Hexagon preprint (2026).
+\href{https://hexagonmath.org/pdf/2611.00758v1}{Hexagon:2611.00758v1}.
+
+\bibitem{jain}
+V.~Jain, H.~T. Pham, M.~Sawhney and D.~Zakharov, An explicit economical
+additive basis, \emph{Combin. Probab. Comput.} \textbf{34} (2025),
+815--820. \href{https://doi.org/10.1017/S096354832510014X}{Journal version}.
+
+\bibitem{kol}
+M.~N. Kolountzakis, An effective additive basis for the integers,
+\emph{Discrete Math.} \textbf{145} (1995), 307--313.
+\href{https://eigen-space.org/ps/basis.pdf}{Author's version}.
+
+\bibitem{kuang}
+P.~Kuang and Y.~Wang, Solutions to two problems of S\'ark\"ozy and S\'os
+on additive representation functions, preprint (2026).
+\href{https://arxiv.org/abs/2607.16613}{arXiv:2607.16613}.
+
+\bibitem{larsen}
+D.~Larsen, Three questions of Erd\H{o}s--Nathanson on asymptotic bases
+of order 2, preprint (2026).
+\href{https://arxiv.org/abs/2603.03472}{arXiv:2603.03472}.
+
+\bibitem{ll}
+D.~Larsen and M.~Larsen, Robust additive bases without minimal subbases,
+preprint (2026). \href{https://arxiv.org/abs/2601.18507}{arXiv:2601.18507}.
+
+\bibitem{nath}
+M.~B. Nathanson, Minimal bases and maximal nonbases in additive number
+theory, \emph{J. Number Theory} \textbf{6} (1974), 324--333.
+\href{https://doi.org/10.1016/0022-314X(74)90028-6}{Journal version}.
+
+\bibitem{nathsurvey}
+M.~B. Nathanson, Paul Erd\H{o}s and additive bases (2014).
+\href{https://arxiv.org/abs/1401.7598}{arXiv:1401.7598}.
+
+\bibitem{ruzsa89}
+I.~Z. Ruzsa, On a probabilistic method in additive number theory, in
+\emph{Groupe de travail en th\'eorie analytique et \'el\'ementaire des
+nombres, 1987--1988}, Publ. Math. d'Orsay \textbf{89-01}, 1989, 71--92.
+\href{https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf}{Orsay volume}.
+
+\bibitem{ruzsa90}
+I.~Z. Ruzsa, A just basis, \emph{Monatsh. Math.} \textbf{109} (1990),
+145--151. \href{https://doi.org/10.1007/BF01302934}{Journal version}.
+
+\bibitem{tafula}
+C.~T\'afula, Representation functions with prescribed rates of growth,
+\emph{Random Structures Algorithms} \textbf{69} (2026), e70088.
+\href{https://doi.org/10.1002/rsa.70088}{Journal version}.
+
+\bibitem{tang}
+M.~Tang, A note on a result of Ruzsa, II, \emph{Bull. Aust. Math. Soc.}
+\textbf{82} (2010), 340--347.
+\href{https://doi.org/10.1017/S0004972710000353}{Journal version}.
+
+\bibitem{yang}
+Y.~Yang, Fourth moments, weighted Fourier control, and dense representation
+levels in complete additive bases, Zenodo preprint, 8 September 2026.
+\href{https://doi.org/10.5281/zenodo.22667324}{doi:10.5281/zenodo.22667324}.
+\end{thebibliography}
+
+
+\end{document}

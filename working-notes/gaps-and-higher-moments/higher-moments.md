@@ -1,0 +1,12 @@
+# What an invariant analytic field can imply about higher moments
+
+The circular Gaussian analytic field on the right half-plane with covariance $(2/(w+\bar v))^{1/h}$ exists for each $h\ge2$ by the gamma integral. Vertical translations and normalized dilations preserve its law. On the normalized axis its moments are $b_j=j!$. This is a test for constraints using the invariance and positivity of the field. It does not realize the arithmetic conditions of an asymptotic basis with bounded representation counts. Hesse's one-set argument already uses the Gaussian comparison at $h=2$.
+
+Two stronger claims from the exploratory calculation are false.
+
+1. In the uncentered Bernoulli generating function on the entire circle, the normalized mean on the origin arc $|\theta|\le ct$ is of order at least $t^{-1/(2h)}$. Jensen gives a contribution of order at least $t^{1-j/h}$ to the $2j$-th moment. It diverges for $j>h$. Gaussian convergence for all moments cannot be asserted for that whole-circle model.
+2. At $h=3$ take $X=G(1)$, $Y=DG(1)$, $H=X^2\bar X$ and $W=X|Y|^2$. If $b_1=1$, $b_2\ge2$ and $b_3=4$, positivity of the Gram matrix of $X,H$ forces $b_2=2$ and $H-2X$ to have zero norm. The degree-(2,2) matrix requires $\langle H-2X,W\rangle=0$, but its two entries give $b_3/18-2(5b_2/72)=-1/18$. A rounded solver output of 4 is therefore not an attained optimum.
+
+For an upper example use independent uniform phases $\sigma_k$, $U$ uniform on $[0,1]$, and $G_Q(w)=C\sum_{k\in\mathbb Z}\sigma_k Q^{(k+U)/6}e^{-Q^{k+U}w}$, normalized by $b_1=1$. Write $S_j=\sum_k |a_k(U)|^{2j}$ for the amplitudes before normalization. Phase averaging gives $2S_1^2-S_2$ for the fourth moment and $6S_1^3-9S_1S_2+4S_3$ for the sixth. For $Q=300$, choosing $\sqrt{2/b_2}\,G_Q$ with probability $b_2/2$ and zero otherwise gives $b_1=1,b_2=2$ and $b_3=4b_3(G_Q)/b_2(G_Q)^2$. Integrating the positive multinomial expansion over the least lattice frequency gives gamma integrals. The review bounded the tail above spacing 12 by a geometric series using $300^{-1/3}<3/20$, obtaining $4.84981866<b_3<4.84981867$. The accompanying NumPy quadrature independently reproduces the displayed decimals, without rigorous integration error bounds. [Numerical experiment](verify_e15_barrier.py) · [Hesse](https://github.com/azxer-gif/erdos-turan-lower-bound-8)
+
+At the proposed equality point the two entries are $4/18$ and $5(2)/72=5/36$. Their required relation would give $4/18-2(5/36)=0$, contradicting $-1/18$.

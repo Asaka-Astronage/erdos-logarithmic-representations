@@ -1,0 +1,9 @@
+window lemma: 55296 ordered cases, six radices
+global fixed-length counterexample m=11: no even-even pairs, minimum length=11
+prefix enumeration agrees with direct masks in 50 cases and all three named witnesses
+box inequality: all 512 subsets of a 3x3 grid and 256 subsets of a 2x2x2 grid
+site dictionaries: 16 targets, every representation has run >= 9; 16 pairs at the cube sum
+high-window splits j=12 s=6 bases=2..5: 192/192
+high-window splits j=16 s=8 bases=2..7: 768/768
+high-window splits j=28 s=10 bases=2..8: 3072/3072
+completion X=1024 shift=1 tested on 2048 consecutive targets

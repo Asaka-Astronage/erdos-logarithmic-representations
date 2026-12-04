@@ -5,3 +5,5 @@ Require every integer from 0 through N to occur as an ordered sum of two element
 [Two explicit global-cap witnesses](examples.json) cover all integers through 824 at cap 8 and 964 at cap 9. These are lower bounds. [Prior literature and original calculation](REPORT.md) · [Exact recorded results](results.json) · [Independent checks](regress.py)
 
 Run python3 -B regress.py from this folder to check every saved witness, independently enumerate the small cases, and compare both cap-six result tables. It does not rerun the entire large cap-six search. The two search implementations are search.cpp and bitsearch.cpp. These are finite computational results, grade C in scope. ChatGPT review and Lean verification of the exact endpoints are unrecorded.
+
+For the all-sum caps two through five, the endpoints 4, 10, 45 and 59 were already reported by Grekos, Haddad, Helou and Pihko (2003), §6.5. The independent SAT/LRAT reconstruction is linked from the corrected comparison. [Known endpoints and certificates](../scale-limited-integer-sums/nonnegative/README.md)

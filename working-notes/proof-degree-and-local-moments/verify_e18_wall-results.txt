@@ -1,0 +1,16 @@
+=== 1. Exact rational Poisson moment-matching certificates (E_0=x_n pooling, K=2h+1) ===
+[PASS] d=3, h=5, K=2h+1=11, lam=23/10 (2.30): min(c_t)=0.113700, min(alpha_t)=0.042987, closed-form eta PASS
+[PASS] d=4, h=8, K=2h+1=17, lam=17/5 (3.40): min(c_t)=0.025514, min(alpha_t)=0.004414, closed-form eta PASS
+[PASS] d=5, h=8, K=2h+1=17, lam=16/5 (3.20): min(c_t)=0.022888, min(alpha_t)=0.006054, closed-form eta PASS
+[PASS] d=6, h=12, K=2h+1=25, lam=24/5 (4.80): min(c_t)=0.007835, min(alpha_t)=0.000369, closed-form eta PASS
+[PASS] d=7, h=12, K=2h+1=25, lam=22/5 (4.40): min(c_t)=0.004588, min(alpha_t)=0.000455, closed-form eta PASS
+[PASS] d=8, h=15, K=2h+1=31, lam=53/10 (5.30): min(c_t)=0.000368, min(alpha_t)=0.000011, closed-form eta PASS
+
+=== 2. Exact pooled vertex-level + Lasserre SDP + dummy marginalization checks ===
+[PASS] Pooled E_0=x_n + Lasserre t=1 (d=3, h=5, K=2h+1=11, n_vars=24): 2325 exact vertex marginals match; c=-2.673e-01, min_ratio=0.00877; min_eig(M_1)=4.187e-02, min_eig(L_low)=3.743e+00, min_eig(L_high)=6.257e+00; dummy-marginalization PASS
+[PASS] Exact symmetric Lasserre t=2 (d=4, h=8, K=17): m=5000 blocks (w=0.000680), c=8.551e-03, min(nu(A)/w_A)=0.001968
+[PASS] Exact symmetric Lasserre t=3 (d=6, h=12, K=25): m=1000000 blocks (w=0.000005), c=2.834e-04, min(nu(A)/w_A)=0.000383
+
+=== 3. Analytic general-d bounds and Theorem E18-B (M=1) checks ===
+[PASS] Elementary Lagrange-interpolation bounds verified for d in [2..200] across [32d, 44d+12*sqrt(44d)].
+[PASS] Theorem E18-B deterministic B_s covering, max r_B <= s+2, Wallis bound, and head-tail sum <= 12*sqrt(lam0) verified for L=10,50,200.

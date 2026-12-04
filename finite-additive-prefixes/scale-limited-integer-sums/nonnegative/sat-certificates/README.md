@@ -1,0 +1,5 @@
+# SAT witnesses and LRAT proofs for four known endpoints
+
+The CNF covers 1 through N and bounds the ordered representation count on 0 through 2N. Pair indicators have multiplicity two for a nondiagonal pair and one on the diagonal. For N at least one, coverage forces 0 and 1 into the set. Restricting any longer witness to [0,N] preserves all required sums. An infeasibility certificate at the next endpoint therefore suffices.
+
+Python 3 reconstructs each CNF, checks the satisfying sets by integer counting, verifies SHA-256 and passes the four decompressed proofs to an LRAT checker. Run `python3 -B verify.py /path/to/lrat-check` with a DIMACS/text-LRAT checker that prints `c VERIFIED` and exits successfully. The CNFs, raw proof traces and solver binaries are unnecessary for the archive. [CNF generator](gen.py) · [Points and hashes](endpoints.json) · [Verification output](verify-results.txt) · [LRAT checker source](https://github.com/marijnheule/drat-trim/blob/master/lrat-check.c) · [Prior results and definitions](../counting.md)

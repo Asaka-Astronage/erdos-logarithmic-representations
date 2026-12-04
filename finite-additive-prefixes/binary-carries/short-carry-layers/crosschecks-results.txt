@@ -1,0 +1,14 @@
+Kissat UNSAT K=2 N=5 excluded=1
+Kissat UNSAT K=2 N=6 excluded=0
+Kissat UNSAT K=3 N=12 excluded=1
+Kissat UNSAT K=3 N=13 excluded=0
+Kissat UNSAT K=4 N=55 excluded=8
+Kissat UNSAT K=4 N=56 excluded=0
+Kissat UNSAT K=5 N=69 excluded=29
+Kissat UNSAT K=5 N=70 excluded=0
+Sidon endpoint test: 27 targets, 54 elements, length=10, max r=2
+Ruzsa p=11 max_r=12 k=3 T=35 covered=16 L<=1=7
+Ruzsa p=19 max_r=14 k=3 T=77 covered=20 L<=1=7
+Ruzsa p=29 max_r=12 k=3 T=119 covered=34 L<=1=9
+Ruzsa p=43 max_r=14 k=3 T=165 covered=48 L<=1=5
+Ruzsa p=59 max_r=16 k=3 T=219 covered=57 L<=1=14
