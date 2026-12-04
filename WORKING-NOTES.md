@@ -77,3 +77,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Abel mean and variance of ordered self-representations, with a corrected all-scale bound](working-notes/abel-variance/README.md).
 
 - [Finite even targets](even-targets/finite-prefixes/README.md). Thirteen doubled witnesses and a mixed 17-point example; interval peaks, global peaks and ordered-pair totals are distinguished.
+
+[Exact holes in seeded square-root samples](finite-additive-prefixes/seeded-square-root/README.md). Two independent counts for 40 finite sets, with corrected coverage and dyadic peak estimates (grade C).

@@ -39,3 +39,5 @@ Four additional witnesses also obey the indicated cap on every sum. Their (cap, 
 [Global ordered caps with short binary carries, the fixed-weight density estimate and shared split lists](binary-carries/global-cap-carries/README.md). The finite table bounds ordered representations through twice the coverage endpoint. The density estimate applies to a fixed binary weight.
 
 [Piercing and packing common integer cuts, with corrected finite witnesses and small-cap maxima](binary-carries/shared-splits/interval-packing/README.md).
+
+[Exact holes in seeded square-root samples](seeded-square-root/README.md). Two independent counts for 40 finite sets, with corrected coverage and dyadic peak estimates (grade C).

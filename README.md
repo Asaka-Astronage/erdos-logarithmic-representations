@@ -117,3 +117,5 @@ The [level-eight density formalization](working-notes/level-eight-density/lean/D
 [Abel mean and variance of ordered self-representations, with a corrected all-scale bound](working-notes/abel-variance/README.md).
 
 [Finite even-target witnesses through 150](even-targets/finite-prefixes/README.md) include a corrected cardinality and two direct ordered-pair counts.
+
+[Exact holes in seeded square-root samples](finite-additive-prefixes/seeded-square-root/README.md). Two independent counts for 40 finite sets, with corrected coverage and dyadic peak estimates (grade C).
