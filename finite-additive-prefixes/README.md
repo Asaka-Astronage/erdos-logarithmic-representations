@@ -35,3 +35,5 @@ Four additional witnesses also obey the indicated cap on every sum. Their (cap, 
 [Scale-limited representations using signed integers](scale-limited-integer-sums/README.md)
 
 [Shared cuts and a binary proof of the Nešetřil–Serra theorem](binary-carries/shared-splits/README.md) · [Uniqueness certificates for the four known extremal prefixes](scale-limited-integer-sums/nonnegative/sat-certificates/README.md)
+
+[Global ordered caps with short binary carries, the fixed-weight density estimate and shared split lists](binary-carries/global-cap-carries/README.md). The finite table bounds ordered representations through twice the coverage endpoint. The density estimate applies to a fixed binary weight.

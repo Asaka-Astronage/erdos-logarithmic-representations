@@ -1,0 +1,6 @@
+4 all pairs verified
+10 all pairs verified
+45 all pairs verified
+59 all pairs verified
+200 all pairs verified
+400 all pairs verified

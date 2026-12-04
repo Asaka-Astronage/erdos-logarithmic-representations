@@ -20,3 +20,5 @@ A separate greedy set covers the first 16,384 positive targets with 439 points. 
 [Fixed-weight layers, short-carry representations and the Nešetřil–Serra comparison](short-carry-layers/README.md)
 
 [Shared cuts and a binary proof of the Nešetřil–Serra theorem](shared-splits/README.md) · [Uniqueness certificates for the four known extremal prefixes](../scale-limited-integer-sums/nonnegative/sat-certificates/README.md)
+
+[Global ordered caps with short binary carries, the fixed-weight density estimate and shared split lists](global-cap-carries/README.md). The finite table bounds ordered representations through twice the coverage endpoint. The density estimate applies to a fixed binary weight.

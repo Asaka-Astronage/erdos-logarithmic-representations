@@ -1,0 +1,6 @@
+E1 b 2 T 4 min EV/(T p^{2^{b-1}}) 1.0
+E1 b 2 T 5 min EV/(T p^{2^{b-1}}) 1.0
+E1 b 2 T 6 min EV/(T p^{2^{b-1}}) 1.0
+E1 b 3 T 4 min EV/(T p^{2^{b-1}}) 1.0312
+E1 b 3 T 5 min EV/(T p^{2^{b-1}}) 1.0
+E1 b 3 T 6 min EV/(T p^{2^{b-1}}) 1.0029
