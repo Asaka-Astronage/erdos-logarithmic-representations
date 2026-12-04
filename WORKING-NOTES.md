@@ -75,3 +75,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Piercing and packing common integer cuts, with corrected finite witnesses and small-cap maxima](finite-additive-prefixes/binary-carries/shared-splits/interval-packing/README.md).
 
 [Abel mean and variance of ordered self-representations, with a corrected all-scale bound](working-notes/abel-variance/README.md).
+
+- [Finite even targets](even-targets/finite-prefixes/README.md). Thirteen doubled witnesses and a mixed 17-point example; interval peaks, global peaks and ordered-pair totals are distinguished.

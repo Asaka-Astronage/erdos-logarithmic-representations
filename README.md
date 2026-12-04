@@ -3,8 +3,7 @@
 This Lean-verified result concerns Paul Erdős’s 1989 logarithmic representation conjecture, equation (2). It constructs a single set $S$ of positive integers such that every sufficiently large integer is a sum of two elements of $S$, and the number of ordered representations (with the diagonal counted once) satisfies
 
 $$
-r_{S,S}(n)\le C
-rac{\log n}{\log\log n}
+r_{S,S}(n)\le C\frac{\log n}{\log\log n}
 $$
 
 for every sufficiently large $n$. In particular, $r_{S,S}(n)/\log n\to0$, giving a counterexample to the logarithmic conjecture. The written construction can also be chosen with an unbounded representation function. The Erdős–Turán conjecture on unboundedness for all additive bases remains open. [Erdős, *Some Old and New Problems on Additive and Combinatorial Number Theory*, p. 181, equation (2)](https://combinatorica.hu/~p_erdos/1989-33.pdf)
@@ -116,3 +115,5 @@ The [level-eight density formalization](working-notes/level-eight-density/lean/D
 [Piercing and packing common integer cuts, with corrected finite witnesses and small-cap maxima](finite-additive-prefixes/binary-carries/shared-splits/interval-packing/README.md).
 
 [Abel mean and variance of ordered self-representations, with a corrected all-scale bound](working-notes/abel-variance/README.md).
+
+[Finite even-target witnesses through 150](even-targets/finite-prefixes/README.md) include a corrected cardinality and two direct ordered-pair counts.
