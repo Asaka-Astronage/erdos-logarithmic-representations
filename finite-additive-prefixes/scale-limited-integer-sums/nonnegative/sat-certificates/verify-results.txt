@@ -1,4 +1,8 @@
-cap 2: witness through 4, LRAT verified at 5
-cap 3: witness through 10, LRAT verified at 11
-cap 4: witness through 45, LRAT verified at 46
-cap 5: witness through 59, LRAT verified at 60
+cap 2, N=5: infeasible, LRAT verified
+cap 2, N=4: unique witness, LRAT verified
+cap 3, N=11: infeasible, LRAT verified
+cap 3, N=10: unique witness, LRAT verified
+cap 4, N=46: infeasible, LRAT verified
+cap 4, N=45: unique witness, LRAT verified
+cap 5, N=60: infeasible, LRAT verified
+cap 5, N=59: unique witness, LRAT verified

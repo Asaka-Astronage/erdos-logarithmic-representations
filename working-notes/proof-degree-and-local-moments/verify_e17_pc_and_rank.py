@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
-"""
-Verification script for Theorem E17-A:
-1. Direct check of the Koszul-to-PC degree reduction invariant on a concrete instance
-   (K=2, M=8, N=10 over F_101) — verifies that no degree-<=d PC derivation can produce
-   a polynomial outside the static bidegree-bounded ideal when Koszul exactness holds.
-2. Direct computation of the exact off-diagonal interference row sums of
-   C_{nm} = D_n U_m - U_m D_n (et_ge2_r3 §2) for K=2, 3, 4, comparing:
-   - actual maximum absolute off-diagonal row sum,
-   - our Path-Component Rank bound O_K(b^{K+1} / L),
-   - et_ge2_r3's bound O_K(b^{2K-1} / L).
-3. Direct combinatorial verification of the No-Cycle Lemma and component rank identity
-   (v_C + 1)m = v_C n + w_{C,1} + w_{C,2} across all combinatorial types for K=2, 3, 4.
-"""
-
+"""Check finite interaction types, count three fixed rows, and compare two spaces over F_101."""
 from itertools import combinations, permutations
+from fractions import Fraction
 import math
 import numpy as np
+
+
+def exact_rank(rows):
+    """Row rank over the rationals, with integer inputs."""
+    basis = {}
+    for row in rows:
+        current = list(map(Fraction, row))
+        for column, value in enumerate(current):
+            if not value:
+                continue
+            if column not in basis:
+                basis[column] = [x / value for x in current]
+                break
+            current[:] = [x - value * y for x, y in zip(current, basis[column])]
+    return len(basis)
 
 
 def verify_no_cycle_and_rank_all_types(K: int):
@@ -31,7 +34,7 @@ def verify_no_cycle_and_rank_all_types(K: int):
     # and q1 singletons (mixed edges), with q1 + q2 <= K and q1 + q2 >= 1.
     endpoints = [(i, s) for i in range(K) for s in (0, 1)]
     checked = 0
-    max_ratio_exp_b = 0
+    cyclic = 0
 
     def gen_types(idx, used, q2_edges, q1_singles):
         nonlocal checked
@@ -60,6 +63,7 @@ def verify_no_cycle_and_rank_all_types(K: int):
                     gen_types(idx + 1, used | {ep, ep2}, q2_edges + [(ep, ep2)], q1_singles)
 
     def check_single_type(K, q0, q1_singles, q2_edges):
+        nonlocal cyclic
         # Build multigraph on [K]
         adj = {i: [] for i in range(K)}
         for (i1, s1), (i2, s2) in q2_edges:
@@ -88,27 +92,31 @@ def verify_no_cycle_and_rank_all_types(K: int):
         for comp in comps:
             deg_sum = sum(len(adj[u]) for u in comp)
             if deg_sum == 2 * len(comp):
-                # Cycle! Verify linear system forces m = n:
-                # Every vertex u in comp uses both (u,0) and (u,1), so sum of edge equations is |comp|*n = |comp|*m.
-                return  # Impossible for m != n!
+                # Add the equations of this cycle. Each P edge contributes
+                # a_i + (n-a_i) = n, while each Q edge contributes m.
+                cycle_edges = [edge for edge in q2_edges if edge[0][0] in comp]
+                endpoints_used = sorted(ep for edge in cycle_edges for ep in edge)
+                assert endpoints_used == sorted((u, side) for u in comp for side in (0, 1))
+                assert len(cycle_edges) == len(comp) > 0
+                cyclic += 1
+                return
         # Otherwise every component is a path: build exact linear system matrix A * a + u * m = rhs
         # Unknowns: a_0..a_{K-1} (K cols) and m (1 col)
         eq_A = []
         eq_m = []
         for (i1, s1), (i2, s2) in q2_edges:
-            row = [0.0] * K
-            row[i1] += 1.0 if s1 == 0 else -1.0
-            row[i2] += 1.0 if s2 == 0 else -1.0
+            row = [0] * K
+            row[i1] += 1 if s1 == 0 else -1
+            row[i2] += 1 if s2 == 0 else -1
             eq_A.append(row)
-            eq_m.append(-1.0)
+            eq_m.append(-1)
         for i, s in q1_singles:
-            row = [0.0] * K
-            row[i] += 1.0 if s == 0 else -1.0
+            row = [0] * K
+            row[i] += 1 if s == 0 else -1
             eq_A.append(row)
-            eq_m.append(-1.0)
-        A_mat = np.array(eq_A)
-        Am_mat = np.column_stack([A_mat, np.array(eq_m)])
-        rank_A = int(np.linalg.matrix_rank(A_mat))
+            eq_m.append(-1)
+        Am_mat = [row + [m] for row, m in zip(eq_A, eq_m)]
+        rank_A = exact_rank(eq_A)
         # Count c0, c1, c2, V0, V1, V2
         c0 = c1 = c2 = V0 = V1 = V2 = 0
         for comp in comps:
@@ -127,7 +135,7 @@ def verify_no_cycle_and_rank_all_types(K: int):
             assert c0 == 0 and V1 == K and rank_A == K
             # Projecting out 1D m column leaves at least K-1 independent constraints on a
             # i.e. dimension of solutions a as m varies is <= 1, so rank of constraints on a alone is >= K-1
-            null_Am = (K + 1) - int(np.linalg.matrix_rank(Am_mat))
+            null_Am = (K + 1) - exact_rank(Am_mat)
             assert null_Am <= 1, f"Case C nullity > 1: {null_Am}"
         # Check exponent of b vs rank R in Cases A and B:
         if q0 >= 1:
@@ -142,13 +150,13 @@ def verify_no_cycle_and_rank_all_types(K: int):
             assert (c1 + c2 + 1) - (R - 1) <= 2
 
     gen_types(0, set(), [], [])
-    print(f"[PASS] K={K}: all {checked} combinatorial interaction types verified (No-Cycle Lemma, exact matrix rank, and b^(K+1)/L bound).")
+    print(f"[PASS] K={K}: {checked} patterns; {cyclic} excluded by summed cycle equations; {checked - cyclic} acyclic patterns checked by rational rank.")
 
 
 def verify_exact_interference_ratio():
     """
     Compute actual off-diagonal row sum of C_{nm} = D_n U_m - U_m D_n (for a single test row (n, S))
-    at K=3, b=4, and verify scaling with L_n as L_n grows (confirming O(b^{K+1}/L_n) vs r3's O(b^{2K-1}/L_n)).
+    at K=3, b=4 for three finite values of L_n.
     """
     K = 3
     b = 4
@@ -185,19 +193,14 @@ def verify_exact_interference_ratio():
                     # Edges of same sum m are automatically vertex-disjoint!
                     # Count K-subsets of plist (since |S|=4 < 2K=6, every Q automatically touches P!)
                     dn_um_sum += math.comb(len(plist), K)
-        avg_rho2 = dn_um_sum / total_P
+        avg_rho2 = Fraction(dn_um_sum, total_P)
         # Compare with r3's H_r3 / (Ln - K + 1)
         H_r3 = (15 * (math.comb(b + 6, 6) - math.comb(b, 6))) / (Ln - K + 1)
-        print(f"  K={K}, b={b}, n={n} (L_n={Ln}): exact rho2 = {avg_rho2:.5f}, rho2 * L_n = {avg_rho2 * Ln:.3f} (r3 upper bound = {H_r3:.2f})")
+        print(f"  K={K}, b={b}, n={n} (L_n={Ln}): rho2 = {avg_rho2} (approx. {float(avg_rho2):.5f}), rho2 * L_n = {float(avg_rho2 * Ln):.3f} (r3 upper bound = {H_r3:.2f})")
 
 
 def verify_pc_koszul_invariance():
-    """
-    Direct verification of the Koszul-to-PC Lemma on a small Boolean ring R_B over F_p (p=101):
-    Take K=2, M=9, N=10? Wait: check a concrete case where top-degree syzygies are purely Koszul
-    at degree d=6 (b=2), and verify that dynamic PC of degree <= 6 produces the EXACT SAME subspace
-    of polynomials as static NS of degree <= 6!
-    """
+    """Compare degree-four derivation spaces for K=1, M=10, N=11 over F_101."""
     p = 101
     # Use K=1, M=10, N=11 (where we proved b=0,1,2 have ZERO extra syzygies => Koszul exact up to degree d=4!)
     # Check that dynamic PC of degree <= 4 generates the EXACT same vector space as static NS of degree <= 4!
@@ -311,7 +314,7 @@ def verify_pc_koszul_invariance():
     assert pc_dim == static_dim, f"PC dim {pc_dim} != static dim {static_dim}"
     assert not in_static and not in_pc
     print(f"[PASS] Exact PC vs Static NS degree-4 comparison (K=1, M={M}, N={N}, F_{p}): "
-          f"dim(Static NS) = {static_dim} == dim(Dynamic PC) = {pc_dim}, 1 in ideal = {in_pc} (Koszul-to-PC confirmed!)")
+          f"dim(Static NS) = {static_dim} == dim(Dynamic PC) = {pc_dim}, 1 in ideal = {in_pc}")
 
 
 def main():

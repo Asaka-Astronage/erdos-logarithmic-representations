@@ -1,0 +1,32 @@
+N_1(2)=4 の証人（一意） N 4 R 2 max shortest carry 2 row (2, [1], (0,)) all row costs [(2, 1)]
+  split / two-copy (checks, largest bound) / stabilized (tests, eligible targets) 3 (3, 2) (1, 0)
+  singleton menus for all pairs of [1, 2] (0, 0)
+N_1(3)=10 の証人（一意） N 10 R 3 max shortest carry 1 row (8, [1, 2], (0,)) all row costs [(2, 1), (4, 1), (8, 1)]
+  split / two-copy (checks, largest bound) / stabilized (tests, eligible targets) 13 (10, 2) (4, 0)
+  singleton menus for all pairs of [1, 2, 4] (0, 1, 0)
+N_1(4)=45 の証人（一意） N 45 R 4 max shortest carry 3 row (32, [1, 2, 4, 8], (0,)) all row costs [(2, 1), (4, 1), (8, 1), (16, 1), (32, 1)]
+  split / two-copy (checks, largest bound) / stabilized (tests, eligible targets) 61 (102, 4) (16, 6)
+  singleton menus for all pairs of [1, 2, 4, 8, 16] None
+N_1(5)=59 の証人（一意） N 59 R 5 max shortest carry 5 row (16, [1, 2, 4, 8], (0, 2)) all row costs [(2, 1), (4, 1), (8, 1), (16, 2), (32, 1)]
+  allowed folded cuts [[2, 3, 5, 6], [0], [0, 1, 2, 3, 4, 5, 6], [0, 1, 2, 3, 4, 5, 6]]
+  split / two-copy (checks, largest bound) / stabilized (tests, eligible targets) 28 (144, 4) (14, 0)
+  singleton menus for all pairs of [1, 2, 4, 8, 16] None
+r≤6 の接頭辞 N=200（SAT の一解） N 200 R 6 max shortest carry 7 row (128, [1, 2, 4, 8, 16, 32, 64], (0, 13, 46)) all row costs [(2, 1), (4, 1), (8, 1), (16, 1), (32, 1), (64, 1), (128, 3)]
+  allowed folded cuts [[12, 13, 58, 59], [13, 14, 15, 27, 28, 29, 63, 64], [46, 47, 48, 49, 50], [0, 1, 2, 3]]
+  split / two-copy (checks, largest bound) / stabilized (tests, eligible targets) 72 (957, 6) (57, 0)
+  singleton menus for all pairs of [1, 2, 4, 8, 16, 32, 64] None
+r≤8 の接頭辞 N=400（SAT の一解） N 400 R 8 max shortest carry 7 row (128, [1, 2, 4, 8, 16, 32, 64], (8, 25)) all row costs [(2, 1), (4, 1), (8, 1), (16, 1), (32, 1), (64, 1), (128, 2), (256, 1)]
+  allowed folded cuts [[8, 9], [8, 9, 10, 25, 26, 27, 46, 47, 48], [8, 9, 10, 11, 12, 31, 32, 33, 34, 35, 53, 54, 55, 56, 57], [8, 9, 10, 11, 12, 13, 14, 15, 16, 22, 23, 24, 25, 26, 27, 28, 29, 30]]
+  split / two-copy (checks, largest bound) / stabilized (tests, eligible targets) 179 (3596, 8) (38, 6)
+  singleton menus for all pairs of [1, 2, 4, 8, 16, 32, 64, 128] None
+Chen の基底 [0,1024]（2-bounded、r 非有界） N 1024 R 33 max shortest carry 0 row (512, [1, 2, 4, 8, 16, 32, 64, 128, 256], (0,)) all row costs [(2, 1), (4, 1), (8, 1), (16, 1), (32, 1), (64, 1), (128, 1), (256, 1), (512, 1)]
+  split / two-copy (checks, largest bound) / stabilized (tests, eligible targets) 1024 (9058, 32) (326, 640)
+  singleton menus for all pairs of [1, 2, 4, 8, 16, 32, 64, 128, 256, 512] (0, 1, 0, 4, 0, 16, 0, 64, 0, 256)
+分数の重み（N=200） min cover 1 max r 9/4 cross vs diagonal 1/2 1 support-only cuts (0,)
+a+2b の世界（Moser 型、[0,4096]） native range (1, 1) 0+2(1), 1+2(0) 2 1
+Z の一意表現の基底（[-30,30] を覆う） ordered R 2 no cut at t=0 [1, 2, 4, 8, 16] first reps [(-220, 221), (221, -220)]
+Z/31 の基底（乱択、最大 r=6） modular R 6 integer holes [3, 4, 5, 8, 17, 21] example (9, 25)
+Z/64 の基底（乱択、最大 r=8） modular R 8 integer holes [1, 3, 5, 10, 15, 19, 26, 31, 38, 43] example (2, 63)
+thin example j, certified cuts, first pair 64 7 (2883063150762994629, 15563680922946556988)
+thin example j, certified cuts, first pair 96 15 (12381808127721412504438108188, 66846354386542925089105842149)
+thin example j, certified cuts, first pair 128 23 (53252774585561475565045154376553989207, 287029592335376987898329453055214222250)

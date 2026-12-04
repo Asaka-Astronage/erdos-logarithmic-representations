@@ -97,7 +97,7 @@ The [level-eight density formalization](working-notes/level-eight-density/lean/D
 
 [Two-window model theorems for arithmetic progressions, edge sums and prescribed four-pair targets](working-notes/two-window-models/README.md)
 
-[Finite all-sum witnesses through 11,268 at cap 14 and 77,833 at cap 18](finite-additive-prefixes/interval-cap/README.md)
+[Finite all-sum witnesses through 11,526 at cap 14 and 77,833 at cap 18](finite-additive-prefixes/interval-cap/README.md)
 
 [Five reviewed two-window results](working-notes/two-window-models/README.md#further-reviewed-results) · [Prefixes with bounded carry runs](finite-additive-prefixes/binary-carries/README.md) · [Carry identities, short differences and finite controls](working-notes/short-difference-models/README.md)
 
@@ -108,3 +108,5 @@ The [level-eight density formalization](working-notes/level-eight-density/lean/D
 [Minimal thin asymptotic basis from Theorem L](working-notes/minimal-thin-basis/README.md) · [Signed cyclic tables and density](working-notes/bounded-representation-coverage/README.md#signed-cyclic-tables-and-density) · [Finite prefixes and fractional weights](finite-additive-prefixes/scale-limited-integer-sums/nonnegative/README.md) · [Two-target polynomial controls](working-notes/two-kernel-controls/README.md)
 
 [Thin minimal basis paper](papers/thin-minimal-basis/README.md) · [Short carries on digit layers](finite-additive-prefixes/binary-carries/short-carry-layers/README.md) · [Known finite endpoints and independent LRAT proofs](finite-additive-prefixes/scale-limited-integer-sums/nonnegative/sat-certificates/README.md) · [Polynomial-calculus degree and local moment relaxations](working-notes/proof-degree-and-local-moments/README.md) · [Gaps and analytic moment corrections](working-notes/gaps-and-higher-moments/README.md) · [Cap-16 witness through 29,805](finite-additive-prefixes/interval-cap/README.md)
+
+[Shared cuts and a binary proof of the Nešetřil–Serra theorem](finite-additive-prefixes/binary-carries/shared-splits/README.md) · [Uniqueness certificates for the four known extremal prefixes](finite-additive-prefixes/scale-limited-integer-sums/nonnegative/sat-certificates/README.md)

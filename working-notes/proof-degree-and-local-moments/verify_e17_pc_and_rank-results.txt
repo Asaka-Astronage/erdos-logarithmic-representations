@@ -1,12 +1,12 @@
 === 1. Combinatorial verification of No-Cycle Lemma and Path-Component Rank (K=2, 3, 4) ===
-[PASS] K=2: all 24 combinatorial interaction types verified (No-Cycle Lemma, exact matrix rank, and b^(K+1)/L bound).
-[PASS] K=3: all 271 combinatorial interaction types verified (No-Cycle Lemma, exact matrix rank, and b^(K+1)/L bound).
-[PASS] K=4: all 3762 combinatorial interaction types verified (No-Cycle Lemma, exact matrix rank, and b^(K+1)/L bound).
+[PASS] K=2: 24 patterns; 2 excluded by summed cycle equations; 22 acyclic patterns checked by rational rank.
+[PASS] K=3: 271 patterns; 26 excluded by summed cycle equations; 245 acyclic patterns checked by rational rank.
+[PASS] K=4: 3762 patterns; 432 excluded by summed cycle equations; 3330 acyclic patterns checked by rational rank.
 
 === 2. Exact off-diagonal interference row sum scaling (K=3, b=4) ===
-  K=3, b=4, n=41 (L_n=20): exact rho2 = 0.40439, rho2 * L_n = 8.088 (r3 upper bound = 175.00)
-  K=3, b=4, n=61 (L_n=30): exact rho2 = 0.19680, rho2 * L_n = 5.904 (r3 upper bound = 112.50)
-  K=3, b=4, n=81 (L_n=40): exact rho2 = 0.11589, rho2 * L_n = 4.636 (r3 upper bound = 82.89)
+  K=3, b=4, n=41 (L_n=20): rho2 = 461/1140 (approx. 0.40439), rho2 * L_n = 8.088 (r3 upper bound = 175.00)
+  K=3, b=4, n=61 (L_n=30): rho2 = 799/4060 (approx. 0.19680), rho2 * L_n = 5.904 (r3 upper bound = 112.50)
+  K=3, b=4, n=81 (L_n=40): rho2 = 229/1976 (approx. 0.11589), rho2 * L_n = 4.636 (r3 upper bound = 82.89)
 
 === 3. Exact Dynamic PC vs Static NS dimension check (Koszul-to-PC Lemma) ===
-[PASS] Exact PC vs Static NS degree-4 comparison (K=1, M=10, N=11, F_101): dim(Static NS) = 133 == dim(Dynamic PC) = 133, 1 in ideal = False (Koszul-to-PC confirmed!)
+[PASS] Exact PC vs Static NS degree-4 comparison (K=1, M=10, N=11, F_101): dim(Static NS) = 133 == dim(Dynamic PC) = 133, 1 in ideal = False

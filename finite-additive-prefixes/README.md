@@ -24,7 +24,7 @@ Borwein, Choi and Chu use a related search over zero–one polynomials. Table 1 
 
 [Additional witnesses with an interval cap, including their exact global maxima](interval-cap/README.md)
 
-Four additional witnesses also obey the indicated cap on every sum. Their (cap, endpoint) pairs are (12, 4385), (14, 11268), (16, 29805) and (18, 77833). The linked table distinguishes all-sum caps from interval caps. [Exact checks and point sets](interval-cap/README.md)
+Four additional witnesses also obey the indicated cap on every sum. Their (cap, endpoint) pairs are (12, 4385), (14, 11526), (16, 29805) and (18, 77833). The linked table distinguishes all-sum caps from interval caps. [Exact checks and point sets](interval-cap/README.md)
 
 [Unordered counts, the endpoint 55, and the finite sum table](unordered/README.md)
 
@@ -33,3 +33,5 @@ Four additional witnesses also obey the indicated cap on every sum. Their (cap, 
 [Exact small computations with an additional bound on binary carry runs](binary-carries/README.md)
 
 [Scale-limited representations using signed integers](scale-limited-integer-sums/README.md)
+
+[Shared cuts and a binary proof of the Nešetřil–Serra theorem](binary-carries/shared-splits/README.md) · [Uniqueness certificates for the four known extremal prefixes](scale-limited-integer-sums/nonnegative/sat-certificates/README.md)
