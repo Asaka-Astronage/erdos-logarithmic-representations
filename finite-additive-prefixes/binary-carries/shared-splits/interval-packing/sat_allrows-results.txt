@@ -1,0 +1,4 @@
+K=1000 N=96 Q=8..64 nu>=2 on every row: UNSAT
+K=4 N=45 Q=8..30 nu>=2 on every row: UNSAT
+K=5 N=59 Q=8..40 nu>=2 on every row: UNSAT
+K=6 N=96 Q=16..64 nu>=2 on every row: UNSAT

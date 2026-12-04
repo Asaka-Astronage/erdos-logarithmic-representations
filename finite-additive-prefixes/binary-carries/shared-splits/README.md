@@ -9,3 +9,5 @@ Grade C, alternative proof of a known theorem and rigorous finite computations. 
 Run `python3 -B finite_splits.py` for the finite cases. Run `python3 -B independent.py` with NumPy for a second enumeration and a shell convolution below $2^{27}$, which uses several GB of memory. Passing 24 in place of the default 27 gives a smaller numerical check. [Finite data](bases.py) · [Integer results](finite_splits-results.txt) · [Independent results](independent-results.txt)
 
 [Global ordered caps with short binary carries, the fixed-weight density estimate and shared split lists](../global-cap-carries/README.md). The finite table bounds ordered representations through twice the coverage endpoint. The density estimate applies to a fixed binary weight.
+
+[Piercing and packing common integer cuts, with corrected finite witnesses and small-cap maxima](interval-packing/README.md).

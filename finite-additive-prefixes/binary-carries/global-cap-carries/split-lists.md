@@ -30,3 +30,5 @@ $N=200$ の尺度 $1,4,16$ では、削除後の三辺が順に $\{(0,0),(1,4)\}
 同じ尺度列、全ての二尺度組を対象にした候補数の最小上限は順に $1,1,2,2,2,2$。下界には既存の一候補探索を使い、上界は各辺に対する整数所属の直接検査。Chen の二進基底では偶数・奇数桁への分割から任意の深さで一候補が取れる。この六つの有限集合から任意の無限基底や三尺度以上の同時条件への拡張は導けない。[既存の一候補探索](../shared-splits/finite_splits-results.txt)
 
 格C相当の有限測定。三角形の全数を再計算し、表の候補を SAT 解探索とは別に直接検算した。個別の ChatGPT 査読・Lean はない。`python3 -B check_triangles.py` と `python3 -B verify_lists.py` は標準ライブラリだけで再現できる。`python3 -B check_lists.py` は Kissat で二候補を探索する。[三角形の出力](check_triangles-results.txt) · [候補表](split-lists.json) · [直接検算](verify_lists-results.txt)
+
+[Piercing and packing common integer cuts, with corrected finite witnesses and small-cap maxima](../shared-splits/interval-packing/README.md).

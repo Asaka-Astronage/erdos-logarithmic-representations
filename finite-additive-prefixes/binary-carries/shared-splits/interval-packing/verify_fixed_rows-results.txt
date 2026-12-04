@@ -1,0 +1,4 @@
+cap 1000 Q 8 N 12 all targets [1, 2, 4] UNSAT, LRAT VERIFIED
+cap 1000 Q 16 N 24 all targets [1, 2, 4, 8] UNSAT, LRAT VERIFIED
+cap 7 Q 32 N 48 all targets [1, 2, 4, 8, 16] UNSAT, LRAT VERIFIED
+cap 6 Q 64 N 96 all targets [1, 2, 4, 8, 16, 32] UNSAT, LRAT VERIFIED

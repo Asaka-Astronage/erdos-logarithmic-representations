@@ -1,0 +1,10 @@
+row interval 6 96 24 64 2 3
+row interval 6 96 32 64 2 3
+row interval 6 96 40 64 2 3
+row interval 6 96 48 64 2 4
+row interval 6 128 64 96 2 4
+row interval 6 160 64 128 2 4
+six disjoint cut sets 68 100 [1, 2, 4, 8, 16, 32]
+six disjoint cut sets 75 107 [1, 2, 4, 8, 16, 32]
+six disjoint cut sets 77 109 [1, 2, 4, 8, 16, 32]
+verified 179 distinct witness records

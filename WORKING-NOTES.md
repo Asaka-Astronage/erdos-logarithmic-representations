@@ -71,3 +71,7 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Shared cuts and a binary proof of the Nešetřil–Serra theorem](finite-additive-prefixes/binary-carries/shared-splits/README.md) · [Uniqueness certificates for the four known extremal prefixes](finite-additive-prefixes/scale-limited-integer-sums/nonnegative/sat-certificates/README.md)
 
 [Global ordered caps with short binary carries, the fixed-weight density estimate and shared split lists](finite-additive-prefixes/binary-carries/global-cap-carries/README.md). The finite table bounds ordered representations through twice the coverage endpoint. The density estimate applies to a fixed binary weight.
+
+[Piercing and packing common integer cuts, with corrected finite witnesses and small-cap maxima](finite-additive-prefixes/binary-carries/shared-splits/interval-packing/README.md).
+
+[Abel mean and variance of ordered self-representations, with a corrected all-scale bound](working-notes/abel-variance/README.md).

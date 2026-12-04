@@ -1,0 +1,4 @@
+2 {1: 4} fixed rows {} prefix nodes 4
+3 {1: 10, 2: 10} fixed rows {8: 1} prefix nodes 21
+4 {1: 45, 2: 45, 3: 45} fixed rows {8: 2, 16: 3, 32: 2} prefix nodes 1764
+5 {1: 59, 2: 59, 3: 59, 4: 52} fixed rows {8: 2, 16: 3, 32: 3} prefix nodes 33594
