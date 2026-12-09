@@ -14,6 +14,8 @@ The construction uses finite-field blocks from three parabolas, which provide co
 
 The English manuscript follows the Lean construction. It includes the same-witness thin-basis corollary, which adds $\lvert S\cap[1,x]\rvert=O(\sqrt x)$ to eventual coverage and the pointwise bound. The resulting witness also contradicts the thin-basis assertions in Erdős’s 1989 paper, p. 182, equations (10) and (11). The 1989 logarithmic conjecture on p. 181 is the main attribution. The result also answers Erdős’s 1956 existence question for order two. [Manuscript (PDF)](THEOREM-L.pdf) · [LaTeX source](THEOREM-L.tex) · [Manuscript-to-Lean map](PAPER-LEAN-MAP.md) · [Thin-basis theorem](Thin.lean) · [1956 question](https://www.renyi.hu/~p_erdos/1956-17.pdf#page=6)
 
+The twelve-page manuscript also proves a minimal-basis corollary on paper. Its December 9 revision details authorship and the scope of the Lean and ChatGPT checks. [Revised manuscript and verification](papers/thin-minimal-basis/README.md)
+
 ## Prior work
 
 Erdős proved an $O(\log n)$ upper bound. Ruzsa constructed a basis with bounded quadratic mean. Tang and Chen used three parabolas in finite groups. Tang used that construction to strengthen the quantitative square-mean result. The draft adapts Tang's finite-field construction and controls the maximum contribution of all earlier stages together. Sárközy and Sós gave a different construction with two representations outside $O(x^{\log_4 3})$ exceptions up to $x$. Here the upper bound applies at every sufficiently large $n$. [Erdős 1954](https://combinatorica.hu/~p_erdos/1954-04.pdf) · [Ruzsa](https://doi.org/10.1007/BF01302934) · [Tang and Chen](https://doi.org/10.4064/cm104-1-6) · [Tang](https://doi.org/10.1017/S0004972708000075) · [Sárközy–Sós, Lemma 4.1](https://users.renyi.hu/~sos/1997_On_additive_representation_functions.pdf#page=11)
@@ -37,6 +39,10 @@ lake env sh verify-lean.sh
 ```
 
 The finite models count representations of the actual integer sets, including cross-stage sums. With Python 3 and NumPy installed, run `python3 -B audit_model.py | cmp - model-results.json`. The reduced models check the construction mechanics at small dimensions. [Finite model details](MODEL.md) · [Saved exact counts](model-results.json)
+
+## Three-sum coverage in finite fields
+
+For curves in a three-dimensional vector space over a prime field, a note gives a conditional obstruction from Frobenius derangements, a Jacobian obstruction for three rational curves, and finite experiments comparing binary and ternary sums. [Proofs, hypotheses and reproducible counts](working-notes/three-sum-coverage/README.md)
 
 ## Deletion and repair of a Theorem L basis
 

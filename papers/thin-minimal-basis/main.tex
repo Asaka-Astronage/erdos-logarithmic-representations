@@ -788,14 +788,17 @@ kernel check also accepted the exported proof terms for Theorem~L.
 The formalization covers the construction through Corollary~T.
 Corollary~M rests on the written proof in Section~\ref{sec:min}.
 
-\section*{Use of artificial intelligence}
-
+\section*{Authorship and use of AI}
 OpenAI Codex (GPT-6.2 series) and Anthropic Claude produced the mathematical
-constructions, proofs and manuscript text. Codex developed the pointwise
-argument and its Lean formalization. Claude checked the argument and
-the exported proof and formalized the limit and thinness statements.
-A separate ChatGPT review examined the proof of Corollary~M.
-Asaka Astronage is the human author and submitting contributor.
+constructions, the proofs and the text of this paper. Codex developed the
+pointwise argument and its Lean formalization; Claude checked the argument and
+the exported proof and formalized the limit and thinness statements. Lean~4
+verified Theorem~L, its limit consequence and Corollary~T. A separate ChatGPT
+review examined the written proof of Corollary~M, which is not formalized.
+No human has checked the mathematics of this paper; the checks described above
+are machine checks (Lean) and AI reviews. The human submitting author, Asaka
+Astronage, takes responsibility for the submission, the references and this
+disclosure.
 
 \begin{thebibliography}{99}
 \bibitem{bloom}
@@ -923,6 +926,5 @@ Y.~Yang, Fourth moments, weighted Fourier control, and dense representation
 levels in complete additive bases, Zenodo preprint, 8 September 2026.
 \href{https://doi.org/10.5281/zenodo.22667324}{doi:10.5281/zenodo.22667324}.
 \end{thebibliography}
-
 
 \end{document}
