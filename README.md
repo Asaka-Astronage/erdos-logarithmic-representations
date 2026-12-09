@@ -14,7 +14,7 @@ The construction uses finite-field blocks from three parabolas, which provide co
 
 The English manuscript follows the Lean construction. It includes the same-witness thin-basis corollary, which adds $\lvert S\cap[1,x]\rvert=O(\sqrt x)$ to eventual coverage and the pointwise bound. The resulting witness also contradicts the thin-basis assertions in Erdős’s 1989 paper, p. 182, equations (10) and (11). The 1989 logarithmic conjecture on p. 181 is the main attribution. The result also answers Erdős’s 1956 existence question for order two. [Manuscript (PDF)](THEOREM-L.pdf) · [LaTeX source](THEOREM-L.tex) · [Manuscript-to-Lean map](PAPER-LEAN-MAP.md) · [Thin-basis theorem](Thin.lean) · [1956 question](https://www.renyi.hu/~p_erdos/1956-17.pdf#page=6)
 
-The twelve-page manuscript also proves a minimal-basis corollary on paper. Its December 9 revision details authorship and the scope of the Lean and ChatGPT checks. [Revised manuscript and verification](papers/thin-minimal-basis/README.md)
+The twelve-page manuscript also proves a minimal-basis corollary on paper. Its December 9 revision details authorship and the scope of the Lean and ChatGPT checks. [Revised manuscript and verification](papers/thin-minimal-basis/README.md) · [Hexagon public preprint, v1](https://hexagonmath.org/abs/2612.00888v1)
 
 ## Prior work
 
