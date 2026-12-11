@@ -1,0 +1,3 @@
+name,p,n,n_over_p,max_R,plane,miss,miss_frac,old_holes,paired_old,independent
+swap_yz,101,597,5.91089109,432,18,0,0.0000000000,9970,181,96.47753424
+swap_yz,127,753,5.92913386,438,18,0,0.0000000000,20039,320,196.03829997

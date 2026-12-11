@@ -1,0 +1,12 @@
+p,family,size,misses,max_R3,max_R2,max_plane
+41,digits,121,0,2701,81,81
+41,triangular_raw,121,0,1867,45,81
+41,four_shears,121,818,90,6,12
+41,rotated_carries,119,1136,93,6,12
+41,BC,41,57030,15,2,7
+41,BC_3_translates,123,10692,168,12,13
+41,BC_4_translates,164,1741,258,12,15
+41,BC_5_translates,205,93,393,14,17
+41,BC_6_translates,245,2,576,16,18
+41,BC_3_units,122,702,90,8,12
+41,BC_3_units_repair,144,0,120,8,13

@@ -125,3 +125,7 @@ The [level-eight density formalization](working-notes/level-eight-density/lean/D
 [Finite even-target witnesses through 150](even-targets/finite-prefixes/README.md) include a corrected cardinality and two direct ordered-pair counts.
 
 [Exact holes in seeded square-root samples](finite-additive-prefixes/seeded-square-root/README.md). Two independent counts for 40 finite sets, with corrected coverage and dyadic peak estimates (grade C).
+
+## Order-three rows, integer transfers and counterexamples
+
+The individual constructions, proofs, corrections and reproduction commands are indexed in the [order-three row collection](order-three-rows/README.md).
