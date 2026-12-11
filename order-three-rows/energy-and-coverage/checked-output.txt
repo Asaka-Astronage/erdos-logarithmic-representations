@@ -1,0 +1,40 @@
+sinc sixth integral 11/20 0.5499999999998332 upper 1260063/8000 157.507875
+smoothed iid upper, R 8 integral 0.48454319064205287 bound 158.92842412126373
+smoothed iid upper, R 32 integral 0.5325986214850261 bound 157.92090445226836
+smoothed iid upper, R 128 integral 0.5455813090162083 bound 157.61527647405654
+smoothed iid upper, R 512 integral 0.5488909983231013 bound 157.53499355905046
+E3 rational Gaussian level witness (Fraction(2, 3), Fraction(1, 3)) mean 12 variance 72
+E3 scalar density witness [Fraction(19, 27), Fraction(2, 9), Fraction(2, 27)] mean 10, variance 40
+prime-power graph 3 3 forced multiplicity 3
+prime-power graph 5 3 forced multiplicity 5
+prime-power graph 5 4 forced multiplicity 25
+prime-power graph 7 2 forced multiplicity 7
+exact affine character test 1 6941 solutions, all diagonal
+exact affine character test 2 2541 solutions, all diagonal
+exact affine character test 5 121 solutions, all diagonal
+exact affine character test 4 11 solutions, all diagonal
+singular frequency mass 1/27
+p=7 exact two-level obstruction: 296010 plane profiles, 7 survivors, incompatible incidence residues 1 and 0
+field_witnesses.jsonl 17 energy energy 4019589 holes 10 12/36 765 peak 69
+field_witnesses.jsonl 17 two energy 4164351 holes 5 12/36 839 peak 66
+field_witnesses.jsonl 23 energy energy 10085001 holes 30 12/36 2081 peak 66
+field_witnesses.jsonl 23 two energy 10358745 holes 41 12/36 2280 peak 75
+field_witnesses.jsonl 31 energy energy 24987231 holes 109 12/36 5417 peak 72
+field_witnesses.jsonl 31 two energy 25512447 holes 130 12/36 5886 peak 81
+field_witnesses.jsonl 41 energy energy 58505427 holes 370 12/36 13442 peak 78
+field_witnesses.jsonl 41 two energy 59332647 holes 320 12/36 14152 peak 81
+field_witnesses.jsonl 53 energy energy 127892721 holes 930 12/36 30861 peak 87
+field_witnesses.jsonl 53 two energy 129076047 holes 948 12/36 31770 peak 90
+field_witnesses.jsonl 61 energy energy 195873975 holes 1488 12/36 47428 peak 90
+field_witnesses.jsonl 61 two energy 197324919 holes 1476 12/36 48741 peak 90
+field_witnesses.jsonl 71 energy energy 310284117 holes 2473 12/36 76586 peak 84
+field_witnesses.jsonl 71 two energy 312591423 holes 2588 12/36 77833 peak 90
+rounded_witnesses.jsonl 17 best energy 4246545 holes 37 12/36 840 peak 75
+rounded_witnesses.jsonl 23 best energy 10563237 holes 81 12/36 2133 peak 84
+rounded_witnesses.jsonl 31 best energy 26094765 holes 212 12/36 5504 peak 87
+rounded_witnesses.jsonl 41 best energy 60546681 holes 552 12/36 13867 peak 90
+rounded_witnesses.jsonl 53 best energy 131296593 holes 1320 12/36 30789 peak 93
+rounded_witnesses.jsonl 61 best energy 200186739 holes 2068 12/36 47710 peak 99
+rounded_witnesses.jsonl 71 best energy 315845595 holes 3243 12/36 76247 peak 102
+rounded_witnesses.jsonl 101 best energy 911001015 holes 9994 12/36 227976 peak 114
+PASS

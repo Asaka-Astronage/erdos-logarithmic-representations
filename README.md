@@ -1,5 +1,7 @@
 # An additive basis with sublogarithmic representation counts
 
+[Triple convolution energy, finite covers and representation bounds](order-three-rows/energy-and-coverage/README.md)
+
 This Lean-verified result concerns Paul Erdős’s 1989 logarithmic representation conjecture, equation (2). It constructs a single set $S$ of positive integers such that every sufficiently large integer is a sum of two elements of $S$, and the number of ordered representations (with the diagonal counted once) satisfies
 
 $$
