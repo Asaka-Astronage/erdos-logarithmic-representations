@@ -131,3 +131,5 @@ The [level-eight density formalization](working-notes/level-eight-density/lean/D
 ## Order-three rows, integer transfers and counterexamples
 
 The individual constructions, proofs, corrections and reproduction commands are indexed in the [order-three row collection](order-three-rows/README.md).
+
+[Five-plane proof of Theorem L, with a weighted exponential estimate and finite-stage companion proofs](working-notes/five-plane-basis/README.md)
