@@ -1,0 +1,10 @@
+ell   p     first possible by #points | before | standard h=1 | h=0 | saved old GL h=1
+ 11   23       4                      2          4             4     4
+ 23   47       6                      2          6             6     6
+ 47   97       9                      2          9             9     9
+ 97  197      13                      2         13            13     13
+197  397      19                      2         19            19     19
+397  797      27                      2         27            27     27
+503 1019      31                      2         31            31     -
+797 1597      39                      2         39            39     -
+PASS. Exact elimination and kernel substitution, not an asymptotic proof.

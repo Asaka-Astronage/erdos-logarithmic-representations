@@ -12,6 +12,10 @@ for every sufficiently large $n$. In particular, $r_{S,S}(n)/\log n\to0$, giving
 
 The construction uses finite-field blocks from three parabolas, which provide coverage at each stage. An affine projection and the choice of the remaining rows control representations involving the entire union of earlier stages. The same set has a bounded average for a suitable exponential function of $r(n)\log(2+r(n))$. [Written proof in Japanese](LOG_BOUND.md) · [Lower bound for peaks between successive stages](INTEGER-PEAKS.md)
 
+## Translation and incidence on one finite plane
+
+At prime 397 the certified mixed-representation peak falls from 312 to 307 for the same prior stages and row count. A Lean file proves the single-plane incidence and displacement statements. [Finite computations, paper and Lean](mixed-plane-incidence/README.md)
+
 ## English manuscript
 
 The English manuscript follows the Lean construction. It includes the same-witness thin-basis corollary, which adds $\lvert S\cap[1,x]\rvert=O(\sqrt x)$ to eventual coverage and the pointwise bound. The resulting witness also contradicts the thin-basis assertions in Erdős’s 1989 paper, p. 182, equations (10) and (11). The 1989 logarithmic conjecture on p. 181 is the main attribution. The result also answers Erdős’s 1956 existence question for order two. [Manuscript (PDF)](THEOREM-L.pdf) · [LaTeX source](THEOREM-L.tex) · [Manuscript-to-Lean map](PAPER-LEAN-MAP.md) · [Thin-basis theorem](Thin.lean) · [1956 question](https://www.renyi.hu/~p_erdos/1956-17.pdf#page=6)

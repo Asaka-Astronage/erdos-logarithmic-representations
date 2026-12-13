@@ -1,0 +1,4 @@
+Integer, raw chosen one-plane points p, k, ordered cap, graph edges, independent size, full rank mod 2: 397 1187 24 2448 550 1185
+Finite field p, k, covered targets, pair/plane/triple caps: 127 508 2048383 8 14 177
+Graph edges, independent size, full rank mod 3: 44 470 508
+PASS. Both matrix indices use the same row and column ordering.
